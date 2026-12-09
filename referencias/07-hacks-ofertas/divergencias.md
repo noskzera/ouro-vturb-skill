@@ -107,6 +107,14 @@ Divergências e nuances
 tiviza o capítulo inteiro: "o direct response é uma brecha na Matrix — o modelo vigente de aquisição via
 resposta direta acaba em no máximo 10 a 15 anos do jeito que está".
 
+• Teste seco: necessário sempre × desnecessário quando se conhece o mercado: o Padrão 8 manda validar antes de produzir (teste seco, MVP, campanha antes do produto). Ruy Guimarães (#172) vendeu o primeiro produto sem tê-lo (teste seco) e diz que, nos produtos seguintes, "nem precisa fazer isso, se você conhecer bem o seu mercado" — "não precisa ficar fazendo esses testezinhos mais", porque já conhecia profundamente as necessidades das clientes. O mesmo vale para criativos: "a maioria dos criativos que eu crio vende" porque conhece o público — exceto produto novo. Para ele, o teste seco é para o primeiro produto/desconhecido; com conhecimento profundo do mercado, cria-se direto e "faz dar certo".
+
+• Entrar na gringa como afiliado × direto como produtor: o Padrão 19 recomenda entrar como afiliado e virar produtor depois. Reinaldo Medeiros e Bruna Campolina (#177) foram direto como produtores nos EUA (com o Thiago Filemon como sócio/investidor) — deu certo, mas custou R$100 mil até validar e "chegou a bater um certo desespero". Eles mesmos avaliam que pivotar do info BR direto para o Nutra gringa teria "chance enorme de dar errado" sem o passo intermediário do Nutra no Brasil.
+
+• Nutra gringa: morrendo × só burocratizando: a percepção geral do mercado é que o mercado está caindo. Derick Carneiro (#184) discorda em volume: "as empresas que conheço estão fazendo 9 dígitos, 8 dígitos" — o que caiu foi o número de pessoas fazendo, porque burocratizou (contato interno no Facebook, gateways/processadoras punindo, reembolso/chargeback de 20% a 30%, segundo ele). Nuance registrada, não uma discordância entre convidados.
+
+• Surfar ondas: procurar onda × ler a maré: Nathan Fuchs (#185) diz que "não acho legal você ser o procurador de ondas" — quem ganhou com nutra na gringa "já estava no mercado", "já estava navegando nesse mar e inevitavelmente achou uma onda". Ele se define como quem "lê a maré e começa a remar antes da onda se formar". João Campos contrapõe o benefício: aproveitar uma onda pode ser "a maior criação de riqueza em 12 anos de mercado digital" (nutra na gringa, múltiplos 8 dígitos no bolso em 1,5-2 anos). Nathan concorda que surfar a onda é bom quando você já está no mar — a divergência é sobre procurar ondas vs. estar posicionado.
+
 C A P Í T U L O V III
 
 Operação, Gestão e

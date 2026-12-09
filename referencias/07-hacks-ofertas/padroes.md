@@ -26,7 +26,7 @@ tráfego direto puro está no fim"); Brian Kurtz ("a promotion is not a business
 either"); Bruno Simantob (delta CAC×LTV define o negócio; infoproduto sem marca é "trader digital");
 Tiago Guedes (recompra alta é o que liberta a aquisição). Matheus Matuta radicaliza: comece o negócio
 PELO backend — primeiro vende caro pra poucos, conhece o ICP, depois desenha a aquisição ("ROAS 1.2 só
-ok se existe backend").
+ok se existe backend"). Nathan Fuchs (#185) dá a divisão do caixa do ano na operação dele: cerca de 60% veio do webinário, 30% do software e 10% do funil de direct response — o front compra o cliente e o dinheiro vem depois.
 
 ### Padrão 2 — "Respeite a conversão": achou oferta que converte, sugue o máximo no menor
 tempo
@@ -38,7 +38,7 @@ converte, extraia o máximo no menor tempo — vão copiar sua oferta ou a polí
 Alex Nosse: a janela de upsell/recuperação é imediata; daqui a 3 meses, com a oferta morta, chamar o
 cliente não converte mais. João Campos fecha com o framework do Naval: resolva por ITERAÇÃO (90% do
 trabalho é jogado fora), ganhe dinheiro por REPETIÇÃO — achou o que funciona, faz mais daquilo em vez
-de partir pra oferta nova.
+de partir pra oferta nova. Reinaldo Medeiros e Bruna Campolina (#177) dão o prazo da janela: a oferta de R$1 milhão por dia durou cerca de 3 meses — e o mais difícil, segundo eles, não é chegar ao topo, é se manter lá.
 
 ### Padrão 3 — Oferta que escala nasce boa; mate rápido as medianas e tenha a próxima na fila
 Kauê Pugliese/Slender: 100% das ofertas que escalaram nasceram boas; se após variações e remessa nova
@@ -95,7 +95,7 @@ aumenta o ticket médio de verdade" (o de R$2.000). Jeoacas: presente imediato n
 fortemente ancorado, "pagaram X por isso, você está GANHANDO") dobrou a conversão de 12-15% para
 26%. João Campos/Bruno Tassitani: copy de upsell abre parabenizando e explicando o que a pessoa comprou (senão ela acha que o que comprou não funciona e o reembolso sobe). André Victor: downsell não é só
 desconto — é o upsell com algo REMOVIDO pra justificar o preço (por isso sempre colocar bônus no upsell,
-pra ter o que tirar).
+pra ter o que tirar). Sobre o upsell como facilitador ou aproximador (e não o próximo passo), ver Padrão 22 do Cap. II (Gustavo Lopes, #174; João Tafuri, #175).
 
 ### Padrão 6 — Recuperação é um centro de lucro: multiplique pontos de contato e funis por
 evento
@@ -141,7 +141,7 @@ aquisição descongela e vira miudinho, monetização continua grande. Jeoacas: 
 MONETIZAR a base com produto novo do que pra recuperar. Julio Mulati inverte a seta no mesmo padrão:
 
 para quem faz lançamento, a alavanca nº1 é acoplar um perpétuo de VSL que cresce a base de
-COMPRADORES sendo pago pra isso.
+COMPRADORES sendo pago pra isso. Ruy Guimarães (#172) traz o maior caso de meteórico do material: as 3 Black Fridays da Hotmart — quase R$25 milhões no 1º ano ("mais ou menos", aproximado dele), R$65 milhões no 2º (collab com Érico Rocha) e cerca de R$70 milhões no 3º (Grupo Primo) — com oferta vitalícia, lotes e collab entre experts.
 
 ### Padrão 8 — Valide antes de produzir: teste seco, MVP e campanha antes do produto
 Braz Cardoso/Kips: campanha primeiro, produto depois; validou → injeta os elementos da campanha na
@@ -185,7 +185,7 @@ dois meses); Paulo Sanches mapeia o spy em 3 faixas e mira a mediana (demanda va
 copy disruptiva); Iago Peixoto lista nichos ocultos (clareamento anal — um dos mais buscados no Mercado
 Livre —, clareamento dental, fungo no pé); Lucas Nóbrega aponta intestino como potencial de 100k/dia
 pouco concorrido; Yuuji Brito soma o "público de prevenção" (quem NÃO sabe que tem o problema) como
-ampliador de teto.
+ampliador de teto. Guilherme Chagas (#181) confirma pelo erro próprio: começou no antitabagismo (nicho pequeno, sem concorrência) e diz que teria migrado mais rápido para nichos maiores — "se tem mais concorrência, é porque a grana está ali".
 
 ### Padrão 10 — Sofisticar o entregável (app + personalização) sobe conversão e valor percebido
 — mas venda o formato que o nicho já compra
@@ -203,7 +203,7 @@ Mateus Moreira (sofisticar entregável = entregar o produto físico "na concentr
 pra nutra e fez 7 dígitos); Eduarda Bach (SaaS no lugar de e-book abre upsell "feito pra você" natural). A
 trava do padrão vem de Derick Carneiro ("não reinvente o entregável: venda o formato que aquele nicho já
 compra — muita VSL com retenção boa não vende porque o cara vende info onde as pessoas compram suplemento") e do teste A/B da Genius Wave citado por Slender/Davi/Kauê: prometer app pode CONVERTER
-MENOS que prometer um simples áudio — siga o que o mercado do nicho entrega.
+MENOS que prometer um simples áudio — siga o que o mercado do nicho entrega. Lucas Ramos (#178) refina para 2026: o front precisa ter uma IA de suporte (mesmo que simples, um GPT treinado com a transcrição do curso) — "ter só um curso solto perdeu força"; foi o que permitiu transformar low ticket em VSL quadruplicando o preço. Ruy Guimarães (#172) confirma pelo outro lado: o aplicativo de ginástica íntima (140 mil+ downloads e 70 mil+ usuários pagantes, segundo ele) foi oferecido como plus do produto web de R$497, sem matar o web e sem perder margem — "aumentou o valor percebido" e "aumentou a quantidade de vendas".
 
 ### Padrão 11 — Todo produto resolve um problema e cria o próximo: esteira desenhada desde o
 front
@@ -219,7 +219,7 @@ produto ("cada módulo é interrogado: dá pra virar planilha/agente GPT/masterc
 Tolentino: depois do funil stacking (order bump + 2 upsells + 2 downsells), a pergunta é "qual é a segunda
 
 compra do cliente?". Thiago Roas: low ticket tem que ser de CONSUMO RÁPIDO — 10 horas de curso ferra
-a ascensão (mesmo princípio em Iuri Meira e Micha/Pedro Aredes).
+a ascensão (mesmo princípio em Iuri Meira e Micha/Pedro Aredes). Ruy Guimarães (#172): o produto seguinte nasce da necessidade revelada pelo anterior — o módulo de pompoarismo do Mulheres Bem Resolvidas era o mais pedido à parte, então virou o produto Ginástica Íntima (R$497); Segredos da Atração (R$297) nasceu para as solteiras, público que as pesquisas e conversas revelaram.
 
 ### Padrão 12 — O próximo produto sai da boca da base: pesquisa como fábrica de oferta
 Kauê Pugliese: formulário pós-compra "você vai ganhar um presente — qual você quer?" → o mais votado
@@ -235,7 +235,7 @@ digital? tem cartão? renda mensal — pra regra dos 10%); responder a pesquisa 
 Laray: roadmap votável na comunidade decide a próxima aula (resolve o "que aula eu crio esse mês", sobe
 retenção). Laschuk: pesquisa condicionada a bônus pós-venda com 90% de preenchimento, alimentando o
 Active Campaign como "gerenciador de anúncios". Ana Neves: "nenhum produto nasce bom — melhora ouvindo direct, e-mail e comentário de aula". Boaz Oliveira soma o lado da prova: concurso de depoimentos a
-cada ~2 meses pra abastecer prova social.
+cada ~2 meses pra abastecer prova social. Ruy Guimarães (#172) dá o método mais concentrado: um jantar com 80 alunas em Brasília, oferecido como bônus de lançamento, rendeu 80 depoimentos no mesmo dia — e serviu para ouvir necessidades que viraram produto.
 
 ### Padrão 13 — Escassez e ancoragem que funcionam são as VERDADEIRAS
 Wesley Klin: hack do cupom no lugar do desconto falso ("o preço real é 600, mas você ganha um cupom
@@ -253,7 +253,7 @@ stock" cria escassez + prova social. Mateus Dias: ancoragem por pergunta aberta 
 R$7-40k, abriu por R$2.500). Wesley Cleam: ancoragem prática (médico de R$1.500/hora × 4 horas =
 "valeria R$4.000, custa R$500"). Davi Meurer: cashback no upsell ("a pessoa acha dinheiro no bolso") +
 reason why crível — "vender Ferrari a preço de Fusca precisa de motivo". Guilherme Bifi: roleta no lugar do
-botão do pitch que sempre cai no prêmio que a oferta já daria — derrubou initiate checkout de $20 pra $4.
+botão do pitch que sempre cai no prêmio que a oferta já daria — derrubou initiate checkout de $20 pra $4. João Tafuri (#175) soma um hack de ancoragem no checkout: anunciar 12x R$40 e cobrar 12x R$30 no checkout rendeu +5% de conversão do checkout — "o brasileiro acredita que caiu num link especial".
 
 ### Padrão 14 — Reversão de risco agressiva, com trava de implementação
 Jason Fladlien crava o princípio: "no centro de toda grande oferta está a mitigação de risco" — pessoas
@@ -292,7 +292,7 @@ famoso como influencer. Bruno Simantob: licenciamento — pagar X mil pelo direi
 uma ficante": bitributação, sem caixa comum, e nos termos da Hotmart o coprodutor é prestador de serviço
 — o expert sai e ganha na justiça). Prospecção que funciona: Leandro Ferrari (DM fria é a pior coisa;
 entregue a sacada de graça, volte em uma semana, proponha "namorar" com uma campanha grátis), Matheus Lourenço (biblioteca de anúncios dos 3 big nichos + abas de afiliação das plataformas; ~80% de
-quem roda tráfego está insatisfeito — abordar agregando análise, não vendendo).
+quem roda tráfego está insatisfeito — abordar agregando análise, não vendendo). Ruy Guimarães (#172): a Cátia Damasceno começou com 0 seguidores e virou a maior expert de sexualidade do Brasil (8M+ no Instagram, 10M+ no YouTube, R$170 milhões faturados, segundo ele); e o Leandro Ladeira, expert que entende de marketing, permitiu dobrar o faturamento no primeiro ano do Venda Todo Santo Dia.
 
 ### Padrão 16 — Espionagem é processo formal da empresa, não hobby
 Diogo Ramalho/João VTurb: estrutura profissional de spy com relatório toda segunda — processo-chave de
@@ -332,7 +332,7 @@ converte melhor em tudo depois. Cami Figueira (high ticket): "quem não vende ca
 alguém não paga por isso" — o que justifica preço é velocidade, acompanhamento e substituição de custo. E
 o mini-padrão do R$1: cobrar R$1 converte mais que grátis — no funil do VTurb, "de graça" convertia 0,5%
 e "R$1" convertia 5-6%, mais de 10× (Thiago Roas/João Campos; mesma tese de Jonathan Taioba via João:
-a pessoa entende que é compra e perde a objeção do cartão).
+a pessoa entende que é compra e perde a objeção do cartão). Nathan Fuchs (#185) adiciona a elasticidade de preço por funil: a VSL fria tem um teto (ascensão imediata até ~R$2.000 no negócio dele); no webinário a elasticidade é maior; no comercial com reunião, maior ainda — "quando você não respeita a elasticidade, tanto para mais quanto para menos, você se lasca".
 
 ### Padrão 18 — Ordem 80/20 de montagem e diagnóstico de trás pra frente
 Montagem: Jeoacas (1º upsell muito bem feito, 2º downsell, 3º SMS, depois recuperação humanizada, meteórico, e por último webinário — que exige copy, aquecimento e caixa); Lucas Ramos (as 5 máquinas de
@@ -349,7 +349,7 @@ raramente é onde o dono acha — geralmente ele culpa o anúncio); Thiago Lucen
 o ANÚNCIO, não a oferta — trocar exaustivamente os anúncios antes de declarar morte); Victor Xisto (olhar
 as pontas: não chega gente no quiz = criativo; chega e não compra = oferta); Anacleto (muito checkout e
 pouca venda: lead desqualificado, conta nova sem conversões, ou o próprio checkout — testar outra plataforma do mesmo produtor); Iuri Meira/João (break-even no dia 1 = sinal pra testar criativo novo antes de
-mexer na VSL).
+mexer na VSL). Nathan Fuchs (#185) dá o caso do "botão direito": com play rate de 55%, em vez de mexer na VSL inteira, colocou um quiz antes dela — a conversão foi de 1% para 2,5% e a retenção no pitch, de ~20% para 50-60%.
 
 ### Padrão 19 — Gringa: entre como afiliado, vire produtor depois; Europa é o blue ocean da vez
 A rota repetida: Igor Neves (plano de 3 fases: info no Brasil → afiliado de nutra nos EUA → produtor de
@@ -393,3 +393,11 @@ eventos ("não chega parecendo mendigo do digital"). Gabriel Figueiredo (do lado
 estão em grupos pagos e close friends de players (R$97-150/mês, "800 potenciais clientes num grupo").
 Pedro Andrade: não existe prospecção fria nesse mercado — comprar produtos/close friends pra entrar nos
 grupos e responder toda dúvida até virar "o cara do tráfego".
+
+### Padrão 21 — Autoridade emprestada fura a bolha: influenciador pago + livro + imprensa criam a confiança que o tráfego pago sozinho não compra
+Ruy Guimarães (#172): a Cátia Damasceno falava de sexualidade, tema tabu — "quando as pessoas me perguntavam com que você trabalha, nunca falava que era com sexualidade". A virada: pagar R$10 mil para cada uma de 10 grandes influenciadoras da época (Gabriela Pugliesi, Gabi Rip, Gabi Lopes, Tatá Estaniecki e outras; R$100 mil no total) gravarem com ela; criar um livro (não para dar dinheiro, mas para dar autoridade e pauta); contratar 2 assessorias de imprensa (uma para offline/TV/rádio, outra para online). Em 2 meses, a Cátia estava no programa do Jô Soares; depois, coluna semanal na TV Gazeta, Amaury Jr., Luciana Gimenez e Danilo Gentili. "Depois disso, nunca mais paguei para ninguém, porque todo mundo queria gravar com ela" — exceto Bruno Gagliasso e Giovanna Ewbank (6 meses de negociação, valor não revelado). A lógica: "quanto mais a Cátia for vista em outros lugares, vai diminuir o meu custo por aquisição, porque as pessoas conhecem ela" — primeiro a pessoa acha legal, depois confia porque viu muito conteúdo dela. Os anúncios deles nunca foram para vender direto, "todos foram para gerar reciprocidade". Refina o Padrão 15: não é escolher o expert certo, é construir a confiança do expert real quando o tema é tabu — com autoridade emprestada de quem o público já conhece, até a mídia passar a procurar o expert em vez do contrário.
+
+A aplicação em criativo e VSL — um terceiro influente validando o veículo dentro do anúncio — está no Padrão 21 do Cap. V (João Tafuri, #175; Gustavo Lopes, #174).
+
+### Padrão 22 — Quando o nicho saturar, dê um passo atrás no nível de consciência: venda o fim, não o meio
+Lucas Ramos (#178): "Quero escalar mais o meu nicho, sinto que cheguei no teto. O que a gente pode fazer? Dar um passinho atrás no nível de consciência". No crochê, ele parou de ensinar só quem já faz crochê a vender crochê e passou a vender renda extra para quem nunca fez crochê — o crochê virou o mecanismo, não o fim; o nicho "já deu meio milhão de lucro por mês" (Lucas Ramos, #178). A regra: "a gente não ensina o mecanismo, ensina a finalidade. O mecanismo é só o meio pelo qual vai chegar lá" — Shopee, TikTok Shop, crochê: ninguém quer aprender Shopee, quer ganhar dinheiro. O processo usual é começar nichado (menos concorrência, mais afinidade) e abrir a boca do funil depois, buscando escala maior. João Campos (#178): "Talvez só trocar o teu público, teu mercado endereçável, seja uma coisa excelente."

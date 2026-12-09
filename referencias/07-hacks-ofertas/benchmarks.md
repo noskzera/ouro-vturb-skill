@@ -61,6 +61,22 @@ Loop de upsell                       R$1,2 milhão em 2 meses              Andr�
 Aula com botão de agendamento        Preenchimento "altíssimo", leads     Lucas Ramos          Pesquisa disfarçada de matrícula
 (formulário matrícula)               patrimônio R$100-300 mil+
 
+Checkout mais barato que o         +5% de conversão do checkout        João Tafuri          Anunciado 12x R$40, checkout 12x
+anunciado                                                                                R$30 ("o brasileiro acredita que
+                                                                                           caiu num link especial")
+
+Upsell 1 (Sistema Singapura)       R$597, 20-30% de conversão,          João Tafuri          Front de R$297; upsell 2 de R$797
+                                   ~+40% no ticket médio                                      (produto de lançamento de R$997)
+
+Upsell 2 (mentoria R$2.000)        ~8% de take rate, +R$100 no ticket   Nathan Fuchs         Ticket médio de R$480-500 para
+                                   médio                                                     R$600
+
+Proporção cartão/Pix no front      70% / 30%                           João Tafuri          Front de R$297; ideal para o
+                                                                                           one-click do upsell
+
+Stories vs. conteúdo (um dia)      R$53 mil (stories) vs. R$55 mil     Braz Cardoso         Competição interna de vendas no
+                                   (conteúdo viral)                                        orgânico
+
 Preço, ticket e AOV
 
 MÉTRICA                        VALOR                                        QUEM                CONTEXTO
@@ -110,6 +126,64 @@ Precificação de acesso        R$997 por call semanal de 3h = "escravo"; Leonar
 
 Front escalável com VSL de    Só valida com ticket ~R$200                    Lucas Ramos             VSL de ticket baixo nunca validou
 lançamento pago                                                                                      nesse modelo
+
+Cátia Damasceno — total            R$170 milhões; 220 mil alunas        Ruy Guimarães        12 anos de projeto; 8M+ Instagram,
+faturado                                                                                         10M+ YouTube
+
+1º lançamento (Cátia)              R$4 mil investidos → R$84-86 mil     Ruy Guimarães        Lista de e-mails do chá de lingerie
+                                   ("por aí", aproximado dele)                             como base inicial
+
+Mulheres Bem Resolvidas            R$2.500 (lançamento aberto)          Ruy Guimarães        Primeiro produto da Cátia; 4 pilares:
+                                                                                           autoconhecimento, autoestima,
+                                                                                           sexualidade e relacionamento
+
+Ginástica Íntima                   R$497                                Ruy Guimarães        Desmembrado do Mulheres Bem Resolvi-
+                                                                                           das; produto de entrada de R$37
+                                                                                           matou as vendas dele e foi desligado
+
+Segredos da Atração                R$297                                Ruy Guimarães        Para solteiras; nasceu de pesquisa/
+                                                                                           conversa com a base
+
+Mentoria Fluxo                     R$25-40 mil; 1.200 mentorados        Ruy Guimarães        Acompanhamento de 1 ano; evento de
+                                   ativos; 5 mil+ no total                               3 dias vendeu 4 mil ingressos
+
+Stories 10X / Light Copy           R$1.000 / R$2.000                     Ruy Guimarães        LTV da esteira do Venda Todo Santo
+                                                                                           Dia
+
+Venda Todo Santo Dia — ticket      R$2.500                               Ruy Guimarães        Perpétuo vendido por anos nesse
+perpétuo                                                                                       ticket; "falavam que era impossível
+                                                                                           vender um produto perpétuo nesse
+                                                                                           valor"
+
+Ticket low ticket (Marconi)        R$37, R$47, R$67, R$97 (com teste    Marconi Romulo       Mini VSL de 7 a 12 minutos; R$20-30
+                                   de preço em cada oferta)                               mil/mês "com facilidade"
+
+Oferta de sexualidade (mento‐      R$37 venceu R$27, R$47 e R$67        Marconi Romulo       Teste de preço em oferta de mentorado
+rado)
+
+Kokedama (low ticket)              Uns R$40 e poucos mil (aproximado    Marconi Romulo       Primeiro low ticket que acertou;
+                                   dele)                                                   nicho de artesanato/handmade
+
+Marketing de localização           R$1,2 milhão em 1 ano                 Marconi Romulo       Primeiro milhão de Marconi (projeto
+(Vinícius Ramos)                                                                                 Vinícius Ramos)
+
+Ascensão imediata no funil de      ~R$2.000                              Nathan Fuchs         Elasticidade de preço no negócio
+VSL — teto                                                                                       dele
+
+Upsell 2 — múltiplo do ticket      7-8x                                  Nathan Fuchs         Mentoria de R$2.000 sobre front de
+do front                                                                                         ~R$300
+
+DTC — preço do kit                 1 pote US$49; kit 3 potes US$117     Derick Carneiro      Marca dele nos EUA
+
+DTC — EMA (referência)             6 frascos US$234                      Derick Carneiro      Marca americana que usa VSL para
+                                                                                           vender assinatura
+
+Oferta de VSL validada com         R$100 mil, dinheiro de volta se não   Derick Carneiro      Antes era R$50 mil (segundo João
+garantia                           validar                                                     Campos)
+
+VSL de emagrecimento nichada       +US$5 milhões no mês                  Derick Carneiro      Expert da comunidade do Hormozi/
+(menopausa)                                                                                      Skool; "só para a mulher da
+                                                                                           menopausa"
 
 Validação e teste de oferta
 
@@ -203,7 +277,37 @@ Duplicação de lista            Lista interna 1 campanha/dia (50/50);          
 
 Guardião/plano de leitura      Aluno solicita (inversão de polaridade) —       Matheus Sanfer      Banner sob a aula → WhatsApp
                                taxa de resposta de abordagem ativa é
-                               "péssima"
+                               "                               "péssima"
+
+Caixa Oculta (produto físico)      R$10 milhões por ano, com zero de     Ruy Guimarães        Sex shop virtual surpresa ("você não
+                                   tráfego                                                 sabia o que ia chegar"); vendido só
+                                                                                           para a base
+
+Aplicativo de ginástica íntima     140 mil+ downloads; 70 mil+          Ruy Guimarães        Oferecido como plus do web (R$497),
+                                   usuários pagantes                                       sem perder margem
+
+Crochê — lucro por mês             R$500 mil                              Lucas Ramos          Nicho de crochê com renda extra
+                                                                                           como fim
+
+Nicho católico (como ler a         R$1 milhão                             Lucas Ramos          Curso católico; o padre "construiu
+Bíblia) — faturamento                                                                          uma paróquia na cidade dele"
+
+Reembolso + chargeback (Nutra      20% a 30%                             Derick Carneiro      "Muita gente faturando R$100-200
+gringa)                                                                                        milhões no mês e fechando no
+                                                                                           negativo"
+
+Custo para testar uma oferta       R$40-60 mil                           Derick Carneiro      "Se a oferta dava bom, beleza. Senão,
+(Nutra gringa)                                                                                 já era, era prejuízo"
+
+Volume de produtor de Nutra        R$100-400 milhões/mês                 Derick Carneiro      Margem pequena, "quase como um
+(rede de afiliados)                                                                            gateway" (6-7%)
+
+Case Marta Leonardes               +1 milhão de seguidores em 3 meses;   Braz Cardoso         MQL = renda acima de R$80 mil;
+                                   +12 mil leads qualificados; 15-20%                          produto dela de R$180 mil
+                                   MQLs
+
+Éber / Estratégia Concursos        R$70 milhões na época; 40 mil        Ruy Guimarães        Conversa no mastermind que originou
+                                   produtos                                                  a tese "quantidade de produtos" (LTV)"
 
 Live de ascensão               Tira 10-20% da audiência de compradores         Matheus Sanfer      Live fechada, não gravada
                                pra produto 10-20× mais caro
@@ -293,6 +397,10 @@ Cloaker de locução        ~3 meses sem UMA reprovação (FB, TikTok, Go‐    
 (Mask AI)                 ogle)                                                                   quência/duração
 
 Faturamento estimado      nº de anúncios × views × ~0,5% de conversão        João Campos          Case do carvão ativado
+
+Ferini — faturamento próprio       mais de R$10 milhões                   João Campos          Produtos digitais para fora do Brasil
+fora do Brasil                     (apresentando                         (apresentação do episódio #176)
+                                   Fellipe Ferini)
 por spy
 
 DeepTube                  ~R$800/mês (Anthony); milhares de dólares/         Anthony Carreiro /   Busca por transcrição
@@ -335,3 +443,9 @@ Aquisição paga pela base       1.500-2.000 alunos novos/dia                Ana
 
 Lançamentos de suple‐          Mínimo 5/mês; meta 10 → 40-50               Hugo Nicchio    Cada lançamento = novo motivo de
 mento                          produtos/ano                                                abordagem comercial
+
+Chance de acertar uma oferta       2%                                    Nathan Fuchs         "A cada 2% eu vou gastar R$1.000;
+                                                                                           50 vezes = R$50.000"
+
+YouTube orgânico — linha de        ~R$100 mil/mês                         Nathan Fuchs         Diversificação de canais de aquisição
+receita

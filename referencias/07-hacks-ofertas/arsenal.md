@@ -63,6 +63,24 @@ Hacks de oferta, ancoragem e bônus
   prontos (Mateus Dias); versão paralela: maximizar resultado/prova, minimizar esforço/tempo —
   cápsula converte mais que creme (João Campos/Tiago Filemon).
 
+• Upsell garantidor passo a passo (João Tafuri, #175): vídeo de ~15 minutos como "primeira aula" — parabéns pela compra → "esse vídeo vai sumir" (escassez) → reforço da promessa do front → "existe uma forma de furar a fila" → recapitular o pilar do front que acelera (no caso, os produtos/loja) → explicar por que ele garante a execução → oferta em 12 parcelas (falar o valor parcelado, não o cheio). Downsell em cada upsell (upsell 1 e 2).
+
+• "Venda o que ele quer, entregue o que ele precisa" (João Tafuri, #175): a promessa é sensacionalista (é preciso competir com Virgínia, fofoca e tigrinho pela atenção); o produto entrega o que ele precisa. "Se eu não for sensacionalista, não criar um enredo para esse cara sair dali, ele vai continuar num lugar que já está sendo vendido por muito mais dinheiro".
+
+• Nome do produto = benefício + mecanismo (Lucas Ramos e João Campos, #178): "Bumbum Definido em 90 Dias", "Meta Batida", "Posicionamento na Prática"; João Campos cita o Renova 31 (renovar a pele + colágeno tipo 3 e 1) e Gary Bencivenga (nomes bons têm benefício embutido, ex.: Kleenex de "clean").
+
+• Equação de valor de Hormozi para montar a oferta (João Campos, #178): benchmark do mercado + aumentar desejo e credibilidade, diminuir esforço e tempo (ex.: lipo vs. academia). O upsell é "mais rápido, com menos esforço".
+
+• Preço por teste, não por convicção (Lucas Ramos, #178): "Já peguei projeto que a R$197 decolou e a R$297 não foi. Já peguei o contrário também."
+
+• Elasticidade de preço por funil (Nathan Fuchs, #185): cada funil tem sua elasticidade — VSL fria (teto ~R$2.000 na ascensão imediata), webinário (maior), comercial com reunião (maior ainda). "Você pega um elástico e começa a aumentar o preço. Chega um determinado momento que esse elástico vai estourar". E o elástico folgado demais também é ruim — tem que apertar até o limite antes de estourar, respeitando a conversão.
+
+• Parceria de software com CPA (Rodrigo Krueger, #182): em vez de vender só o curso (ROAS de 2,5 a 3), vender o software parceiro (que paga CPA maior que a mensalidade) e dar o curso de graça. Empresas de software com aporte de fundos têm como maior gargalo a aquisição — e a operação tem aquisição como melhor habilidade. No front dele, o cliente preenche formulário e o time de vendas liga para explicar o checkout do software (atribuição complexa demais para VSL direta).
+
+• Livro + 2 assessorias de imprensa (Ruy Guimarães, #172): livro criado para dar autoridade e pauta; 2 assessorias contratadas ao mesmo tempo ("se uma der errado, a outra vai resolver") — uma focada no offline (TV, rádio) e outra no online. Resultado: Jô Soares em 2 meses.
+
+• 10 influenciadoras pagas (Ruy Guimarães, #172): R$10 mil para cada uma de 10 grandes influenciadoras da época (500 mil a 1 milhão de seguidores) gravarem com a Cátia — matriz de popularidade + autoridade, não só nicho (ex.: Whindersson Nunes, podcasters e youtubers fora de relacionamento/saúde).
+
 Mecanismo único e construção de oferta
  • Case Lipozene camada por camada: superestrutura das japonesas + nome chiclete "hack da cúrcuma"
    (vídeo viral de 23 milhões de views) + mecanismo das toxinas (Liv Pure) + inflamação das células de
@@ -151,6 +169,32 @@ Mecanismo único e construção de oferta
    fraquezas em horas (Matheus Mota). "Excelentes roubam": Big Boom = creatina US "pra glúteos" +
    "Brasil é o país do bumbum"; Blue = drops de tadalafila estilo Halls (Hims/BlueChew/RO como
    modelos) (Matheus Mota).
+
+• Consolide um produto antes do próximo; novo produto complementar, nunca canibal (Ruy Guimarães, #172): só crie o próximo quando o primeiro vender todos os dias, com vídeos, posts e tráfego apontados para ele ("setas apontadas"). O novo precisa impulsionar o antigo, não matá-lo: o produto de entrada de R$37 matou as vendas do Ginástica Íntima (R$497) porque ninguém chegava no segundo momento — foi desligado e o R$497 "explodiu de vendas". "Se você tem muitos produtos e não consegue nem atender um por vez, melhor não ter muitos produtos ainda."
+
+• Renomear para destravar o mercado (Ruy Guimarães, #172): "pompoarismo" era malvisto (associação com a Tailândia — peixinho, bolinha de pingue-pongue); renomearam para "ginástica íntima" e o tema ganhou penetração — hoje todo mundo usa o termo. "Falar sobre o mesmo assunto de uma maneira diferente para que seja visto de uma maneira positiva."
+
+• Jantar com alunas para captar depoimentos e ideias (Ruy Guimarães, #172): ofereceram como bônus de lançamento um jantar com a Cátia em Brasília; 80 alunas presentes se apresentavam dizendo o que mudou na vida delas — 80 depoimentos no mesmo dia. Muitas não queriam gravar depoimento sobre vida sexual; o jantar resolveu.
+
+• Vender sem o produto pronto (Ruy Guimarães, #172): Mulheres Bem Resolvidas vendido antes de existir; 4 semanas gravando de madrugada, entregando semana a semana, alugando quarto de hotel para gravar.
+
+• Produto físico e app como novos produtos da esteira (Ruy Guimarães, #172): Caixa Oculta (R$10M/ano, zero tráfego, só base); aplicativo com notificações e exercícios animados, vendido como plus do web sem matar o web.
+
+• Criar o produto conversando com o cliente + espionando o mercado (Braz Cardoso, #173): dois pontos para criar um produto caro vencedor — (1) sentar e fazer call com o cliente para entender as dificuldades; (2) entrar nos funis dos concorrentes (modelar é normal em qualquer mercado — "o Instagram pegou os stories do Snapchat, os Reels do TikTok"). Juntar os dois.
+
+• Mecanismo com rebranding, sem inventar (Lucas Ramos, #178): pegar um mecanismo conhecido (SPIN Selling), juntar com a história do expert e rebatizar ("Código da Venda Despercebida"); sofisticar sem partir do zero ("não é mais colágeno, é colágeno marrom, agora é o colágeno tal coisa").
+
+• Decupar o back end para criar front e upsell (Lucas Ramos, #178): tirar os módulos mais iniciantes do produto principal para o front; tirar a parte personalizada para o upsell; manter no back end o suporte humanizado no WhatsApp, a comunidade, as aulas ao vivo e os cursos correlacionados. Manter as mesmas aulas no back end mesmo depois de tirar para o front.
+
+• Produto de front com 3 engrenagens (Lucas Ramos, #178): 1) curso curto (2 a 4 horas — não longo, para a pessoa ascender rápido e não ter reembolso alto); 2) IA de suporte treinada com a transcrição do curso (muitas vezes um GPT mesmo); 3) modelos prontos genéricos (templates, scripts, dietas/treinos genéricos). "Muito melhor do que falar: 'Tem os bônus aqui', porque perde valor."
+
+• Migração de nicho por tamanho de mercado (Guilherme Chagas, #181): sair de nicho pequeno (antitabagismo, R$40 mil/dia) para nichos grandes quando a concorrência prova que há dinheiro; não confundir "oceano azul sem concorrência" com oportunidade.
+
+• Low ticket em nicho alternativo com timing (Marconi Romulo, #179): artesanato/handmade (kokedama, buquês de chocolate na Páscoa) escala surfando timings; o produto se cria em 2 horas com IA (copy, página, mini VSL) — Marconi criou um produto low ticket do zero em 1 hora e 54 minutos, com relógio na tela.
+
+• Software por nicho para quem não tem expert (Nathan Fuchs, #185): emagrecimento = app de acompanhamento; relacionamento (homem) = IA que analisa prints de conversa e otimiza o Tinder; renda extra = ferramenta que deixa tudo pronto no 1º dia (com trial de 30 dias). Para quem tem expert, o software tem que ser construído ao redor do curso, numa aula que vende o software.
+
+• Pirâmide de Lewis (culturas e copy) (Rodrigo Krueger, #182): países frios/nórdicos (Holanda, Alemanha, Suíça) = racionais, zero emoção; EUA/Canadá = mais emocionais mas racionais; Brasil/Colômbia/Equador = altamente emocionais (por isso VSL conversa no Brasil); asiáticos (China, Taiwan, Indonésia) = racionais com outro drive. Isso define copy, argumentos e objeções. Hipótese dele: lançamento funciona no Brasil porque gera pico de emoção ao vivo; nos EUA, DR/webinário/call funcionam porque "1 + 1 = 2, vou comprar porque faz sentido".
 
 Estruturas de ascensão, high ticket e vendas
  • As 5 máquinas de ascensão + detalhes: formulário de matrícula como pesquisa disfarçada via WhatsApp
@@ -253,6 +297,12 @@ Estruturas de ascensão, high ticket e vendas
   perfil = pessoa feliz olhando pra câmera (Morgana). Recuperação manda direto pro CHECKOUT, nunca
   pra página de vendas (Morgana). Conversa automatizada que simula gente: áudio 1 pergunta o problema → espera resposta + 2 min → áudio 2 "hmm, entendi..." — diferença brutal (Luiz Filippe, na Vox).
 
+• RFM para decidir o webinário diário (João Campos, #174): Recência, Frequência, Monetário — o melhor lead comprou ontem, compra sempre e compra caro. Por isso o webinário tem que ser diário: o comprador de ontem é o lead mais quente que existe, e o upsell existe pelo mesmo motivo.
+
+• Não entregar demais + mostrar o progresso (Braz Cardoso, #173): o erro é querer ensinar tudo — o cliente trava, frustra, não indica e não renova. Entregar só o que ele precisa e mostrar a evolução todo mês (mesmo que o resultado ainda seja parcial) aumenta renovação e indicação: "muito mais importante do que o resultado que você gera é como mostra que aquele resultado está sendo alcançado".
+
+• Lançamento meteórico para base própria (Luan Chendes, #168): com 2.500 alunas de bordado francês, jogou os números da Hotmart num grupo de WhatsApp, aqueceu por alguns dias e lançou o curso avançado de R$1.000 — R$2.100 investidos e R$330 mil vendidos (valor registrado com ressalva de transcrição no material de origem). Ele não conhecia o termo "lançamento meteórico" na época; chegou por lógica ("é muito mais fácil vender para quem já comprou de ti").
+
 Recuperação, e-mail e retenção (operacional)
  • E-mails: hack do "hoje+1" no corpo ("se você está lendo no dia 28, pode abandonar; se ainda é 27,
   continue"); cupom já aplicado no checkout (faixa verde); boleto vai com o código; cartão recusado vai
@@ -346,6 +396,12 @@ Nutra/gringa: fornecedores, compliance e operação
    Nigéria como fronteira de COD (CPM baratíssimo, 200 milhões falando inglês — R$1M/mês do Arthur)
    (João Campos); estruturação: empresa na Inglaterra redistribuindo (João Campos); perfil de pagamento
    mancha, não a conta — calote no Google trava o CNPJ/CPF (Lucas Rego).
+
+• Nutra gringa em 2026 (Derick Carneiro, #184): não morreu em volume, mas burocratizou: deepfake foi o ponto de inflexão (quem usava escalava; plataformas puniam); mercado se dividiu em produtor (rede de afiliados, margem pequena, volume gigante) e afiliado (margem maior, instável); hoje "roda quem tem contato dentro do Facebook, quem paga para reativar a conta". Pior mercado para iniciar, segundo ele; largou há 1 ano e "a última coisa que penso é voltar".
+
+• Por que o Brasil escala (Derick Carneiro, #184): líderes que criam movimentos (Érico Rocha → Finch → Kayky → Bifi), cultura de compartilhar em grupos de WhatsApp/Instagram (prints de dashboard), país fechado (boleto, Pix, cultura local que o gringo não replica) e altíssimo uso de rede social. "Se todo mundo estivesse na sua casa testando de boca fechada, isso não aconteceria."
+
+• VSL curta e copy simples em mercado não sofisticado (Fellipe Ferini, #176): em dark country, VSL de 6 minutos basta; pegar copies antigas (ex.: Keto Diet) em vez da VSL americana de última sofisticação.
 
 Afiliação (dos dois lados do balcão)
  • Produtor atraindo afiliado: exclusividade negociada (1 mês de exclusividade da VSL), transparência do
@@ -478,6 +534,12 @@ Canais e modelos alternativos
    fundo de funil; trademark automático em produto novo (Gustavo Cezar); editor de DR faz o INVERSO
    do editor de reels: não posta portfólio, não põe link na bio (Gabriel Figueiredo); o backend é a defesa
    real — o plagiador copia a mensagem, não a experiência (João/VTurb).
+
+• DTC (direct to consumer) como modelo (Derick Carneiro, #184): vender direto ao consumidor com controle dos dados (diferente de B2C com intermediário). Duas linhas econômicas: (a) marca para vender — cobrança conforme o plano (1 mês cobra todo mês; 2 meses, a cada 2 meses; 3 meses, trimestral), foco em retenção e ecossistema (anúncio, orgânico, retargeting, creator); (b) marca para cash flow — cobrança mensal independente da quantidade (comprou 3 frascos, chegam 3 todo mês), antecipa receita (US$100 mil hoje → ~US$80 mil mês que vem com 80% de renovação). Marcas citadas nesse modelo: Ríia, Linforia, Metabolê/Metabol. VSL só faz sentido se o preço justificar — produto barato não paga VSL de 1 hora (só 20% chegam ao pitch para vender US$90).
+
+• Taboola como porta de entrada quando o Meta trava (Anthony Carreiro, #170): após 5 meses sem acertar no Meta, migrou para o Taboola e acertou no 1º mês; "2026 não é um ano bom para rodar Meta Ads. Tá todo mundo tomando fumo" e "native, pelo que eu sei, parece a fonte de tráfego mais estável do momento".
+
+• O mercado vai para os extremos: high ticket ou low ticket (Ruy Guimarães, #172) — tese de um só convidado, a confirmar em outros episódios: "o mercado está indo para extremos: ou está indo para um high ticket, ou para um low ticket. Os middle vão continuar vendendo, mas, com a estratégia de low ticket, ele fica potencializado." O motivo citado: menos dinheiro no mercado (bets, endividamento — "60% dos brasileiros estão endividados", segundo João Campos, ou 80%, nas palavras dele) e o varejo se adaptando (Coca-Cola mini). A resposta: ter produtos low, mid e high ticket, eventos presenciais e vários funis ao mesmo tempo — "estou preparado para qualquer onda que aparecer".
 
 Gestão, contratação e estrutura (a serviço da esteira de ofertas)
  • PSD (poor, smart, deep desire) como filtro de talento (Alexandre & Lucca; João/VTurb citando Lemann
