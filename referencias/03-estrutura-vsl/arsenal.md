@@ -454,3 +454,116 @@ Ambiente, recuperação e pós-funil
 
   promessa — público sofisticado (marketeiros) se sente acuado com copy; só demonstração de valor e
   formulário de aplicação (Guilherme Bifi).
+
+Atualização 2026 — episódios #167–#185
+
+Estrutura e revelação
+ • Loop do hábito como mecanismo (Alef Marqs, #167): o mecanismo da VSL deles é o "loop do hábito" —
+  gatilho → rotina → recompensa. Exemplo familiar que usam na VSL: escovar os dentes — acordar gera a
+  sensação de mau hálito (gatilho), que leva a escovar os dentes (rotina), que dá o frescor (recompensa). A
+  tese: formato funciona porque a pessoa se habitua a assistir aquele formato, então fica fácil de assistir.
+  João Campos recomenda revisar a VSL com esse conceito.
+ • Estrutura da VSL do Sistema Singapura (João Tafuri, #175): lead de notícia sensacionalista (ex.: escala
+  6×1) → mecanismo do problema ("ciclo da sobrecarga") → veículo (Shopee, validado por terceiros) →
+  segundo problema técnico ("cegueira da atenção") → mecanismo da solução ("código de Singapura", de
+  origem asiática) → demonstração embaçada → oferta. Pitch aos 38 min, VSL de 50 min.
+ • História como descoberta, em fragmentos (João Tafuri, #175): não contar jornada do herói; contar como
+  o expert descobriu e compilou — "sou só um orador que quer te passar um recado", "mensageiro da
+  informação". A história aparece em fragmentos dentro dos mecanismos, para validar como aquilo chegou
+  na mão dele.
+ • Gradualização (João Tafuri, #175, citando Tiago Filemon): levar o público a chegar à conclusão sozinho
+  com perguntas encadeadas ("já percebeu que isso acontece?"), usada para construir a "cegueira da
+  atenção" na Shopee.
+ • Roteiro da VSL em 4 atos (Lucas Ramos, #178): história 1 (identificação — expert estava pior que o
+  lead) → mecanismo do problema (o que ela faz de errado e por que não dá certo; descredibilizar as
+  formas conhecidas) → história 2 (sucesso/descoberta — com clímax) → mecanismo da solução em "o quê,
+  por quê e como" (com as 3 engrenagens que já são os entregáveis). Critério: os critérios do problema são
+  escolhidos com base no que a solução entrega ("você ataca justamente o que é a sua fortaleza").
+ • Oferta primeiro, depois body, lead por último (Lucas Ramos, #178): construir a VSL de trás para frente
+  para não haver incongruência entre o que a VSL promete e o que a oferta entrega.
+ • Transição mecanismo → pitch sem queda (Lucas Ramos, #178): apresentar as engrenagens como
+  conteúdo ("ele funciona em 3 engrenagens") antes de dizer que são o produto; só no pitch nomear o
+  produto.
+ • Conteúdo orgânico como anúncio em 8 etapas (Braz Cardoso, #173): gancho (contraintuitivo, abre loop,
+  ideia nova — sem dar a resposta no gancho) → amplificação da dor → conteúdo (lista ou opinião forte) →
+  transição → CTA com ManyChat (comentar palavra). Vídeos de 1min30 a 2min30.
+
+Revisão e escrita com IA
+ • Revisão da VSL em live com a comunidade (Alef Marqs, #167): chamou a comunidade no Discord
+  (cerca de 50 pessoas online) e leu a VSL em voz alta pedindo que escrevessem no chat tudo que passasse
+  pela cabeça deles. Com o que falavam, trocava palavras e exemplos na hora ("essa parte tá meio chata...
+  que exemplo seria melhor?"). É a versão coletiva do "ler a copy em voz alta" — a revisão feita com a
+  própria audiência compradora.
+ • Escrever VSL com IA + modelo validado (Lucas Ramos, #178): jogar VSLs escaladas num Claude com o
+  projeto e pedir para adaptar; "nunca consegui escrever uma VSL totalmente com IA" — o bruto economiza
+  tempo, depois vem a lapidação.
+ • Golden Thread na prática (Rodrigo Krueger, #182): documento com colchetes por seção (hook, promessa,
+  mecanismo do problema, mecanismo da solução, oferta) e bullets do que vai falar em cada um, gerados por
+  perguntas lógicas encadeadas ("o que isso gera?"). A IA gera cada seção a partir dos bullets; ele lê e
+  reescreve manualmente, pegando só "o crème de la crème". Nunca gerar a VSL inteira de uma vez com IA.
+ • Pesquisa de VSL com IA (Rodrigo Krueger, #182): (1) concorrentes: ferramenta Assembly (aprendida com
+  Eduardo Krupec) para transcrever VSLs e listar mecanismo do problema, da solução e oferta; (2) ICP:
+  Apify para scraping de blogs, Reddit, Twitter, Instagram, TikTok e comentários do YouTube, buscando
+  situações ultraespecíficas do dia a dia ("esse cara está falando comigo"); (3) estrutura/Golden Thread.
+  Skills em arquivos .skill no Claude, com base de conhecimento que inclui todos os podcasts da VTurb sobre
+  copy transcritos (48 horas de transcrição, segundo ele).
+ • Roteiro frase a frase em dois idiomas para o editor (Fellipe Ferini, #176): para editor que não fala o
+  idioma, montar o roteiro com cada frase em português e, embaixo, a mesma frase no idioma de destino,
+  com minutagem — o editor gera microtrechos frase por frase e monta a VSL.
+
+Prova e depoimento
+ • Depoimento narrado, não citado (Alef Marqs, #167): em vez de o aluno falar, o expert conta a história do
+  aluno conectando desejos e objeções do público — ex.: Gabi postou um story dizendo que odiava criar
+  conteúdo; 3 meses depois bateu 100.000 seguidores. A história já embute objeções ("eu tenho poucos
+  seguidores", "meu nicho é difícil") e a prova é a imagem + @ do perfil.
+
+Oferta e pós-pitch
+ • Ordem de apresentação da oferta em 9 passos (Derick Carneiro, #184): (1) o que é o produto; (2)
+  promessa/benefícios; (3) prova (ex.: antes/depois); (4) projeção de futuro (future pacing — imaginar a vida
+  com o resultado); (5) para quem é (qualificadores que fazem a pessoa se identificar, ex.: "especialmente se
+  você já está na menopausa ou já passou por uma gravidez", com um reason why bobo); (6) entregáveis
+  mostrados na prática, não como "módulo 1" (demonstrar o sistema funcionando, botão a botão); (7)
+  comparação com outras opções (preço E esforço lado a lado); (8) ancoragem; (9) preço. Garantia e bônus
+  entram DEPOIS do preço, nunca antes.
+ • Bônus como quebra de objeção, não empilhamento (Lucas Ramos, #178): cada bônus mira uma objeção
+  de uma fatia relevante do público (ex.: mulheres na menopausa, mães sem tempo); 20 segundos por bônus,
+  com valor avulso somado na ancoragem.
+ • Bônus de urgência = ingresso da ascensão (Lucas Ramos, #178): "quem se inscrever enquanto essa
+  página estiver no ar" ganha o ingresso para a aula/webinário — verdadeiro (a página pode sair do ar),
+  aumenta a conversão da VSL e o comparecimento na aula.
+ • Pós-pitch: garantia escalonada (Derick Carneiro, #184): 7 dias incondicional ("por direito, nem vou falar
+  sobre isso"); 15 dias: se não ganhar pelo menos R$1.000, dinheiro de volta; 21 dias: se não ganhar pelo
+  menos R$2.000, devolve o dinheiro E dá R$500 a mais (com prova de execução); contrato registrado em
+  cartório enviado por e-mail após a compra. Regra dele: fazer a melhor oferta possível SEM garantia e bônus
+  primeiro, para que garantia e bônus depois virem o empurrão final.
+ • Pós-pitch: bônus que fazem o trabalho pela pessoa (Derick Carneiro, #184): bônus = produtos que a
+  pessoa compraria por conta própria e que aceleram o resultado (ex.: contas de TikTok com seguidores e
+  Shop liberado; vitamina K2 junto com vitamina D).
+ • FAQ samurai com retirada de bônus (Derick Carneiro, #184): antes do FAQ, avisar que a cada pergunta
+  respondida um bônus sai da mesa; perguntas em formato de depoimento ("Ativei o sistema ontem e já
+  ganhei R$1.000. Derick, isso é normal?"); ao tirar cada bônus, colocar um contador de 5 segundos na tela
+  para agir. Origem do nome: Jon Benson (Derick popularizou; "os japoneses ficaram muito impressionados
+  e resolveu chamar de samurai em homenagem a eles" — a piada é dele). Depois de perder todos os bônus,
+  downsell de versão light (webinário: R$2.000 → R$497; VSL: R$297 → R$147), com a justificativa de que o
+  motivo de não comprar pode ser financeiro.
+ • VSL de upsell como "aula 1" (Lucas Ramos, #178): acolhimento ("parabéns, você acabou de fazer o melhor
+  investimento da sua vida") → relembrar o que ela garantiu no front → 3 inimigos que ela vai enfrentar
+  sozinha (ex.: insegurança, prejuízo, velocidade) → "a única forma de não passar por isso" é o produto
+  personalizado → oferta. Nunca descredibilizar o produto que ela acabou de comprar ("pode gerar mais
+  repulsa e reembolso do que qualquer outra coisa").
+ • Estrutura de webinário (método Jason Fladlien) (Derick Carneiro, #184): produto primeiro → extrair o
+  mecanismo da solução das funções do produto → encontrar o mecanismo do problema nas crenças que a
+  pessoa já tem → pontos lógicos ligando os dois. Modelar um webinário validado do nicho para a
+  abertura/transição e plugar essa tese dentro. Ele prefere Jason (One to Many) a Russell Brunson (Perfect
+  Webinar, 3 segredos) por dar mais liberdade de criar teses diferentes.
+
+Lead, formato e quiz
+ • Lead da VSL a partir do criativo validado (Marconi Romulo, #179): adaptar gancho + body do criativo
+  para o primeiro minuto da VSL (tirando os ~30 segundos de CTA), ou expandir a ideia central do criativo
+  numa lead inteira (revelação, solução de problema, mistério).
+ • Formato de VSL a partir do orgânico (Rodrigo Krueger, #182): alterna cenário conforme a seção —
+  começa na garagem mostrando carros (hook/atenção) e muda para whiteboard/quadro atrás quando precisa
+  que prestem atenção no mecanismo e na oferta. Os dois formatos vieram do orgânico validado do expert.
+ • Quiz como etapa de conscientização antes da VSL (Nathan Fuchs, #185): quem sairia da VSL sai no meio
+  do quiz; quem chega na VSL chega com play rate de 95%+ e retenção no pitch de 50-60%. Depois testou
+  variações: quiz maior, menor, intermediário, com roleta, quebrando a VSL durante o quiz.

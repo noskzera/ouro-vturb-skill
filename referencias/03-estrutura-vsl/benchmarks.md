@@ -288,3 +288,55 @@ VIP do desafio         R$97/mês (assinatura)                                   
 
 Mini VSL de            "seu plano custou X pro sistema, sai por R$29,90"         Paulo Henrique        roteiro verbatim no episódio
 R$29,90
+
+Atualização 2026 — episódios #167–#185
+
+MÉTRICA                     VALOR                              QUEM                      CONTEXTO
+
+VSL do Sistema Singapura    50 min; pitch aos 38 min           João Tafuri               #175; antes o pitch era aos
+                                                                                         46 min; encurtou quase 10 min
+                                                                                         na reescrita
+
+Retenção até o pitch        22% a 23%                          João Tafuri               #175; pitch aos 38 min, VSL
+                                                                                         de 50 min
+
+Retenção da lead            50% a 55% (meta 60%+)              João Tafuri               #175; meta dele é 60% ou mais
+
+Lead (tamanho)              600 a 1.000 palavras; as que       João Campos               #175; régua de João Campos
+                            mais escalaram, ~700 palavras                               para leads
+
+Leads escritas para a       48                                 João Tafuri               #175; VSL do Sistema
+VSL do Sistema Singapura                                                             Singapura
+
+Leads simultâneas           12                                 João Tafuri               #175; sem pausar nenhuma
+
+Velocidade do player        1,1x                               João Tafuri               #175; 1,2x testado, áudio
+                                                                                         ficou ruim
+
+VSL terceirizada (30 min)   ~R$900                              Fellipe Ferini            #176; agência que faz a VSL
+                                                                                         no idioma que quiser
+
+Tempo para VSL + upsell +   10 a 15 dias                         Lucas Ramos               #178; expert grava VSL e
+1ª leva de criativos                                                                 upsell no mesmo dia
+
+Leads testadas na VSL       43                                 Lucas Ramos               #178; "nossa VSL atual está
+atual                                                                                  na lead 43"
+
+Leads que escalaram de      4 ou 5                             Lucas Ramos               #178; escalaram para R$5
+40+ testadas                                                                             milhões a R$10 milhões cada
+
+Demonstração prática na    retenção de 1º minuto de 45%       Lucas Ramos               #178; nicho de confeitaria;
+lead (vs. lead teórica)     para 75%                                                     demonstração na prática
+
+Otimização de oferta +      conversão de 1% para 2% e 3%       Derick Carneiro           #184; serviço de otimização
+fechamento em VSLs prontas                                                           com comissão; "chegava a
+                                                                                         dobrar, triplicar"
+
+Quiz antes da VSL —         conversão de 1% para 2,5%          Nathan Fuchs              #185; funil de renda extra,
+conversão                                                                            Brasil
+
+Quiz antes da VSL —         play rate de 55-57% para 95-97%    Nathan Fuchs              #185; "nosso play rate saiu
+play rate                                                                            de 50 para 97, 95"
+
+Quiz antes da VSL —         retenção no pitch de ~20% para     Nathan Fuchs              #185; mesmo funil
+retenção no pitch           50-60%

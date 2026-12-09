@@ -30,6 +30,10 @@ Divergências e nuances
   ANTES DO PREÇO como regra (se vê o preço primeiro, sai sem ver a garantia). João Melz: para mulheres (que preferem segurança a status), testar garantia ANTES do pitch pode converter mais. Lucas
   Ramos: testou garantia antes vs. depois do pitch — sem diferença. João Campos: no Brasil se testa até a
   ORDEM (garantia antes ou depois da revelação de preço) — ou seja, é variável de teste, não dogma.
+  Derick Carneiro (#184) endurece a posição do "depois": "Já peguei oferta que colocava garantia e bônus
+  antes, e do meu jeito vence. Todo mundo que tentou colocar garantia antecipada e bônus antecipado,
+  beleza, funciona, mas, quando coloquei desse meu jeito, sempre venceu. Nunca vi ninguém ganhar
+  fazendo do jeito certo." Afirmação dele, não uma comparação medida no episódio.
 
  5. Prova demonstrativa: no mecanismo do problema ou da solução? Arthur PC acha a da solução mais
    forte; João Campos argumenta que a do problema importa mais (quem acredita no problema fica muito
@@ -85,6 +89,27 @@ Divergências e nuances
    anúncios de 5-6 minutos estilo Peter Kell/Mindvalley funcionando bem, com CTA no começo liberando o
    tamanho. João Lucas (TikTok Shop): o convencimento inteiro tem que caber em até 3 minutos — por
    isso o preço tem que cair pra US$30-40.
+18. História em bloco (jornada do herói) vs. história em fragmentos. O padrão estabelecido (Padrão 18)
+   e a prática de lançamento tratam a história como bloco. João Tafuri (#175) discorda para VSL de tráfego
+   frio: "quando eu chego no bloco da história, parece que cai aquela energia" — ele mistura fragmentos da
+   história ao longo dos mecanismos, e a história é sobre como descobriu, não sobre a vida do expert. Ele
+   admite que jornada do herói funciona em várias VSLs ("não quer dizer que não funciona"), mas defende
+   o fragmento como superior para o caso dele.
+19. Um problema vs. dois problemas na mesma VSL. João Tafuri (#175) usa dois problemas na mesma VSL
+   (ciclo da sobrecarga + cegueira da atenção) para pegar dois públicos (quem nunca vendeu na Shopee e
+   quem já tentou e falhou). Ele mesmo reconhece o risco — "vai ficar um pouco mais complexa" e pode
+   perder retenção — e diz que para mentorados ensina um só problema, um veículo e um mecanismo da
+   solução. A regra que ele ensina e a aposta que ele fez divergem; registrado como está.
+20. Revelar o nome do mecanismo na lead. João Tafuri (#175) tende a não revelar o nome cedo ("o nome
+   faz parte do mistério"). João Campos (#175) argumenta que explicar o funcionamento sem o nome
+   empilha curiosidade ("densidade psicológica": quanto mais curiosidades num pequeno espaço de tempo,
+   maior a retenção) — e que o mecanismo é o elemento de prova mais escasso, por isso vai para a frente.
+   Convergência parcial: os dois concordam em não entregar o mecanismo; divergem sobre nomear.
+21. Formato podcast/entrevista vs. básico olhando para a câmera. Lucas Ramos (#178) começa sempre
+   com o básico (expert olhando para a câmera, B-rolls) porque já viu VSL ficar "esquisita" e "cômica" em
+   formato podcast/entrevista/narrado integral; só testa formatos diferentes primeiro na lead. Isso tensiona
+   o Padrão 8 na prática: formato é alavanca, mas o formato exótico é testado em lead, não na VSL inteira
+   de primeira.
 
 C A P Í T U LO IV
 

@@ -74,7 +74,10 @@ Ben Settle: buy one get one free converte melhor que 50% de desconto (citado por
 R$2.500+); médico ancora na consulta de R$600-800; "R$8.000 em procedimentos vs R$2 por dia"; ancoragem emocional antes do preço: "antes de dizer quanto custa, deixa eu dizer quanto custa ficar de fora";
 bônus de urgência "só pra quem comprar hoje" (que na prática todo dia é hoje). Lucas Ramos ancora no
 produto mais caro da própria esteira ("não vou cobrar como minha consultoria de R$20 mil; vai ser nem 1%
-disso").
+disso"). - Derick Carneiro: ordem fixa de 9 passos — produto → promessa/benefícios → prova →
+future pacing → para quem é → entregáveis mostrados na prática → comparação com outras opções →
+ancoragem → preço; garantia e bônus entram DEPOIS do preço, nunca antes; usa desde 2023 e "sempre que
+fiz isso, aumentou a conversão em VSL" (Derick Carneiro, #184).
 
 ### Padrão 15 — Product buildup: a transição obrigatória entre mecanismo e oferta
 Bloco nomeado por vários como obrigatório — sair do mecanismo direto pra oferta é "estranho" (Boaz e
@@ -92,7 +95,10 @@ Atávila: product buildup = por que o método virou produto. - Hugo e Derlan: fo
 importa — mercado saturado de cápsula → gotas com a MESMA VSL muda bastante o resultado; nome +
 formato do entregável são variáveis reais. - João (host): sempre reabrir loops após revelar o método
 ("calma, já vou te mostrar o jeito fácil de ter acesso ao truque") para a pessoa não sair depois de receber o
-que foi prometido.
+que foi prometido. - Lucas Ramos: no mecanismo da solução ele já apresenta as 3 engrenagens (que são os
+entregáveis do produto) "disfarçadas de conteúdo", sem falar de produto ainda; quando começa o pitch, só
+diz "seja muito bem-vindo ao produto tal" — "enquanto estou apresentando os entregáveis disfarçados de
+conteúdo, não tem uma queda gigante" (Lucas Ramos, #178).
 
 ### Padrão 16 — Pós-pitch é venda também: FAQ, segunda rodada de CTA e recuperação no
 player
@@ -131,6 +137,12 @@ player
 
  • Laschuk: loop de melhoria — e-mail pra quem abandonou o carrinho ("o que te impediu de comprar?"),
   joga as respostas no ChatGPT pra extrair objeções e REGRAVA a VSL matando essas objeções.
+
+ • Derick Carneiro: todo o trabalho de garantia, bônus, FAQ samurai e downsell acontece depois do preço,
+  e "é conversão grátis" — quem ficou depois do preço está em dúvida, a retenção deixa de importar e
+  "quanto mais você fala, mais você vende" (Derick Carneiro, #184). Garantia escalonada dele: 7 dias
+  incondicional; 15 dias se não ganhar pelo menos R$1.000, dinheiro de volta; 21 dias se não ganhar pelo
+  menos R$2.000, devolve o dinheiro E dá R$500 a mais (com prova de execução).
 
 ### Padrão 17 — No pitch, a página abre embaixo do player (e o primeiro botão é o que converte)
  • Thiago Roas: quando a VSL chega no preço, abrir a PÁGINA INTEIRA, não só o botão — em todos os
@@ -217,6 +229,13 @@ bloco que ninguém testa)
    No final desse vídeo você vai descobrir algo que fará todas as notas do mês serem 10" → soca prova
    social → explica por A+B.
 
+ • Alef Marqs (#167) refina com a definição de storytelling que trouxe do cinema: história = conflito +
+  mudança + significado; na formulação longa de Robert McKee, "uma escalada dinâmica de eventos
+  motivados por conflitos que geram uma mudança significativa na vida de um personagem". O acréscimo
+  dele: o contraste de valores e emoções (toda cena vai do negativo ao positivo, ou inverte) deve ser
+  trabalhado em mais pontos da história, não só no arco geral — "se você entende o contraste, vai usar
+  isso em mais pontos da história" e gerar mais tensão, curiosidade e envolvimento.
+
 ### Padrão 19 — Multiplicar personagens multiplica prova (e o interlocutor tira o expert do papel
 de vendedor)
  • Arthur PC: quanto mais personagens, mais prova — apresentador + médico que corrobora + pessoa tratada; já viram VSL brasileira com 4 atores e R$50 mil de produção, e documento com 8 personagens.
@@ -295,6 +314,12 @@ final da edição
   clonador te ripa antes de você terminar a edição); VSL crua validada + reedição melhor (sem mudar
   copy) = escala. Arthur PC: todo ad só é publicado depois que o copy que escreveu libera; "copy boa
   vende com edição mais ou menos".
+
+ • Gustavo Lopes e João Tafuri (Sistema Singapura, #174/#175): terça grava, quarta edita, quinta sobe —
+  testes contínuos de lead e criativo ("nunca parar de testar"). Reinaldo Medeiros e Bruna Campolina
+  (#177): reuniões de VSL às segundas (planejamento) e sextas (entrega); VSL leva de segunda a sexta
+  para ser escrita e editada. Guilherme Chagas (#181): trocar gancho ou big idea de uma VSL leva 5
+  minutos com IA; o gargalo deixa de ser o copywriter e passa a ser edição, teste e revisão.
 
 ### Padrão 21 — Validação em degraus: uma variável não-validada por vez, funil mínimo primeiro
  • Hugo e Derlan: filosofia da empresa — validar criativo com oferta alheia validada → depois validar VSL
@@ -395,6 +420,9 @@ parte da VSL
  • Ideia anotada pelo host: gráfico/mapa de pausas da VSL para criar thumbs específicas do ponto onde a
   pessoa pausa (João/host + Matheus Lourenço).
 
+ • Derick Carneiro (#184) cita a função de gráfico de conversão da VTurb (pico de conversão quando o
+  botão aparece, subindo ao longo do pitch) como comprovação do que ele já defendia sobre o pós-pitch.
+
 ### Padrão 23 — Front enxuto que fabrica a próxima venda (nunca criar "produto canibal")
  • Boaz e Cauê: nunca criar produto canibal (que entrega tudo e mata o backend); nada de "eu faço por
   você" no front — acesso ao expert não vale nada pra quem não te conhece; o acompanhamento vendido
@@ -457,3 +485,22 @@ parte da VSL
     upsell na prática. João Campos: upsell é uma nova venda com três coisas mudadas — crença, estado
     emocional (ansiedade/"levei golpe?") e formato (segundo autoplay denuncia venda). Pedro Aredes:
     upsell só em vídeo — em 99% das vezes vídeo ganha do texto.
+
+### Padrão 24 — VSL é striptease, não aula: revele por último e mostre a demonstração sem entregar o mecanismo
+ • João Tafuri: "a VSL é um striptease" — não se revela o nome do mecanismo cedo, não se explica como
+  funciona; mostra-se a demonstração com a IA rodando mas com o código embaçado, e a última resposta
+  só vem depois da compra: "o cara vai pagar para responder. A VSL é feita de perguntas, mas a última
+  pergunta, com a última resposta, o cara tem que comprar para ter acesso" (João Tafuri, #175).
+ • Gustavo Lopes usa a mesma imagem: "a VSL striptease: mostro aquilo que preciso mostrar, mas não
+  mostro tudo" (Gustavo Lopes, #174).
+ • Aplicação na estrutura do Sistema Singapura (João Tafuri, #175): lead de notícia sensacionalista →
+  mecanismo do problema ("ciclo da sobrecarga") → veículo validado externamente → segundo problema
+  técnico ("cegueira da atenção") → mecanismo da solução ("código de Singapura") → demonstração
+  embaçada → oferta. A história entra em fragmentos, misturada aos mecanismos — não como bloco de
+  jornada do herói (ver Divergências).
+ • Distinção dos padrões vizinhos: não é esconder a venda (Padrão 7) nem só abrir loops na lead
+  (Padrão 2) — é a cadência de revelação da VSL inteira: cada bloco responde uma pergunta e abre a
+  próxima, e o "como funciona" completo só existe depois do pagamento. O nome do mecanismo faz
+  parte do mistério (João Tafuri, #175); João Campos (#175) pondera que explicar o funcionamento sem o
+  nome empilha curiosidade ("densidade psicológica") — os dois concordam em não entregar o
+  mecanismo, divergem sobre nomear (ver Divergências).

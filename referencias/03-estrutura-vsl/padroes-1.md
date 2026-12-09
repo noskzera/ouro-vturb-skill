@@ -112,7 +112,10 @@ problema, mecanismo da solução). - Pedro Andrade / João Campos: a oferta já 
 A/B — a "fábrica" entrega a VSL com as leads prontas. - Peter Kell: "Lead Bible" — reescrever leads
 vencedoras em 20 variações e gravar com spokesperson. - Jon Benson / Alex Nosse: teste A/B correto isola
 UMA variável — 5 leads ao mesmo tempo em split, saindo da MESMA campanha/fatia de público, dividido
-no cloaker/tracker; subir campanhas em dias diferentes NÃO é teste A/B.
+no cloaker/tracker; subir campanhas em dias diferentes NÃO é teste A/B. - João Tafuri (#175) rodava 12
+leads simultâneas e não pausava nenhuma, para uma servir de remarketing da outra. - Rodrigo Krueger
+(#182) cria 3 tipos de hook (A, B e C) falando a mesma coisa de formas diferentes, dentro do documento
+de Golden Thread.
 
 ### Padrão 4 — Ordem de escrita ≠ ordem do vídeo: mecanismo/oferta primeiro, lead por último
 Padrão explícito entre os copy chiefs: todos começam escrevendo o mecanismo — "é o coração; lead e
@@ -131,7 +134,12 @@ de acertar + público grande + dor forte e urgente) → mecanismo → personagen
 close → lead por último. - Helena de Guidi (nuance): na prática escreve tudo e reescreve a lead, mas
 defende que dá pra escrever a lead antes do meio, porque "a coisa" já está toda na pesquisa. - Derick
 Carneiro (truque de bloqueio): quando a argumentação não sai, começar pela background story — "escrever copy é como ligar uma torneira que faz tempo que não abre: primeiro sai a água podre, depois a limpa"
-(Derick Carneiro / João Campos). - Peter Kell: antes de escrever qualquer linha, junta as "peças do quebracabeça" numa planilha (problema, problemas emocionais, causa-raiz, solução) e valida se a ponte causaraiz→solução faz sentido.
+(Derick Carneiro / João Campos). - Peter Kell: antes de escrever qualquer linha, junta as "peças do quebracabeça" numa planilha (problema, problemas emocionais, causa-raiz, solução) e valida se a ponte causaraiz→solução faz sentido. - João Tafuri (#175) construiu oferta e mecanismo antes de escrever a VSL —
+"antes de criar o sistema, antes de qualquer coisa, eu preciso mapear" o mecanismo do problema. - Lucas
+Ramos (#178): "começo pela oferta"; a oferta é a primeira coisa que ele constrói, depois o body, e a lead é
+"outro rolê", feita por último, em volume. - Rodrigo Krueger (#182): "a lead é a última coisa que escrevo"
+— e também a última que define os pontos, porque "a lead vai vender o final"; ele começa pelo mecanismo
+da solução ou do problema.
 
 ### Padrão 5 — Microlead: o anúncio validado colado no início da VSL
 Tática recorrente e nomeada (termo popularizado por Stefan Georgi no Brasil): plugar um vídeo de 2-3
@@ -152,7 +160,10 @@ também a microlead da VSL; a microlead da Kelly Clarkson (vídeo com Whoopi Gol
 superior a tudo"; a microlead que vendeu múltiplos 8 dígitos abria com promessa muito forte de cara. -
 João/VTurb: no Brasil se testa só a metade de cima do lead porque a parte de baixo é sempre a mesma
 (conceito de micro lead do Stefan Georgi). - Bruna Rodrigues: venda em cascata — o hook vende a visualização do corpo do anúncio, o corpo vende a visualização da VSL, a VSL vende o clique; cada etapa só tem
-UM trabalho.
+UM trabalho. - André Xavier (#183) pega o criativo que mais escala (1 a 1,5 min), expande para 2 a 3
+minutos e coloca cru na frente da lead vencedora — gera congruência criativo → VSL e abre um loop ("o que
+vai acontecer?"). - Rodrigo Krueger (#182) replica os anúncios que mais escalaram (formato e mesma copy)
+no começo da VSL, em vez de só colar o anúncio.
 
 ### Padrão 6 — Congruência ponta a ponta do funil (criativo → lead → página → produto)
  • Felipe Ferreira: os ads mais escalados sempre foram extremamente congruentes com a VSL (gancho,
@@ -189,6 +200,11 @@ UM trabalho.
   orgânico → VSL com cara de orgânico → o lead segue se sentindo no mundo seguro dele e confia.
 
  • Divergência registrada: Paola Barbosa afirma que NÃO precisa haver congruência para vender — subiram o anúncio de um médico X numa VSL do médico Y, de oferta diferente, e vendeu (ver Divergências).
+
+ • Alef Marqs (#167): o mistério da VSL NÃO pode ser revelado no anúncio — ele cometeu esse erro:
+  anúncios que revelavam o mistério vendiam, "só que ele não vendia tanto, não escalava tanto, porque a
+  VSL ficava chata" — a pessoa saía antes porque o loop já estava fechado. "É tipo assistir um filme que tu
+  já sabe o final." O loop tem que ficar aberto no anúncio para a pessoa ficar na VSL tentando completar.
 
 ### Padrão 7 — A venda escondida: disfarçar a mensagem de vendas em conteúdo
  • João Rocha / host: toda a evolução dos formatos é uma tentativa de disfarçar a mensagem de vendas em
@@ -281,7 +297,9 @@ UM trabalho.
 
  • Braz Cardoso (contraponto ético): podcast/entrevista fake vende (foi criativo winner no projeto da
   Diandra), mas gera enxurrada de "fake!" e queima a credibilidade do expert — só usar formato
-  alternativo se for verdade.
+  alternativo se for verdade. - Lucas Ramos (#178) começa sempre com o básico (expert olhando para a
+  câmera, B-rolls) porque já viu VSL ficar "esquisita" e "cômica" em formato podcast/entrevista/narrado
+  integral; só testa formatos diferentes primeiro na lead.
 
 ### Padrão 9 — Superprodução com rosto virou o padrão brasileiro ("Brazilian Wave")
  • Igor Neves: regra dura — "não existe VSL sem rosto"; já comece no último nível de sofisticação porque a
@@ -416,6 +434,10 @@ UM trabalho.
 
  • João Campos (miolo): seção de credibilidade → "o segredo é fazer X" + 3-4 provas de tipos diferentes
   → "é por isso que você não teve resultado antes" → mecanismo da solução + 3 provas → oferta.
+ • João Tafuri (#175) constrói a VSL inteira sobre o "ciclo da sobrecarga" (o motivo pelo qual o público não
+  executa) e depois sobre o "código de Singapura" — uma única crença empilhada em pontos lógicos
+  (gradualização). Lucas Ramos (#178): a VSL é "uma sequência de 'faz sentido'"; a pessoa vai dando vários
+  "sins" até o sim final da compra; ele estrutura o mecanismo da solução em "o quê, por quê e como".
 
 ### Padrão 12 — Prova empilhada por tipo; prova demonstrativa é o elemento mais forte da VSL
  • Lucas Nóbrega: prova demonstrativa é o elemento mais forte que existe e o que separa uma oferta de
@@ -460,6 +482,13 @@ UM trabalho.
   sucesso da Golden Hippo com Gundry); sem médico, apoia noutro ativo: na VSL de tireoide o médico
   virou o INIMIGO ("o médico disse que meu exame estava normal e eu continuo mal") e usaram uma
   nutricionista como figura de credibilidade.
+
+ • Alef Marqs (#167): na VSL deles não há depoimento de alguém falando "eu tive tanto resultado" — é o
+  expert narrando a história do aluno, com imagem e @ do perfil. "Eu consigo fazer com que ele fique mais
+  interessante do que alguém aparecendo e falando." A prova aumenta porque é verificável (o @ está na tela
+  e alunos recebem perguntas de interessados confirmando). Lucas Ramos (#178): em nichos visuais
+  (confeitaria, emagrecimento), mostrar na prática em vez de falar teoricamente levou a retenção de 1º
+  minuto de 45% para 75%.
 
 ### Padrão 13 — Quiz: o funil da vez, sempre com mini VSLs dentro e 20+ etapas
 O quiz aparece como estrutura dominante do low ticket, e a inovação convergente é embutir mini VSLs no
@@ -512,4 +541,6 @@ camada de qualificação entre anúncio barato e VSL (Luisa Veloso); quiz antes 
 emoção negativa → neutra → positiva, pra pessoa entrar na VSL em estado emocional positivo (Gustavo
 Menezes, citando Alan do Nothing Held Back); quiz pós-VSL que "personaliza a fórmula" como parte da
 oferta (Diogo Ramalho); o quiz segue a mesma psicologia de uma VSL, só muda o formato de comunicação
-(Victor Xisto).
+(Victor Xisto). - Nathan Fuchs (#185): o funil principal da empresa passou a ser quiz antes da VSL —
+conversão de 1% para 2,5%, play rate de 55% para 95%+, retenção no pitch de ~20% para 50-60%; quem
+sairia da VSL sai no meio do quiz.
