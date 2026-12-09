@@ -47,6 +47,16 @@ Catálogo de formatos citados como validados
   público velho (Filipe Santana); formatos por geo: podcast no Brasil, UGC/receitinha na cozinha nos
   EUA; briefings separados por plataforma — TikTok reprova o que passa no Facebook (Bruna Campolina).
 
+ • Top 5 formatos que mais vendem em 2026 — saúde e renda extra (Marconi Romulo, #179): 1º react (green screen, depois tela dividida); 2º receita / faça você mesmo (DIY, demonstração); 3º caixinha de perguntas (testar a do Instagram e a do TikTok/enquete — só trocar a caixinha já diferencia o criativo); 4º voiceover (B-rolls na tela + narração); 5º podcast. Em 2025 o top 1 era receita/DIY. Ressalva: o ranking vale para saúde e renda extra; relacionamento e educação, testaria.
+
+ • Formatos de anúncio com IA (Rodrigo Krueger, #182): (1) Disney Pixar narrativo — jornada do herói (menino assistindo gurus, mãe batendo na porta, expert ajuda, reviravolta); (2) Disney Pixar musical — copy colada no Suno AI vira música (rap, pop, country); (3) clone de IA do expert — HeyGen para o avatar + Seedance 2.5 para naturalizar (gestos, sobrancelha), colocando o expert em cenários impossíveis (pulando de paraquedas); (4) claymation (massinha). Ferramentas: Higgsfield (com MCP, gera e salva na pasta do computador), Seedance 2.5. Custo: ~R$100 por anúncio de 1 min.
+
+ • "Homem das cavernas" (Rodrigo Krueger, #182): formato swipeado do Brasil — frases curtíssimas no estilo "Eu, João. Eu, VTurb. VTurb melhor que o mercado. Você, conversão baixa. Você clica no link, você compra." — com whiteboard ou slides. "Todo anúncio de homem das cavernas que a gente cria escala demais."
+
+ • Formato TV com slides (João Tafuri, #175): televisão passando slides com headlines ("Nova renda extra que chegou", "Novo sistema que chegou de Singapura", "R$ 300 por dia"), objeções ("mesmo que você seja CLT, que seja mais velho") e uma demo da IA. Também funciona a variante no computador.
+
+ • UGC antiguru "desmascarando golpista" (João Tafuri, #175): o melhor formato de 2026 para a operação. Abrir com "Desmascarando mais um golpista da internet" / "Esse cara devia ser preso depois de falar isso" — o público de renda extra já espera golpe e para o scroll; depois revelar que achava que era golpe, mas não era, e deixar o vídeo do expert rodar com o CTA. Tafuri grava ele mesmo (não o expert) e já testou de capacete ("abre a viseira e começa"). Regra dele: pegar um criativo validado, botar 5 pessoas da equipe para fazer UGC em cima — num caso, 1 das 5 pessoas funcionava em todos os criativos e virou função fixa gravar.
+
 Hooks e ângulos (exemplos literais validados)
  • Hooks incongruentes: "comi um doce pós-almoço e perdi 3 quilos em uma semana"; "fui pra academia
   60 dias fazendo dieta e engordei 3-4 quilos"; POV "monjaro de pobre, emagreci 6 quilos em 17 dias"
@@ -103,6 +113,10 @@ Hooks e ângulos (exemplos literais validados)
  • Anúncio sem CTA: termina em curiosidade como capítulo de novela — a decisão de clicar é DELA; o
   "saiba mais" resolve (Luisa Veloso/Bruna Rodrigues). Contraste com CTA explícito em Divergências.
 
+ • Tipos de gancho — ranking (Marconi Romulo, #179): 1º review ("testei esse novo sistema e fiz X" — falar do método/mecanismo, nunca do nome do produto para público frio; variação: "dia 2 testando..."); 2º polêmica (ex.: "massagista é igual a garota de programa", com transição no body — dosar, senão vira briga nos comentários sem clique); 3º direto ("por R$ 67 vou te ensinar a lista de formatos..."; "você é dono de hotel com mais de 20 quartos?"); 4º causa e efeito ("se você tem dificuldade para dormir, faça esse exercício" — minitutorial cuja parte 2 ou 3 é o mecanismo). Combinação recomendada: gancho de review + formato react.
+
+ • Hooks de B-roll/clipping (Rodrigo Krueger, #182): time de clipping produz Reels orgânicos com B-rolls do dia a dia do expert (entrando no carro, saindo da loja), texto na tela e música em trend; esses clipes de 5 a 10 segundos vão na frente do anúncio como hook — hook rate de 60% a 70%.
+
 Estruturas/frameworks de criativo
  • AIDA: gancho → body (interesse+desejo) → CTA; objetivo = vender a visualização do quiz e plantar a
   crença no mecanismo (PH); Eduarda Medina também roda AIDA.
@@ -152,6 +166,14 @@ Estruturas/frameworks de criativo
   só modelar a estrutura já funciona (Derick Carneiro); duas empresas diferentes com a MESMA estrutura
   de copy = padrão transferível (Luisa Veloso); lead reciclada de clássico: "dois irmãos do WSJ" virou
   "duas irmãs gêmeas" (Diogo Gomes/host).
+
+ • Fórmula do gancho e estrutura de corpo (Matheus Lourenço, #171): gancho = ângulo + benefício ou dor. Ângulo é o tom/posicionamento (notícia: "pesquisadores de Harvard descobriram..."; fofoca: "você viu que o povo lá de Harvard descobriu..."; segmentação: "se você sente..."; história: "essa é a dona Maria, ela sentia..."). Não reinventar a roda: modelar o gancho validado do concorrente ou do orgânico viral; no máximo 3 ganchos por corpo. Corpo: frustração → solução → spoiler do mecanismo → 3 passos → CTA. A "tese do criativo" (big idea do anúncio) é a estrutura argumentativa escolhida (ex.: passo a passo/minitutorial). 3 formas de construir o corpo: (1) modelar o body de um concorrente escalado (transcrever, identificar os elementos — problema, prova, analogia — e repetir a estrutura com outros elementos); (2) trazer o formato do orgânico e mexer na estrutura da copy; (3) construir do zero (só para copywriter avançado), mantendo a estrutura invisível que já funciona e variando/intensificando os elementos.
+
+ • CTA — 3 estilos + duplo CTA (Matheus Lourenço, #171): direto ("clica em Saiba Mais e assiste a aula"); com urgência/escassez ("a aula pode sair do ar"; "eu poderia vender por R$97"); duplo CTA (primeiro CTA direto + lista de curiosidades do que vai aprender na aula + segundo CTA, com prova e "fechamento de compromisso": "vai lá, assiste, depois volta aqui e me conta"). Empilhamento de CTA: já testou até 3 CTAs num criativo; criativos mais longos perdem entrega na mídia. A construção do CTA foi o que travou o criativo da repescagem (CTR 1,2% vs 3,6% do campeão).
+
+ • Estrutura de criativo da operação (João Tafuri, #175): gancho com a promessa → "mesmo que" (objeções) → explicação do mecanismo → prova → CTA para a próxima página (não vende aula no CTA, salvo exceções). Ou formato ranking: "formas de fazer dinheiro na internet", com o Sistema Singapura em 1º lugar e todo o resto desqualificado (ilegal, trabalhoso ou imoral).
+
+ • Autoridade dentro da história, não como bloco (Alef Marqs, #167): em vez de parar para dizer "sou palestrante do Hotmart", embutir no CTA: a aula era conteúdo que ele "só falava em palestras no Hotmart Fire ou em consultorias para grandes empresas, tipo a Localiza ou o Sebrae" e agora está liberada de graça por causa de um desafio (meta de 100 pessoas com 100.000 seguidores). Autoridade + valor + escassez numa frase só, sem parecer autopromoção.
 
 Táticas de escala e renovação
  • Variação de microlead (Davi Meurer): trocar só o hook OXIGENA; trocar a LEAD inteira (15-30s, argumento completo) muda o público e cria criativo NOVO capaz de DOBRAR o gasto; validam leads
@@ -226,6 +248,48 @@ Táticas de escala e renovação
  • Comprar comentários positivos no Spark Ads pra efeito manada; em oferta black, desativar comentários
   da 2ª/3ª campanha em diante (Henrique Paixão/João Lucas).
 
+ • Levas com função — validação, escala e manutenção (Matheus Lourenço, #171): (1) Validação: 5 corpos com 2 a 3 ganchos (mínimo 1, ideal 2, máximo 3 por corpo), variando as 2 variáveis que validam um criativo — formato e estrutura do corpo; "a gente não desiste de nenhuma VSL aqui sem testar pelo menos 50 criativos". (2) Escala: depois que um criativo validou, isola as variáveis — mesmo formato com bodies diferentes, e mesmo body em formatos diferentes (5 bodies × 2 ganchos, cada um em formato diferente); "o primeiro criativo que você acerta dificilmente é a melhor versão dele" (um criativo que vendeu R$1 milhão no mês vendeu R$1,2 milhão no mês seguinte com uma ramificação, segundo ele). (3) Manutenção: microvariações de copy (nomes chicletes, mecanismos, intensificações) produzidas em volume com IA — voz do expert clonada no ElevenLabs + takes antigos categorizados, formato narrado — sem passar pelo expert; o que validar vai para o expert regravar em formato. "Os nossos experts só gravam criativos que já foram validados." A manutenção só começa depois de uns 30 criativos testados e algo funcionando; antes disso, foco em validação. Em operação de 7 dígitos: toda semana uma leva de escala e uma de manutenção, e a cada 15 dias uma de validação.
+
+ • Variações verticais e horizontais (Matheus Lourenço, #171): verticais = o expert regrava (formato diferente com mesmo corpo; corpo diferente no mesmo formato) — escalam; horizontais = vão direto para a edição (mudar estilo de edição, trilha, empilhar gancho, plugar um gancho bom num criativo com gancho fraco) — aumentam a vida útil. Protocolo: mínimo 10 de cada quando o criativo chega na fase 3.
+
+ • Repescagem de criativos (Matheus Lourenço, #171): na quinta-feira, o gestor traz os 6 a 8 criativos que passaram da fase 1 (validação) mas travaram na fase 2 (pré-escala) — "se não vendeu, não entra na repescagem". Numa planilha, olham 7 métricas — play rate, hook rate, hold rate, CTR, CPM, CPI e CPA — pintadas de verde/amarelo/vermelho comparando com o criativo campeão da própria conta (benchmark interno, não de mercado). Cada métrica aponta um elemento de copy: CPM alto → formato; CTR baixo → construção do CTA; hook rate → ângulo/dor/benefício do gancho; hold rate → edição e dinâmica do corpo. Exemplo: criativo com 5 das 7 métricas melhores que o campeão, mas CTR de 1,2% contra quase 4% do campeão — o CTA era "clica em Saiba Mais para ver o vídeo" vs. o campeão que induzia ("os resultados vieram porque viram a aula... liberei de novo algumas vagas").
+
+ • Reteste de criativos antigos (Matheus Lourenço, #171): a cada 3 meses — limpar metadados, acelerar 1 segundo, ressubir; criativo dele de mais de 1 ano atrás seguia no top 5 de vendas do ano.
+
+ • UGC barato para destravar CPM (Matheus Lourenço, #171): quando o CPM aperta mesmo com VSL de métricas excelentes, contratar uma leva de 15 a 20 criativos UGC (R$40 a R$50 cada, via 99Freelas) com o criador fazendo o vídeo inteiro (não só o gancho). Derrubou o CPM da conta inteira e os outros criativos voltaram a performar.
+
+ • Formato muda o lago (Matheus Lourenço, #171): o mercado é um bosque com vários lagos; mudar só o gancho ("se você é mãe...") ajuda, mas mudar o formato muda o posicionamento — pesca em outro lago. Ex.: para pescar mães, olhar que formato as influencers de maternidade usam (ex.: diálogo consigo mesma) e trazer esse formato para o anúncio.
+
+ • Microvariação que venceu — óculos (Matheus Lourenço, #171): 4 últimos criativos vencedores gravados de óculos; Prissiane nem usa óculos — de óculos parecia "mais uma professora que está ensinando", retinha mais na VSL e convertia mais upsell; outra expert: 3 últimos vencedores de roupa preta e cabelo preso.
+
+ • Primeira variação a testar num criativo validado: o formato (Marconi Romulo, #179) — ex.: pegar a mesma copy de podcast e transformar em voiceover com takes/B-rolls, ou colocar a headline numa caixinha de perguntas. A variação de avatar é mais arriscada em ofertas sem rosto (black) e depende do formato (react e podcast carregam o avatar).
+
+ • CTA do criativo com gatilhos (Marconi Romulo, #179): não mandar só "clica no botão"; colocar urgência, escassez ou prova no CTA para fazer a pessoa clicar agora.
+
+ • Teste 1-3-1 em CBO (Lucas Ramos, #178): 1 campanha, 3 conjuntos idênticos, o mesmo anúncio dentro de cada um; público aberto; meio ticket por dia, por 2 dias (1 ticket total). 2+ vendas em 2 dias = ROI 2+ → pré-escala (sobe 20-30% de orçamento); 1 venda = deixa um 3º dia; 0 vendas = mata direto. Nomenclatura: data + AD01 + "[teste]".
+
+ • Campanha "Melhores anúncios da semana" (Lucas Ramos, #178): fase 2 — 1-3-X com os validados da semana competindo entre eles, com 75% do ticket (para ter fôlego no 2º dia se não vender no 1º). Nunca desativar a campanha de teste que está dando ROI; as duas rodam juntas.
+
+ • Ressuscitar campanhas vencedoras (Lucas Ramos, #178): campanha que já escalou (R$5 mil, R$10 mil/dia) e caiu nunca é morta — deixa com R$30 de orçamento; depois de ~1 mês, se gastar R$150 na semana e vender R$500, volta a escalar (R$100, depois mais). A campanha dele de 22 de agosto do ano anterior já desescalou e reescalou "umas 5, 6 vezes, no mínimo" e ainda chega a R$3 mil a R$4 mil por dia.
+
+ • Desescala gradual, não pausa (Lucas Ramos, #178): quando a campanha cai de ROI 2,2 para 1,9, 1,8, ir baixando o orçamento na mesma frequência com que subia (20-30%); só reduzir drasticamente se der negativo.
+
+ • Análise de tendência por janela móvel (Lucas Ramos, #178): comparar o ROI dos últimos 7 dias de ontem com o de hoje (ex.: dia 10-17 vs. dia 11-18) para decidir subir, manter ou baixar em massa — com 120 campanhas ativas, não dá para analisar uma por uma.
+
+ • Reativar criativos desativados com VSL nova (Lucas Ramos, #178): "Meus maiores picos de escala foram quando acertei uma VSL e comecei a reativar criativos que estavam desativados porque tinham ido mal. Com a nova VSL, foram muito bem."
+
+ • Aumentar hook rate com introdução (Lucas Ramos, #178): pegar um anúncio bom com hook rate ruim (20-25%) e colocar uma introdução ("Olha o que esse cara falou nesse vídeo") para subir para ~60%; "não vai dobrar o resultado, mas vai aumentar bastante".
+
+ • 15 anúncios únicos na validação, não 3 hooks por body (Lucas Ramos, #178): na primeira leva, 1 hook + 1 body por anúncio — testar 15 narrativas diferentes, não 5 bodies com 3 hooks cada ("você está queimando basicamente a mesma ficha 3 vezes"). Os 3 hooks por body ficam para a fase de escala.
+
+ • Creative stacking com IA (Rodrigo Krueger, #182): a IA edita o vídeo, pluga o hook validado na frente e sobe na campanha; ele só valida se faz sentido. Cada anúncio tem numeração (215, 216, 217...) e vai para uma planilha com fingerprint único.
+
+ • Subir criativo novo sempre em campanha nova, às sextas (André Xavier, #183): nunca subir em campanha que já roda — "o Meta pode levar meses para dar espaço a um criativo novo" numa campanha existente; numa campanha nova a otimização é mais rápida. Melhores dias: sábado, domingo e segunda; por isso subir na sexta.
+
+ • O body vende, o hook não salva criativo ruim (Luan Chendes, #168): "o que vende é o corpo, é o body, não é o hook. O hook vai chamar atenção, mas o que vai vender é o body". Regra: cada anúncio é uma ideia; só copywriter sênior entrega 3 hooks + 1 body, porque o júnior/pleno não sabe fazer hook e body bons.
+
+ • React de autoridade (Gustavo Lopes / João Tafuri, #174 e #175): gravar no mesmo dia em que a autoridade fala (o 241 foi gravado no dia em que Marçal falou da Shopee no canal Foco): "Olha o que o Marçal falou para ganhar dinheiro" → entra o expert: "Conheço um cara que ensina exatamente isso". Variações do 241 continuam rodando.
+
 Espionagem: ferramentas e hacks específicos
  • Ferramentas citadas: Ad Volt + Deep Tube na daily (Denis Pereira/Sarah Lima); DeepTube — busca por
   TRANSCRIÇÃO do vídeo, anúncios de até 10h atrás, baixa vídeos do YouTube (Hytallo Soares/Álvaro
@@ -252,6 +316,14 @@ Espionagem: ferramentas e hacks específicos
    imagem = leilão contra escalado + penalização (Marcelo Ornelas); nos EUA, plágio literal comprovado
    transfere a comissão pro dono (Guilherme Bifi); "os caras te pegam" (Thiago Boeira); 70 plagiadores
    mataram uma oferta que só tinha UM criativo (Pedro Andrade).
+
+ • Espionagem no TikTok Creator Search Insights (Marconi Romulo, #179): buscar o assunto (ex.: "ganhar dinheiro"), filtrar por idioma (português, inglês, espanhol), ver os assuntos com alta de interesse (ex.: "como ganhar dinheiro com TikTok Lite" com 1.000% de interesse) e os vídeos viralizando sobre eles nos últimos 7 dias; serve para gancho e formato, e para detectar ofertas nascendo.
+
+ • Espionagem por concorrência indireta (Marconi Romulo, #179): pegar ideias de nichos adjacentes e adaptar (ex.: lista de formatos favoritos do algoritmo para viralizar, da Hanna Franklin, adaptada para "lista de formatos favoritos do Facebook"; conteúdo de viralização adaptado para criativos). "As melhores ideias são junção de coisas que não fazem sentido."
+
+ • Burner profile (Rodrigo Krueger, #182): perfil secundário no Instagram, Twitter/X e YouTube que só segue concorrentes e o expert; curtir/salvar só o que tem a ver com o que quer modelar, para o algoritmo entregar referências (não entrar em "modo zumbi" ou o perfil se perde). "A IA não vai conseguir identificar isso, porque a galera está sempre criando coisas novas."
+
+ • Spy no Anstrex — força e gravidade (Anthony Carreiro, #170): força = quanto o anúncio já escalou (ex.: 5.000); gravidade = quão em alta ele está hoje (ex.: 500 de força e 500 de gravidade = rodando hoje e dando bom; 5.000 de força e zero de gravidade = escalou muito, mas não roda mais). Também olha a data inicial/final e o conjunto de anúncios do nicho para achar o ângulo comum. Usa o Anstrex todo dia (filtro Taboola + Estados Unidos + palavra-chave do nicho).
 
 Produção, equipe e gente
  • Divisão copy de ads vs copy de VSL nasceu na Six por eficiência (copywriter ruim de VSL que validava
@@ -292,6 +364,26 @@ Produção, equipe e gente
   mente (Kelly Eleto). Método da Luíza (Six): gasta mais tempo ANALISANDO retenção do que
   escrevendo — recombina hooks e bodies "coisa de engenheiro" (Lucca Cristovam).
 
+ • Setor de criativos (Matheus Lourenço, #171): "95% do mercado enxerga o criativo de um jeito errado" — como uma demanda do copywriter. A virada: criar um setor de criativos, com copywriter de criativo, editor e gestor de tráfego dentro dele, e o expert com a principal tarefa de gravar. O setor tem rotinas próprias (esteira semanal, call de análise, repescagem), KPIs próprios (volume e assertividade por copywriter/editor) e comissionamento (a partir de R$15 mil de lucro por anúncio no mês). "Se a gente tem um funil focado em aquisição, o 80/20 desse funil é aquisição. E onde temos o primeiro ponto de contato com esse cliente? No criativo."
+
+ • Esteira criativa semanal (Matheus Lourenço, #171): segunda — call de front end (direção da semana + KPIs de produção: volume e assertividade por copywriter/editor); terça — copywriter entrega as copies (head de copy revisa e organiza tudo num documento único para gravação); quarta/quinta — gravação (dia fixo na agenda do expert: "hoje vou gravar criativo", não "sobrou 30 minutos"); quinta/sexta/sábado/domingo — edição; sexta/sábado — entrega; segunda/terça — gestor sobe. Testar criativo no início da semana (em renda extra o fim de semana é pior, segundo ele).
+
+ • Contratação do setor de criativos (Matheus Lourenço, #171): 3 pessoas cruciais — copywriter de criativo, editor e gestor de tráfego (+ o expert, que já é da operação). Não precisa de gerente de projetos no início. Clareza (só criativo, não "tudo"), diretriz (modelo de documento, entrega toda terça) e cultura (rotinas). Editor é mais fácil de treinar que copywriter ("a edição é muito visual"); o irmão dele, com menos de 1 mês de editor, acertou o criativo que mais vendeu na semana. Comissão para copywriter (e, segundo ele, são a única operação white com expert que paga comissão para copywriters e editores).
+
+ • Documento do criativo (Matheus Lourenço, #171): Google Docs com guias; cada criativo numa guia; formato, referência (link), briefing de gravação, briefing de edição em comentários. Regra dele: se o documento vier desorganizado (até a fonte errada — Helvetica 12), nem lê; manda refazer.
+
+ • Escrita dopaminérgica (Matheus Lourenço, #171): parágrafos de 2 a 3 linhas no máximo, com trocas de take indicadas no documento; o expert lê a frase, internaliza, olha para a câmera e grava take a take — sem teleprompter ("fica muito natural"). Tom do expert: escrever como ele fala (sotaque, vícios de linguagem, erros de português se ele fala assim); ler a copy em voz alta depois de pronta para testar se soa como ele.
+
+ • Expert sniper (Matheus Lourenço, #171): com as levas de manutenção por IA (voz clonada + takes antigos), o expert só grava o que já validou — "transforma o especialista num sniper". Isso também tira a pressão/frustração do expert de gravar coisas que não funcionam.
+
+ • Rotina semanal de criativos — método da Prisciane Pereira (Rodrigo Krueger, #182): segunda: call de 30 min com dump de formatos + top 5–7 anúncios por CPA; terça: escrever 5 a 7 copies (com o formato de referência em destaque para o expert assistir antes de gravar); quarta: expert grava; quinta: edição da primeira versão; sexta: subir no tráfego. "Toda segunda a gente sabe que tem que fazer uma call de meia hora só para falar de anúncio, que é o 80/20 da operação."
+
+ • 1 editor para cada copy de criativo (Reinaldo Medeiros e Bruna Campolina, #177): no time de criativo, cada copy tem seu editor dedicado; o mesmo para VSL (copy chief + time de edição de VSL separado).
+
+ • Assertividade como régua de copywriter (Luan Chendes, #168): de 10 ads, quantos vendem ao menos uma venda; abaixo de 50%, "o teu trabalho precisa melhorar"; acima de 50%, "tá top".
+
+ • Copy de anúncio (Rodrigo Krueger, #182): baixar o anúncio/formato de referência, a IA transcreve e gera a primeira versão para o nicho/expert; ele lê em voz alta como se fosse o expert, corta e reescreve manualmente. Estrutura: hook, body, CTA — e o conteúdo orgânico vira anúncio ao passar pelo AIDA mantendo cara de orgânico. Referência citada: perfil "The School of Hard Knocks" (entrevistas com bilionários).
+
 Plataformas específicas
  • YouTube: criativo é o 80/20 indiscutível — mesmo funil, troca criativo e vai de zero a ROI 2-3 (Denis
   Pereira); NÃO reaproveitar criativo do Facebook (30-40s derruba CTR e retenção da VSL — 99% não
@@ -321,6 +413,16 @@ Plataformas específicas
   native é operacionalmente mais simples que Facebook e dá mais combinações de teste (Rodrigo Dias);
   advertorial de listicle "os 5 melhores suplementos de 2025" sendo afiliado dos 5 (Caio Calderaro/host).
 
+ • Hierarquia do funil Taboola: oferta > presell > headline > imagem (Anthony Carreiro, #170): "a presell é mais importante do que os criativos. A presell e a oferta, os criativos vão ser o terceiro lugar. E a headline é mais importante do que a imagem". A imagem é o hook (chama atenção, satura rápido); a headline é o corpo (qualifica, dura mais).
+
+ • Presell em formato entrevista (Anthony Carreiro, #170): hook (headline + imagem + contexto, o 1º parágrafo, que liga uma notícia real ao expert) + body em formato de entrevista entre jornalista e expert, com foto de cada um, como se fosse preview de um podcast; explica mecanismo do problema e da solução, CTA, e depoimentos/comentários de Facebook depois do 1º botão. ~600-700 palavras, ~3 trocas de cada lado. Validado em 10+ nichos; a presell tem que ser 100% congruente com a VSL.
+
+ • Anúncios 100% genéricos no Taboola (Anthony Carreiro, #170): "anúncio pra mim ali no Taboola é 100% genérico. É curiosidade no limite" — às vezes até no ângulo contrário à solução (a VSL é do mel e o anúncio bate no mel). A mesma imagem roda em todos os nichos (o velho tomando azeite — "Gut Gut" — roda em emagrecimento, rejuvenescimento, memória e ED); só a headline muda, por nicho.
+
+ • Ângulos por nicho no Taboola (Anthony Carreiro, #170): memória = imagem de velhinhos + headline "a perda de memória foi associada a esse hábito comum"; emagrecimento = 100% focado na solução/receita (ex.: "Baking Soda, a nova forma de perder peso sem fazer exercício"). "Os ângulos que funcionam em um não funcionam em outro".
+
+ • Microvariações de headline (Anthony Carreiro, #170): pega as top headlines do spy e faz microvariações trocando uma palavra (ex.: "pescoço de tartaruga recentemente foi associado a uma comida comum" → "pés de galinha recentemente foi associado a uma bebida comum").
+
  • Google Search: anúncio precisa parecer "loja oficial" (medo de site falso aumenta CTR da oficialidade);
   título = a exata pergunta digitada (Caio Calderaro); em pesquisa não existe criativo visual — o
   "criativo" é headline/descrição alinhada à keyword, mais barato de testar (Yuuji Brito).
@@ -340,6 +442,10 @@ Plataformas específicas
    resetam ao trocar (Marco Burgin); thumb: olhar pequena, cor complementar à dos concorrentes, tampar
    o título e ver se a imagem conta a história (Marco Burgin); long tail: "como subir campanha de captação
    para X" gera lead perpétuo desde 2019 (Sérgio Fernandes).
+
+ • A ideia do conteúdo escolhe o público (Braz Cardoso, #173): conteúdo sobre GTA atraiu crianças; conteúdo de saúde atraiu só médicos (lead de R$700-800 no pago). Três pilares da ideia: pautas quentes, dores universais (filho, relacionamento, saúde) e pautas quentes de nicho (ex.: Mounjaro em emagrecimento/saúde).
+
+ • Conteúdo não é vitrine, é canal de aquisição (Braz Cardoso, #173): Instagram gera aquisição direta (venda por DM/ManyChat e link da bio) e awareness. Não postar todo dia no começo: 1 vídeo por semana com qualidade; stories só quando já há audiência chegando — "postar story para ninguém ver" é preciosismo de iniciante. Não postar vídeos curtos de 7 segundos ("leia a legenda") — trazem público desqualificado.
 
 Influencers, creators e produto físico
  • Influencer grande não vende mais em stories único: precisa storytelling de 15-30 dias usando o produto;
@@ -372,6 +478,10 @@ Influencers, creators e produto físico
   Grupo Astron subiu bastante; face swap em vídeo real, mulher falando do marido pra render
   cinematografia de casal (Rafael Pires de Lima).
 
+ • Depoimento como história no anúncio (Alef Marqs, #167): cada anúncio tem cerca de 5 depoimentos, mas contados como história pelo expert, não citados: Gabi (odiava criar conteúdo → 100.000 seguidores em 3 meses); Pati (medo de aparecer, menos de 200 seguidores, vídeos de 200.000/400.000/1 milhão de views — cresceu só 2.000 seguidores, mas conecta com a objeção "tenho poucos seguidores"); Nathan (nicho de trator → 100.000 seguidores em 3 meses). Escolher o depoimento pela conexão com a objeção, não pelo maior número.
+
+ • Influencer como formato (Matheus Lourenço, #171): contratar influencer com formato replicável para mandar para a sua VSL (ex.: Alberton entrevistando a Pri — vendeu no Meta e foi melhor ainda no YouTube/Google) ou modelar o formato dele. Um criativo com bonequinhos (Homem-Aranha vendendo na Shopee) foi rejeitado por direitos autorais — cuidado com personagens protegidos.
+
 IA: workflows completos
  • Esteira com Dify/Flowise (Alan Nicolas): scraping do site + VSL → extrai ângulos/mecanismos/big idea
   → busca 10 papers e resume → 1 criativo por paper → variações no estilo Schwartz/Georgi/Hopkins +
@@ -395,3 +505,7 @@ IA: workflows completos
   Runway/Pika (Thales Laray). Vídeo personalizado em escala: reutilizar por nome no banco em vez de
   gerar 10 mil (Thales Laray/João Campos). Avatares de IA no BR: testar 10 avatares de uma vez, um se
   destaca (João Campos). IA faz o trabalho grosso, nunca o final (Lucas Nóbrega).
+
+ • Automação do teste de ofertas por API do Meta (Guilherme Chagas, #181): subir campanhas com budget máximo, quantidade de anúncios e contas diferentes de forma automática; otimização por regras (ex.: aumentar budget em 30% ou 100% conforme initiate checkout e CPA, no horário em que a campanha historicamente vende mais). Chagas ressalva que tráfego muda muito (bloqueios, metodologias) e que a automação ali ainda está sendo descoberta.
+
+ • Infra automática de oferta nova (Guilherme Chagas, #181): da oferta no ClickUp, puxar nicho e produto, construir a página e embedar o vídeo da VTurb sem depender de dev; antes, um dev fazia A/B de página e montagem de página e a oferta ficava 1 a 2 dias parada.

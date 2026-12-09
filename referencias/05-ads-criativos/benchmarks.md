@@ -123,6 +123,28 @@ Corredor polonês         ~25 conteúdos de 2-3 min por ciclo de 60 dias; 5     
 
 Grava por locação        3-4 vídeos + troca de roupa                                 Leandro Ferrari     evitar percepção de repetição
 
+Meta de produção do setor de criativos60 criativos prontos por semana                         Matheus Lourenço (#171) Operação dele (2 copies de criativo + 4 editores)
+MVP de produção               15 criativos por semana                                 Matheus Lourenço (#171) Para quem está começando (1 copy + 1 editor)
+Mínimo antes de desistir de uma VSL50 criativos testados                                   Matheus Lourenço (#171) "Não desiste de nenhuma VSL sem testar pelo menos 50 criativos"
+Ganchos por corpo             mínimo 1, ideal 2, máximo 3                             Matheus Lourenço (#171) Acima de 3, "está de sacanagem"
+Comissão do copywriter de criativopiso de R$15 mil de lucro por anúncio no mês            Matheus Lourenço (#171) A partir desse lucro, recebe comissão
+Criativos por semana          50 a 100                                                Gustavo Lopes / João Tafuri (#174/#175)80% variações, 20% novos; terça grava, quarta edita, quinta sobe
+Variações por semana (fluxo antigo)90                                                      Braz Cardoso (#173)     Fluxo antigo; no atual (pós-Andromeda): 15-20 anúncios novos do zero/semana
+Criativos testados por dia    25 a 30 por oferta; até 150 no total                    Reinaldo e Bruna (#177) 4 a 5 ofertas ao mesmo tempo
+Criativos testados no ano     quase 2 mil                                             Lucas Ramos (#178)      Operação de infoproduto white
+1ª leva de validação          15 anúncios únicos                                      Lucas Ramos (#178)      1 hook + 1 body por anúncio
+Assertividade do teste de criativos~40% dão ROI 2+; ~20% escalam de verdade                Lucas Ramos (#178)      Fase 1 do teste 1-3-1
+Gravações novas por semana    5 a 7 (viram 30 a 35 anúncios)                          Rodrigo Krueger (#182)  Via creative stacking
+Criativos por oferta por semana50 a 130                                                André Xavier (#183)     Média das operações em que ele atua
+Pack de validação por oferta  30 a 50 anúncios                                        Luan Chendes (#168)     "Precisa dar um cheirinho" antes de produzir mais
+Assertividade de copywriter — piso50% dos ads com ao menos 1 venda                        Luan Chendes (#168)     Régua cobrada do time na BH
+Assertividade de Amanda Khayat80% (de 10 anúncios, 8 vendem)                          Luan Chendes (#168)     Copywriter da BH
+Escala com poucos anúncios ativosR$40 mil a R$100 mil por dia com ~20 anúncios ativos    Matheus Lourenço (#171) "Ter 200, 300 anúncios ativos nem sempre é sinal de escala"
+Pré-escala (ticket R$297)     15 a 20 vendas por dia (≈ R$100 mil/mês)                Matheus Lourenço (#171) Abaixo disso, foco em levas de validação
+Protocolo de escala (criativo fase 3)mínimo 10 variações verticais + 10 horizontais          Matheus Lourenço (#171) Verticais escalam; horizontais aumentam a vida útil
+Reteste de criativos antigos  a cada 3 meses                                          Matheus Lourenço (#171) Limpar metadados, acelerar 1 segundo, ressubir
+Call de análise de criativo   40 minutos cronometrados                                Matheus Lourenço (#171) Quarta-feira; no máximo 2 a 3 ações práticas
+
 Performance (CTR, CPC, CPA, ROAS)
 
 MÉTRICA                     VALOR                                                  QUEM                   CONTEXTO
@@ -220,6 +242,21 @@ Hook rate "mina de ouro" validado com 40% → troca gancho e ROAS 2             
 Gancho transplantado        50% retenção 3s em criativo não validado →              João VTurb               gancho bom não morre
                             corpo com CPL bom
 
+Hook rate (benchmark interno) já bateu 80%; média 60%; 40% = abaixo da média          Matheus Lourenço (#171) Comparar consigo mesmo, não com o mercado
+CTR — campeão vs. travado     ~3,6% vs. 1,2%                                          Matheus Lourenço (#171) Repescagem: 5 de 7 métricas melhores, CTR 3x menor por causa do CTA
+CTR de criativo em escala     4% a 5%                                                 João Tafuri (#175)      VSL antiga sustentada por esses CTRs
+Play rate do criativo (ideal) Acima de 80%, para todos os nichos                      Marconi Romulo (#179)   Reproduções ÷ impressões; "a métrica que tem menos variável possível"
+Conversão do corpo do criativoVendas ÷ quem viu 75% do corpo                          Marconi Romulo (#179)   Ensinado por João Carrião; mede se o criativo traz lead qualificado
+Hook rate bom / OK / ruim     40–50% / 30% / abaixo disso                             Rodrigo Krueger (#182)  Hook rate = 3s ÷ alcance
+Hook rate de B-roll lifestyle 60% a 70%                                               Rodrigo Krueger (#182)  B-roll do dia a dia do expert + texto na tela + música em trend
+CTR de anúncio estilo capa de Netflix5% a 6%                                                 Rodrigo Krueger (#182)  Ideia de Guilherme Wrights: Pinterest + cara do expert no pôster
+CTR de criativo de imagem (2017-2018)17%                                                     João Campos (#179)      Imagem estilo WikiHow (Renova 31), com quiz fazendo a qualificação
+CPC mobile no Taboola         ~US$ 0,05 (≈ R$ 0,25)                                   Anthony Carreiro (#170) Clique no Taboola
+Custo de anúncio com IA       ~R$ 100 por anúncio de 1 min                            Rodrigo Krueger (#182)  Higgsfield/Seedance; "se masterizar, pode ficar mais barato"
+UGC para destravar CPM        R$40 a R$50 por vídeo; leva de 15 a 20 criativos        Matheus Lourenço (#171) "Derrubou o CPM brutalmente da conta inteira"
+Lead de saúde orgânica (valor)R$ 700 a R$ 800                                         Braz Cardoso (#173)     Quanto custaria o lead médico no pago
+Mudança de público por formatoAudiência de 80% masculina para 60% masculina           Marconi Romulo (#179)   Criativo estilo skin care (protetor solar, toalha na cabeça)
+
 Casos de escala por criativo (faturamento/investimento)
 
 CASO                                   NÚMEROS                                                         QUEM
@@ -303,6 +340,17 @@ Wikihow linear (perna + ponto rosa)      levou a ~R$100 mil/mês como afiliado  
 Ícaro (ângulo profissão de copywri‐      R$27 milhões escalados                                         Tiago Filemon
 ting)
 
+Criativo 241 (react Marçal)   "alguns milhões" no bolso; salto de R$20 mil para R$100 mil/diaGustavo Lopes (#174)    React ao vídeo do Marçal mandando vender na Shopee
+1 criativo — lucro gerado     R$ 2 milhões; outro R$ 3 milhões                        Lucas Ramos (#178)      "Só 1 criativo, deu de lucro R$ 2 milhões, R$ 3 milhões"
+20 melhores criativos — participação no faturamento80%                                                     Lucas Ramos (#178)      "Se pegar os 20 melhores, são responsáveis por 80% do faturamento"
+Um único anúncio — vendas     Mais de R$ 30 milhões                                   Luan Chendes (#168)     Anúncio da Amanda Khayat
+Anúncio "Pare de postar no Instagram..."vendeu mais de R$1 milhão                               Alef Marqs (#167)       Hook: "Postar todos os dias para crescer foi a pior dica que eu já recebi"
+Variação vertical de criativo validadode R$500 mil para R$2 milhões por mês                   Matheus Lourenço (#171) Potencial citado para variações verticais
+1º criativo a vender R$1 milhão no mêsformato narrador com voz de IA (Prissiane)              Matheus Lourenço (#171) Formato visto num vídeo do Instagram; gestor subiu sem CTA e explodiu
+Pico de faturamento diário    R$100 mil, R$150 mil, até R$200 mil por dia             Matheus Lourenço (#171) Depois da virada para o setor de criativos
+Kate Club (SaaS infantil católico)50+ conversões em menos de 3 dias; ticket R$297         Matheus Lourenço (#171) Formato Todo Mundo Odeia o Chris; funil de página estática, sem VSL
+Anúncio Resilia (Disney Pixar)7 minutos, direto para checkout; Resilia US$30 milhões/mêsRodrigo Krueger (#182)  Anúncio em formato de música (Suno AI)
+
 Duração, estrutura e cadência
 
 MÉTRICA                               VALOR                                                                QUEM
@@ -352,3 +400,10 @@ Vida útil Ana Neves                   ~2 semanas                               
 Corpo validado                        roda 2+ meses com hooks novos                                        Mateus Moreira
 
 Ramp de copy de ads                   quem deu certo gerou resultado em até 2 meses                        Arthur PC
+
+Duração média do criativo     1 min a 1 min e meio, até 2 min                         Matheus Lourenço (#171) Criativos deles, 100% em vídeo
+Duração do criativo brasileiro que escala1 minuto a 1 minuto e meio; raros passam de 2 minutos   Marconi Romulo (#179)   Nos EUA, 2, 2,5, 3 e até 4 minutos
+Tempo no ar para considerar criativo validado na espionagem15 dias ou mais                                         Marconi Romulo (#179)   "15 dias não é mais teste"
+Headline no Taboola — tamanho idealMáximo ~70 caracteres (teve top com 85)                 Anthony Carreiro (#170) Para não cortar com "..."
+Presell — tamanho             ~600-700 palavras                                       Anthony Carreiro (#170) Framework validado em 10+ nichos
+Vídeo orgânico (duração)      1min30 a 2min30                                         Braz Cardoso (#173)     Estrutura de copy em 8 etapas

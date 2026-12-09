@@ -47,6 +47,8 @@ padrão → vídeo com IA → quando parou de vender, mesma peça em tela dividi
 muito"), Davi ("já vi várias pessoas pegarem o anúncio do concorrente e só trocarem o formato — e validarem"), Álvaro Ezequiel (a mesma lógica vale até pra DIMENSÃO: quadrado 1x1 foi a que mais trouxe resultado), Matheus Lourenço (com ressalva: formatos campeões de criativo são dinâmicos/dopaminérgicos e
 formatos campeões de VSL são técnicos — não transplantar sem teste).
 
+Novos ângulos: Matheus Lourenço (#171) coloca o formato como etapa anterior ao gancho — "a primeira coisa que a pessoa vê, inclusive antes de ouvir o gancho, antes de você abrir a boca e falar, é o formato" — e, depois que um criativo validou, "a primeira coisa que falo é: 'cara, muda o formato'". Marconi Romulo (#179) mostra que o formato muda até o público: um criativo estilo skin care (barbudo, de toalha na cabeça, passando protetor solar) levou a audiência dele de 80% para 60% masculina.
+
 ### Padrão 3 — O orgânico viral é a fonte nº 1 de criativo pago
 O método de pesquisa dominante entre os grandes não é ferramenta de spy de anúncio — é minerar o que
 já viralizou organicamente (TikTok, Reels, YouTube), porque o algoritmo já validou hook e retenção de
@@ -77,6 +79,8 @@ Ning Li (TikTok "é só hook, puro hook visual"), Gabriel Fogaça, Filipe Santan
 caça virais do Instagram e transforma em anúncio), Peter Tzemis (300 vídeos orgânicos testados viraram
 fonte de hooks e leads — orgânico é laboratório barato mesmo com ROI negativo), Cadu Neiva (o conteúdo
 que engajou organicamente vira o criativo da campanha).
+
+Matheus Lourenço (#171) quantifica a divisão: cerca de 90% da produção de formatos olha para o orgânico (segundo ele), porque é nativo e foge de parecer anúncio; o pago serve mais para a estrutura de copy (argumentos que já convertem). Marconi Romulo (#179) usa a mesma divisão — o pago serve para a copy, o orgânico serve para gancho e formato: "os melhores ganchos não são feitos pelos marqueteiros, são feitos pelos influencers".
 
 ### Padrão 4 — Anatomia hook × body: criativo é combinação, não peça única
 Praticamente todas as operações grandes decompõem o anúncio em partes (hook/gancho, body/corpo,
@@ -122,6 +126,8 @@ sobre o mecanismo ("abstinência emocional") sobe CTR e derruba CPC versus "comp
 hook também QUALIFICA: Mateus Moreira (a função do hook não é só prender, é qualificar uma fatia específica — dentro de "mulheres que querem emagrecer" há n fatias), PH (Lei 3: atenção QUALIFICADA — o
 gancho filtra quem tem o problema), Álvaro Ezequiel (se você só joga curioso pra VSL, a conversão cai).
 
+Braz Cardoso (#173) aponta a peça que mais desgasta: o primeiro frame do criativo é o primeiro a trocar na manutenção da oferta.
+
 ### Padrão 6 — Empilhamento de ganchos (gancho + gancho + corpo, sem precisar de coesão)
 Tática espalhada por muitas operações: em vez de trocar o gancho, colocar um gancho NOVO na frente do
 criativo validado — o algoritmo lê como criativo novo e ele para pessoas diferentes. Diogo Kobata detalha:
@@ -165,6 +171,8 @@ anos, não trocar por menina de 25 — mudar avatar obriga a mudar a copy toda; 
 como roda ED não converte), Luisa Veloso/Bruna Rodrigues (estudar a atriz e escrever a copy NO jeito dela
 — duas atrizes com a mesma copy: uma valida, outra não).
 
+Marconi Romulo (#179) fundamenta o teste de avatar no estereótipo: o público julga a autoridade pela aparência (nutricionista com shape vs. nutricionista de 100 kg formada em Harvard) — e o formato react permite usar o avatar do estereótipo reagindo ao expert, "um dos formatos mais poderosos de criativo hoje".
+
 ### Padrão 8 — Volume industrial com proporção fixa entre validado e novo
 As operações grandes tratam criativo como produção em massa com uma regra explícita de mistura entre
 "previsibilidade" (modelar o validado) e "escala/inovação" (apostas novas). Volumes: Arthur PC — cada
@@ -190,6 +198,8 @@ Bruna Campolina/Luisa Veloso 30-50% dos hooks de toda leva são validados, e em 
 o volume: de ~100 criativos produzidos, ~10 sustentam escala (Arthur PC); de 50 variações, 3-4 escalam
 (Álvaro Ezequiel); dos 10-15 gravados/semana, validam 4-5 (Lucas Ramos); ~30-35 variações de uma vencedora → ~7 lucram (Jairet Crum); Hormozi fez 300-800 anúncios pro lançamento do livro — "no volume
 acham-se as gemas" (João VTurb).
+
+Matheus Lourenço (#171) qualifica o volume para o white: meta de 60 criativos prontos por semana (MVP de 15/semana para quem começa), sem o volume do nutra/black (100 criativos por dia) — no white, com expert e branding, volume demais sacrifica qualidade e o back-end; em escala, manter pelo menos um elemento validado (corpo ou formato) em cada leva nova. Lucas Ramos (#178) testou quase 2 mil criativos no ano, com proporção 70/30 (70% copy validada em outros formatos, 30% estruturas novas de outros nichos).
 
 ### Padrão 9 — Lateralização/oxigenação: um vencedor vira dezenas de variações, uma variável
 por vez
@@ -218,6 +228,8 @@ ou a legenda (Gabriel Martins); trocar o ingrediente mostrado (vinagre de maçã
 variações); 100 variações trocando só fundo e dor (Davi e Paulo); TNT Media tira 100 criativos de 1
 vencedor, inclusive só trocando sons de fundo (João Campos). Marcelo Ornelas confirma em native (microvariação estende vida útil) mas alerta: há microvariações inexplicáveis que ZERAM a venda (mudou a cor e
 não vendeu NADA).
+
+Marconi Romulo (#179) lateraliza por motivo: o mesmo body, com gancho/avatar/formato diferentes, fala com públicos de motivos diferentes — e cita o caso de um conhecido que renova o mesmo criativo mudando formato ou avatar cada vez que ele morre, e o criativo volta a vender. João Tafuri (#175) varia dentro do formato validado — trocar a TV, o lugar, o boné, a roupa — sem trocar o formato: "não basta trocar só a roupa".
 
 ### Padrão 10 — Criativo feio, cru e lo-fi vence a superprodução
 Padrão quase unânime: quanto mais nativo/tosco, melhor. Iuri Meira: os criativos mais FEIOS são os que
@@ -293,6 +305,8 @@ entregar o que o público consome (Guilherme Serraglio); perfil falso de "dona M
 conta zerada de Instagram pra receber só vídeos hiper-virais de 9-10M de curtidas e minerar formatos
 (Lucas Ramos); VPN rolando feed de portais americanos identificando "pagodões" (Marcelo Ornelas, native).
 
+Matheus Lourenço (#171) opera o perfil avatarizado com rotina: 20 a 30 minutos de tela por dia e "laboratório de ideias" com 5 vídeos por dia (link, fonte, views/curtidas; no orgânico, a partir de 100 mil visualizações já é interessante); na biblioteca, buscar com palavras-chave extraídas da VSL (via IA) e considerar bom o anúncio ativo há pelo menos 1 semana (1 a 2 meses = muito bom). Marconi Romulo (#179) filtra a biblioteca por tempo no ar — 15 dias ou mais = "não é mais teste" — e não por duplicações ("quem escala duplicando não consegue manter consistência").
+
 ### Padrão 13 — Métricas granulares e leitura diagnóstica (hook rate, hold rate, e o que fazer com
 cada uma)
 Os melhores não olham só CPA: montam métricas personalizadas e reagem a cada combinação. Pedro Andrade: o gestor tem que reportar CPC, CTR, hook rate (% que assiste os 3 primeiros segundos) e hold rate
@@ -311,6 +325,8 @@ campeão de outro com elemento de passagem. Matheus Lourenço: métrica personal
 mostra ONDE sai o clique — curva gigante nos 3 primeiros segundos = CPC barato e lead desqualificado; o
 ideal é a curva crescer da metade pro final. Contraponto relevante em Divergências (Rubens Araújo).
 
+Matheus Lourenço (#171) sistematiza a repescagem: 7 métricas (play rate, hook rate, hold rate, CTR, CPM, CPI e CPA) pintadas de verde/amarelo/vermelho contra o criativo campeão da própria conta — benchmark interno, não de mercado: "se já teve criativo em que bateu 80% de hook rate, é um sinal de que dá conta de bater 80%". Marconi Romulo (#179) define a ordem de leitura: (1) vendas, (2) initiate checkout, (3) hook rate, (4) play rate — reproduções ÷ impressões, ideal acima de 80% para todos os nichos —, (5) retenção do corpo, (6) conversão do corpo (vendas ÷ quem viu 75% do corpo). Rodrigo Krueger (#182) usa outra régua de hook rate (3s ÷ alcance): 40% a 50% é bom, 30% é OK, abaixo disso é hook ruim — e B-roll lifestyle com texto na tela e música em trend chega a 60% e 70%.
+
 ### Padrão 14 — Criativo é ativo documentado: nomenclatura, banco de estruturas, swipe
 organizado
 Operações grandes tratam cada peça como ativo rastreável e cada validação como conhecimento acumulado. Otaviano Assis: nomenclatura [tarefa]-[oferta]-[donos] (ex.: B1H1-RB-JC.OA.GC) permite metrificar
@@ -327,6 +343,8 @@ de hooks escritos sem demanda, garimpados na hora de escrever o corpo. Micha Men
 terça analisando os 3 melhores da semana — criativos nascem de aprendizado, não de achismo. Mateus
 Moreira: "estrutura invisível" de todo criativo (o que prendeu no hook, o que reteve no corpo, o que fez
 clicar) — identificada, produzir novos fica muito mais fácil.
+
+Matheus Lourenço (#171) documenta a esteira numa planilha no Google Sheets com status (pronto para gravar/editar/concluído), nomenclatura simples V1, V2, V3... (cada arquivo é um criativo, mesmo que seja o mesmo corpo com hook diferente), link da copy (um documento por leva, com guias), link do vídeo final, status de tráfego (subido/testado/validado/em escala/rejeitado/desligado) e nome do copywriter e do editor — além de um Drive interno de swipe com os vídeos baixados.
 
 ### Padrão 15 — O copy é diretor: briefing de gravação e edição fazem parte da copy
 Quem escala trata as instruções visuais como parte do trabalho do copywriter, não do editor. Angélica
@@ -346,6 +364,8 @@ exata da referência, roteiro físico da atriz; copy sai em 30-40 min, o roteiro
 Barbosa: inserts padronizados por elementos validados pra o editor parar de "tapar buraco". Elton Cipriano:
 precisa haver um DIRETOR na gravação — "coloca água no copo" executado errado mata a credibilidade.
 
+Matheus Lourenço (#171): o documento do criativo traz formato, referência (link do vídeo orgânico ou da biblioteca), briefing de gravação (materiais necessários na primeira página, organização por maquiada/sem maquiagem) e briefing de edição via comentários ("aqui, coloca uma divisão de tela") — "o copywriter tem que agir como se fosse um diretor de cinema". Marconi Romulo (#179) eleva o editor: "hoje um editor de vídeo é tão importante quanto um copywriter em criativos" e "a gente está na era da atenção, então a edição tem um peso igual ao do copywriter".
+
 ### Padrão 16 — Continuidade criativo → VSL: o anúncio é "a lead da lead"
 O criativo e a lead da VSL formam um sistema único. João Melz: o criativo é "a lead da lead" (ideia
 atribuída a Bencivenga) — se o criativo é receitinha, a VSL pode abrir com "beba um copo disso" e transicionar direto, sem 5 minutos de lead; e como você não controla em que segundo o cara clicou, o criativo deve
@@ -361,6 +381,8 @@ anúncio validado vira lead ("enzima canibal comendo sua insulina"). Helena de G
 copywriters bons de VSL fazem o anúncio "por último, de qualquer jeito" — erro grave, porque o anúncio é
 o que cansa e precisa de volume constante. Luisa Velozo/João: o interesse do criativo é leve/curioso; na
 microlead muda pra credibilidade e promessas indiretas.
+
+João Tafuri (#175) usa os mecanismos da VSL (Sistema Singapura, ciclo da sobrecarga) dentro dos criativos, e o melhor criativo vira microlead da VSL. Lucas Ramos (#178): "esse criativo que vendeu R$3 milhões de lucro virou lead depois e vendeu muito também".
 
 ### Padrão 17 — Teste a mensagem barato antes de produzir caro
 Validar a ideia no formato mais barato antes de investir em VSL/produção. Kauê Pugliese: imagem = ferramenta de teste rápida e barata (nome chiclete, ideias, fatias de público novas); se converte minimamente, o
@@ -438,3 +460,17 @@ Dairo/Pedro: copy transcrita + vídeo em 2 agentes GPT, 5 imagens de cada — "n
 as que batem o olho. Gustavo Menezes (regra do Lucas Nóbrega): NÃO economizar no plano do ElevenLabs
 — locução ruim estraga a conversão; locutor real converte melhor na versão final. Alex Nosse: lip sync com
 voz clonada é bloqueio em época eleitoral — compensa gravar com ator de verdade.
+
+Rodrigo Krueger (#182): o clone de IA do próprio expert (HeyGen + Seedance 2.5 para deixar natural, gesticulando) é hoje o top 1 anúncio dele em custo por lead qualificado para lançamento — "esses anúncios estão performando melhor do que os gravados mesmo". Guilherme Chagas (#181) amplia: avatares gerados por IA para gravação, principalmente para fora do Brasil ("99% usa IA" para inglês) — e a IA já substituiu o estúdio: "o meu custo com estúdio era muito maior do que o meu custo com IA".
+
+### Padrão 21 — Ancoragem de autoridade: um terceiro influente valida o veículo para o tráfego frio
+Para público frio, o que o expert diz sobre si mesmo "pode soar como mentira" — então a credibilidade precisa vir de um terceiro que o público já acredita, antes de qualquer argumento do expert. João Tafuri valida o veículo (Shopee) dentro da VSL com o vídeo de Pablo Marçal dizendo que a Shopee é o melhor caminho para começar na internet, e com o quadro do programa da Eliana mostrando famílias ganhando dinheiro com a Shopee. A Eliana não funcionou em criativo ("famosa não é o mesmo que influente", segundo Tafuri) — o Marçal funcionou. Gustavo Lopes, na mesma operação, fez o criativo 241 — react ao vídeo do Marçal mandando vender na Shopee — que "colocou alguns milhões no nosso bolso" e levou a operação de R$20 mil para R$100 mil por dia (Gustavo Lopes).
+
+A tese: a validação externa transfere credibilidade ao veículo antes de qualquer argumento — o anúncio não precisa convencer, precisa mostrar alguém que o público já acredita dizendo. O formato é o react: gravar no mesmo dia em que a autoridade fala (o 241 foi gravado no dia em que Marçal falou da Shopee no canal Foco), abrir com "Olha o que o Marçal falou para ganhar dinheiro" e entrar o expert: "Conheço um cara que ensina exatamente isso" (Gustavo Lopes / João Tafuri). Variações do 241 continuam rodando.
+
+A versão em nível de oferta — construir a autoridade do expert com influenciadores pagos, livro e imprensa — está no Padrão 21 do Cap. VII (Ruy Guimarães, #172).
+
+### Padrão 22 — O que valida é o body: o criativo campeão nasce de body validado × formato, gancho e avatar
+Marconi Romulo formaliza como equação: "CC = CV × (NF + TG + TA)" — criativo campeão = criativo validado × (novo formato + teste de gancho + teste de avatar). A tese central: o que se valida num criativo é o body — não o hook, o CTA ou o criativo inteiro — porque é o body que qualifica o lead para o funil. A partir do body validado, variam-se formato, gancho e avatar para falar com públicos diferentes, cada um com um motivo diferente: a mulher de 20, 40 e 50 anos quer emagrecer pelos mesmos objetivos, mas por motivos diferentes. A ordem de teste recomendada é formato primeiro, depois avatar, depois gancho — porque o formato muda o primeiro frame e o público atingido.
+
+Luan Chendes chega à mesma conclusão pelo outro lado: "o que vende é o corpo, é o body, não é o hook. O hook vai chamar atenção, mas o que vai vender é o body" — e aboliu o formato 1 body + 5 hooks ("para mim nunca funcionou"): com body ruim, são 5 anúncios ruins e 5 verbas desperdiçadas; cada anúncio é uma ideia; só copywriter sênior entrega 3 hooks + 1 body, porque o júnior/pleno não sabe fazer hook e body bons (Luan Chendes). O corolário prático: hook bom num body bom performa mais ainda — mas hook não salva criativo ruim (ver Divergências).

@@ -7,7 +7,7 @@ Divergências e nuances
   (posição do Zé na Tiger) discorda frontalmente: "foda-se o hook rate" — os melhores criativos da
   operação sempre tiveram hook rate muito baixo porque pegam público mais qualificado; o critério é
   vendeu/não vendeu e ROI. A síntese aparece no próprio material: hook rate alto com CPA alto = curioso
-  desqualificado (Luisa/Brunas); curva de clique no início do vídeo = lead ruim (João Lucas).
+  desqualificado (Luisa/Brunas); curva de clique no início do vídeo = lead ruim (João Lucas). Lucas Ramos (#178) estende a posição a todas as métricas secundárias de criativo: olha criativo "literalmente" por ROI — CPC, connect rate e hook rate só em casos específicos (ex.: descartar problema de carregamento de página; aproveitar um hook bom num anúncio bom). João Campos (#178) lembra que já faturou milhões olhando só "vendeu ou não vendeu" e que métricas intermediárias de criativo podem enganar (CPC de R$0,30 com público desqualificado).
 
  • Criativo ou oferta: qual vale mais? Arthur PC: o criativo impacta margem, constância e escala — com
   bons criativos uma oferta mediana vende bem. João Campos contrapõe: entre ter só uma coisa boa,
@@ -34,7 +34,7 @@ Divergências e nuances
  clickbait genérico com CTR alto e zero venda; direção do mercado de ED é reduzir clickbait de mulher e
  subir autoridade científica (Anthony). Já Ícaro de Carvalho observa que no DR "chega ao nível de
  barulho de peido no anúncio — e funciona" (Jairet Crum confirma o peido com aumento de vendas em
- digestão). A régua parece ser: estímulo bizarro sim, desde que a curiosidade seja do nicho.
+ digestão). A régua parece ser: estímulo bizarro sim, desde que a curiosidade seja do nicho. Marconi Romulo (#179) aperta o critério: ganchos clickbait puros (ex.: bola de beisebol batendo na câmera) "não funcionam" hoje em vídeo, "principalmente em vídeo", porque prendem a atenção "mas não pelo motivo certo". Não refuta o padrão — o gancho precisa prender pelo motivo certo, não só prender.
 
 • Formato: trocar primeiro ou por último? Amanda Khayat recomenda trocar primeiro o FORMATO ao
  bater controle (trocar avatar é "fácil demais, todo mundo já fez"); Tiago Filemon prioriza formatos novos
@@ -91,6 +91,28 @@ Divergências e nuances
  polêmica morre em 1 semana) — e ter os dois na esteira (caixinha estável de 5-6 vendas/dia + trend de
  15-20/dia por 2 semanas).
 
+
+• Máximo 3 ganchos por corpo vs. empilhamento de ganchos. Matheus Lourenço (#171): ideal 2, máximo 3 ganchos por corpo; fazer 5, 10 ou 15 ganchos "não faz sentido" para eles e "costuma não funcionar". Isso diverge do Padrão 6 (empilhamento de ganchos) e da prática do nutra/black de muitos ganchos por corpo. O motivo dele: o Andromeda quer cada vez menos criativos parecidos, e o que valida é corpo e formato, não o gancho.
+
+• 100% vídeo vs. a volta das imagens estáticas. Matheus Lourenço (#171): "os nossos criativos são 100% em vídeo. A gente não faz estático" — porque rodam funil de VSL e o lead de vídeo chega num frame melhor para assistir à VSL. Diverge do Padrão 18 (a volta das imagens estáticas, com teto de escala): no contexto dele, estático nem entra na produção.
+
+• Formato do orgânico vs. formato do pago. Matheus Lourenço (#171): o formato que abre o funil deve vir do orgânico (nativo, foge de parecer anúncio); o pago é mais previsível, mas "não espere que disso venha um criativo absurdo, exponencial". Já o formato do concorrente escalado dá segurança, mas volume limitado — "provavelmente não vai escalar mais que ele". Nuance aos Padrões 2 e 12: espionar o pago modela a estrutura de copy; espionar o orgânico modela o formato.
+
+• Trocar só o hook = mesmo criativo (Andromeda) vs. lateralização uma variável por vez. Ruy Guimarães (#172): a Meta hoje reconhece como o mesmo criativo um anúncio em que só o começo mudou ("similaridade criativa") — é preciso diversidade criativa de verdade (território/ideia, ângulo, formato, público, nível de consciência). Isso limita o Padrão 9 (lateralização): variar só o hook não conta mais como variação para o algoritmo.
+
+• Volume do white vs. volume do nutra/black. Matheus Lourenço (#171): "a gente não precisa imprimir a quantidade de volume que a galera do Nutra, do black, faz. Faz, sei lá, 100 criativos por dia." No white, com expert e branding, volume demais sacrifica qualidade e o back-end; 60 por semana com qualidade basta. Nuance ao Padrão 8: o teto de volume útil depende do modelo — no white, qualidade e branding limitam o volume antes do algoritmo limitar.
+
+• Criativo é o 80/20 ou a VSL é? Lucas Ramos (#178) discorda frontalmente do senso comum do mercado ("no tráfego direto, criativo é o 80/20"): "Acho que o grande 80/20 é VSL, por experiência própria e por ver outros projetos também." A analogia dele: o criativo é a mangueira enchendo o balde; a VSL é o balde — "se meu balde está furado, não tenho que ficar jogando mais água, tenho que remendar meu balde". João Campos (#178) pondera: com VSL ruim, criativo bom até vende, mas "não escala" e "morre rápido"; com VSL decente, o criativo se torna a parte mais importante.
+
+• Na validação, 3 hooks por body ou anúncios únicos? A prática comum (documento com 3 inícios por corpo, descrita por João Campos, #178) é contestada por Lucas Ramos (#178): na validação, testar 3 hooks por body queima a mesma ficha 3 vezes; ele testa 15 anúncios totalmente únicos, e os 3 hooks por body ficam para depois da validação. Luan Chendes (#168) concorda pelo mesmo motivo: aboliu o formato 1 body + 5 hooks ("para mim nunca funcionou") — com body ruim, são 5 anúncios ruins e 5 verbas desperdiçadas.
+
+• Hook como alavanca vs. hook que não salva nada. O material trata o hook como a alavanca mais barata de renovação (Padrão 5). Luan Chendes (#168) concorda que o hook melhora um criativo bom, mas afirma: "um hook não salva um criativo. Ele não pega um criativo ruim e faz um criativo explodir de vender" — "o criativo que dá bom, ele dá bom em três hooks, e o criativo que dá ruim, ele dá ruim em tudo". Ver Padrão 22.
+
+• Congruência anúncio → presell: obrigatória vs. irrelevante no Taboola. O padrão do material (Padrão 16) prega congruência ponta a ponta. Anthony Carreiro (#170) discorda para o Taboola: os anúncios são "100% genéricos", "curiosidade no limite", às vezes até contra a solução — e ele nunca identificou que a congruência com a presell fizesse diferença ("o CPC é muito barato"). A congruência que ele exige é outra: a presell tem que ser 100% congruente com a VSL, e o anúncio tem que ter congruência de nicho (não pode ser um ad de gelatina para uma VSL de baking soda). João Campos registra o contraponto da época dele (2019): ele escalava com anúncios e presells congruentes — "era tudo congruente".
+
+• Clusters existem ou não. Dairo (citado por Marconi Romulo, #179) contesta a teoria dos clusters no Facebook ("não existe esse negócio de cluster"). Marconi concorda que talvez o algoritmo não tenha clusters, mas defende que as pessoas se dividem em tribos/bolhas — e que é por motivo (não por objetivo) que se lateraliza o criativo. Registrado como divergência em aberto, com os dois lados.
+
+• White vs. black: dois sentidos. João Tafuri (#175) define: "black é você vender algo e não entregar. Todo o resto é white". Ele reconhece o outro sentido — o das plataformas (Facebook não aceita certos assuntos: dinheiro, sexualidade, cigarro) — mas sustenta que, para quem vende, a linha é entrega, não agressividade da oferta: "a agressividade de oferta faz parte do marketing, porque quem está de renda está competindo com o tigrinho". Os dois sentidos registrados.
 C A P Í T U LO VI
 
 Tráfego
