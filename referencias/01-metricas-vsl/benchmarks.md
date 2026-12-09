@@ -458,3 +458,51 @@ ED nos EUA (1ª VSL)       R$30-40MM+                                           
 
 Oferta emagrecimento +    ~R$830 mil em 1 dia só trocando criativo e lead                      João Campos / An‐
 Simaria na lead                                                                                dré Victor
+
+## Atualização 2026 — episódios #167–#185
+
+| Métrica | Valor | Quem disse | Episódio | Contexto |
+|---|---|---|---|---|
+| Conversão da VSL (operação própria) | quase 3% | Gustavo Lopes | #174 | VSL do Sistema Singapura, front de R$297 |
+| Conversão da VSL que escala | 1% | Gustavo Lopes | #174 | Mentorado com CPC de R$0,70; escalou a R$200 mil/dia |
+| Conversão da VSL que não escala | 4% | Gustavo Lopes | #174 | Mentorado com CPM de R$220 (micronicho) |
+| Connect rate, ajuste | 75% → 90% | Gustavo Lopes | #174 | "Subir connect rate de 75% para 90% é mais fácil" do que ganhar 1 ponto de conversão na VSL |
+| Retenção até o pitch | 22% a 23% | João Tafuri | #175 | Pitch aos 38 min, VSL de 50 min (Sistema Singapura) |
+| Pitch (posição) | 38 min (antes 46 min) | João Tafuri | #175 | VSL de 50 min; encurtou o pitch em quase 10 min na reescrita |
+| Retenção da lead (meta) | 60% ou mais (estava em 50% a 55%) | João Tafuri | #175 | Meta de retenção da lead |
+| Lead (tamanho) | 600 a 1.000 palavras; as que mais escalaram, ~700 palavras | João Campos | #175 | Régua de João Campos para leads |
+| Velocidade do player | 1,1x | João Tafuri | #175 | Velocidade testada e adotada na VSL; 1,2x testado, áudio ficou ruim |
+| Retenção 1º minuto — VSL escalada atual | 78% | Lucas Ramos | #178 | VSL de front em escala |
+| Retenção 1º minuto — piso problemático | abaixo de 60% | Lucas Ramos | #178 | "já fica um pouquinho complexo" |
+| Retenção 1º minuto — faixa que já escalou | acima de 65%, acima de 70% | Lucas Ramos | #178 | VSLs escaladas que ele já viu |
+| Retenção até o pitch — VSL 35 min | 25% | Lucas Ramos | #178 | Pitch aos 33-35 min |
+| Retenção até o pitch — VSL 20 min | 33% | Lucas Ramos | #178 | Pitch aos 20 min |
+| Retenção até o pitch — 1ª VSL BR | 38% | Reinaldo Medeiros e Bruna Campolina | #177 | Pitch aos 40 min; mesmo assim não convertia até o criativo virar |
+| Conversão sobre quem chegou ao pitch (ticket R$297) | 10% a 14% | Lucas Ramos | #178 | Faixa que ele mais vê dar certo; 5% é ruim ("dobrar de 5% para 10% já resolveria") |
+| VSL de upsell — 1º minuto / play rate / retenção do pitch | 90% / 90% / 80% | Lucas Ramos | #178 | "Tem que estar muito boa, incrível" |
+| Retenção 1º minuto — lead de confeitaria com demonstração | 75% (era 45% sem demonstração) | Lucas Ramos | #178 | Nicho de confeitaria; demonstração prática vs. lead teórica |
+| Duração preferida de VSL hoje | 30, 35, 40 min | Lucas Ramos | #178 | As mais escaladas que ele vê hoje |
+| Duração de lead | 1 min 30 s a 2 min 30 s | Lucas Ramos | #178 | Ele chama de lead (não microlead) |
+| Duração de microlead | 2 a 3 min | Reinaldo Medeiros e Bruna Campolina | #177 | "É o que satura mais rápido" |
+| Duração de VSL de upsell | 15 a 20 min (refeita para 25 a 30 min) | Lucas Ramos | #178 | Com repitch de ~10 min |
+| Duração da top VSL da VTurb hoje | 1 hora e 10 minutos | João Campos | #179 | VSL mais escalada da plataforma, contra o padrão BR de 20-25 min |
+| Retenção no pitch das VSLs mais escaladas da VTurb | ~10% | João Campos | #179 | Mesmo com retenção baixa, são as que mais vendem |
+| Tempo consumido pelo CTA num criativo | 30 segundos | Marconi Romulo | #179 | Ao adaptar o criativo para a microlead da VSL, tira-se o CTA |
+| Play rate da VSL | 98% | Rodrigo Krueger | #182 | VSL após quiz gamificado de 6 perguntas |
+| Retenção no 1º minuto | 82% a 88% (aprox. dele) | Rodrigo Krueger | #182 | "se não me falha a memória, é 80 e alguma coisa" |
+| Retenção até o final da VSL | ~53% ("53%, 55%") | Rodrigo Krueger | #182 | VSL com quiz antes; "praticamente todo mundo que entra no quiz e completa, metade chega no pitch" |
+| Conversão da VSL (play → compra) | 7,8% | Rodrigo Krueger | #182 | "Das pessoas que iniciam a VSL até a compra, 7,8% compram" |
+| Conversão para opt-in na VSL | 37% | Rodrigo Krueger | #182 | "quase 40% das pessoas que chegam no pitch aplicam para comprar o produto" |
+| Conclusão do quiz pré-VSL | 90% | Rodrigo Krueger | #182 | Quiz gamificado de 6 perguntas, tráfego frio |
+| Retenção até o pitch (meta) | ~20% para mais | André Xavier | #183 | Régua de saúde; caso nutra 17% → "20 e poucos, quase 30%" trocando o avatar |
+| Retenção no 1º minuto (meta) | 60% para cima | André Xavier | #183 | Olha só o primeiro minuto, não a lead inteira |
+| Play rate (meta) | acima de 70% | André Xavier | #183 | Tráfego direto para a VSL |
+| Conversão de VSL (otimização de oferta + fechamento) | de 1% para 2% e 3% | Derick Carneiro | #184 | Só trocando oferta e fechamento de VSLs prontas, em serviço de otimização com comissão |
+| Conversão de VSL antes do quiz | 1% | Nathan Fuchs | #185 | Funil de renda extra, Brasil |
+| Conversão de VSL depois do quiz | 2,5% | Nathan Fuchs | #185 | Mesmo funil, com quiz antes |
+| Play rate jogando direto na VSL | 55-57% (dificilmente bate 60%) | Nathan Fuchs | #185 | Renda extra, Brasil |
+| Play rate com quiz antes | 95-97% | Nathan Fuchs | #185 | Quem sairia, sai no meio do quiz |
+| Retenção no pitch antes do quiz | ~20% | Nathan Fuchs | #185 | Mesmo funil |
+| Retenção no pitch depois do quiz | 50-60% | Nathan Fuchs | #185 | Mesmo funil |
+| Conversão de VSL (meta) | 2% sobre views únicas, não plays | Anthony Carreiro | #170 | Meta de funil no Taboola |
+| Checkout (meta) | 25-30% (30% é bom) | Anthony Carreiro | #170 | KPI de funil no Taboola |

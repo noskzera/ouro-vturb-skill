@@ -290,3 +290,53 @@ Números de nicho e contexto de mercado
  • Alternativa sem VSL: YouTube flywheel — vídeo de 4-6 horas ("curso grátis") que converte e préqualifica direto para o Typeform e call, tática do Iman Gadzhi (Nicholas Fonseca).
 
  • Aula assistida na Queima Diária = 75% do vídeo; meta de 10 aulas no 1º mês (Matheus Beirão); primeira VSL do Mamãe Sarada: 40 min com a treinadora, página com texto junto (Matheus Beirão).
+
+## Atualização 2026 — episódios #167–#185
+
+ • Manutenção da VSL como manutenção de carro: trocar primeiro o que mais desgasta porque é o mais visto — primeiro frame do criativo, resto do anúncio, headline da VSL, autoplay/fundo, depois a lead. Só reescrever a VSL por último (Braz Cardoso, #173).
+
+ • Reunião semanal de funil com a régua completa: toda semana, na mesma reunião — investimento, CPM, CTR, CPC, connect rate, play rate, retenção do pitch, conversão e ticket médio — e a pergunta "o que mudou da semana passada para cá?" (Gustavo Lopes, #174).
+
+ • Dashboard integrando VTurb + Hubla + Facebook: conferir manualmente nas fontes (VTurb, planilhas) para validar o dashboard; está desenvolvendo uma base de CPM médio por tamanho de nicho (macro/médio/micro) para dar referência ao mentorado (Gustavo Lopes, #174).
+
+ • Nunca pausar leads: rodou 12 leads simultâneas sem pausar nenhuma, para uma servir de remarketing da outra — "às vezes está vendendo o que está vendendo porque está sendo remarketing dos que não venderam" (João Tafuri, #175).
+
+ • Microlead com o próprio criativo: colocar 30 segundos do criativo validado (ex.: react) no início da VSL como microlead, porque o CTA do criativo combina com o começo do vídeo (João Tafuri, #175).
+
+ • Versão menor preparada: já mapear os trechos que cortaria da VSL (ex.: a explicação da "cegueira da atenção") para testar uma versão mais curta se a hipótese de tempo se confirmar — cortar redundância, não resumir o argumento (João Tafuri, #175).
+
+ • Trocar só o nome chiclete, mesma VSL: na copy, grifar por cor cada trecho que menciona o gancho (banana de amarelo, pink salt de rosa, gelatina de laranja); o editor só corta e saem três versões da mesma VSL (Reinaldo Medeiros e Bruna Campolina, #177).
+
+ • Validar o gancho no criativo antes da VSL: o time de criativo testa nomes chiclete em anúncios (muito mais baratos); se o gancho valida no criativo, vai para a VSL. "A melhor VSL atual da operação nasceu de um gancho descoberto pelo time de criativos" (Reinaldo Medeiros e Bruna Campolina, #177).
+
+ • Microlead como primeiro teste quando a VSL cai: lançar a VSL com três leads, achar a campeã e rodar microleads em 70/15/15 via RedTrack; trocar microlead antes de pensar em reescrever a VSL (Reinaldo Medeiros e Bruna Campolina, #177).
+
+ • Análise da VSL em 3 partes: lead = retenção do 1º minuto; body = retenção até o pitch (avalia mecanismos e história); oferta = conversão sobre quem chegou ao pitch. Cada parte com sua régua própria; não se mexe na oferta se o problema é retenção, e vice-versa (Lucas Ramos, #178).
+
+ • Lead como trailer da VSL: frase inicial contraintuitiva + desenvolvimento curto + final fixo de ~30 segundos antecipando o que a pessoa vai aprender e qual material vai receber ("fica comigo nos próximos 2 minutos"). O final é quase sempre o mesmo; o que varia é o começo (promessa, dor, contraintuitivo, depoimento, história) (Lucas Ramos, #178).
+
+ • Não colocar depoimento em vídeo no começo da lead: depoimento em vídeo no início derrubou a retenção nos testes dele; ele usa depoimento em foto/print no início e deixa o vídeo para o final (Lucas Ramos, #178).
+
+ • Fechamento longo pós-pitch: depois do pitch, FAQ com 7 a 10 objeções, relembrar a oferta, mostrar o produto por dentro, contar mais da história do expert. "O que sair de venda ali é lucro, não tem por que acabar a VSL rápido" (Lucas Ramos, #178).
+
+ • Ressuscitar VSL trocando o formato da lead primeiro: testar o formato novo numa lead (custo menor) antes de regravar a VSL inteira — caixinha de perguntas, tela dividida, formato narrado (áudio do expert + banco de takes), podcast/entrevista, estilo aula com slides (Lucas Ramos, #178).
+
+ • Diagnóstico de queda localizada: numa VSL em espanhol, uma entrega anunciada na oferta contradizia o mecanismo e derrubou "uns 20%" da VSL naquele ponto (aproximado dele). Olhar o gráfico de retenção em cada idioma (Fellipe Ferini, #176).
+
+ • Transformar o melhor criativo em microlead/lead da VSL: pegar a promessa do criativo e abrir a VSL com ela ("se no criativo você prometeu 3 exercícios para a insônia, a VSL começa por eles"), expandindo a promessa no começo para aumentar a expectativa sobre o mecanismo. Gravar o primeiro minuto (ou os primeiros 3-5 minutos) no mesmo formato do melhor criativo — ex.: formato UGC — para manter o público no mesmo ritmo e ambiente de familiaridade (Marconi Romulo, #179).
+
+ • Leitura do gráfico de retenção da VSL aplicada ao criativo: analisar o criativo como se analisa a VSL no VTurb — onde há queda, trocar o bloco (gancho, depoimento etc.) em vez de descartar a peça inteira (Marconi Romulo, #179).
+
+ • Quiz gamificado antes da VSL: quiz de 6 perguntas, com animações e tela de carregamento ("Sua estratégia está completa, clique aqui para ver"), que nem qualifica de fato — só deixa a pessoa mais consciente do que vai ver. Pergunta sobre a vida, os desejos e o plano da pessoa. Só aplicar quando o clique é barato e o quiz tem retenção alta (Rodrigo Krueger, #182).
+
+ • Formato da VSL por seção: alterna cenário conforme a seção — começa na garagem mostrando carros (hook/atenção) e muda para whiteboard/quadro atrás quando precisa que prestem atenção no mecanismo e na oferta. Os dois formatos vieram do orgânico validado do expert (Rodrigo Krueger, #182).
+
+ • Replicar o melhor anúncio na lead: pega os anúncios que mais escalaram e replica o formato (e a mesma copy) no começo da VSL, em vez de só colar o anúncio — o lead pode ter vindo daquele mesmo anúncio e veria tudo de novo (Rodrigo Krueger, #182).
+
+ • Microlead a partir do criativo campeão: pega o criativo que mais escala (1 a 1,5 min), expande para 2 a 3 minutos e coloca cru na frente da lead vencedora. Gera congruência criativo → VSL e abre um loop ("o que vai acontecer?"). Se a retenção não subir, testar outro formato (ex.: podcast, câmera direta) antes de descartar a comunicação (André Xavier, #183).
+
+ • Diagnóstico de retenção até o pitch por avatar: quando a retenção até o pitch cai num trecho, olhar quem aparece na tela naquele trecho; no caso citado, trocar uma mulher mais nova por uma mulher mais velha (público: mulheres acima de 50 anos) levou a retenção de 17% para quase 30% (André Xavier, #183).
+
+ • Pós-pitch como máquina de conversão: ver Arsenal do Cap. III (Derick Carneiro, #184) — garantia escalonada, bônus, FAQ samurai com retirada de bônus, downsell; todo o trabalho acontece depois do preço e "é conversão grátis".
+
+ • Quiz antes da VSL como "botão direito": olhou o play rate (55%), calculou que perder 40% no quiz e ter 95% de play rate valia a pena se a conversão subisse ~20%; a conversão dobrou (1% → 2,5%). Depois testou variações: quiz maior, menor, intermediário, com roleta, quebrando a VSL durante o quiz (Nathan Fuchs, #185).

@@ -25,6 +25,8 @@ da Hotmart no ano (Matheus Lourenço), projeto abrindo a 4% no primeiro dia (Boa
 primeira oferta própria de ED (Guilherme Bifi) — e, no polo oposto, VSL de nutra gringa convertendo
 0,4-0,5% que escalava porque os criativos traziam gente muito barata (Arthur PC).
 
+Atualização 2026: Nathan Fuchs (#185) levou a conversão da VSL de 1% para 2,5% só colocando um quiz antes dela — e Anthony Carreiro (#170) usa 2% de conversão sobre views únicas (não plays) como meta de funil no Taboola.
+
 ### Padrão 2 — Retenção até o pitch: a régua central fica entre 20% e 30%, e encolhe conforme a
 VSL cresce
 Benchmark mais citado de saúde de VSL. A régua VTurb do host: média geral de 18% chegando ao pitch;
@@ -45,6 +47,8 @@ com 5-6% no pitch e escalada não passa de 15%, enquanto a mesma estrutura em di
 acerto de fatia de público; em 1.000+ views a curva achata — normal, o ganho vem do volume (Iuri
 Meira). E o caso-limite: a oferta que escalou até US$10 milhões/mês tinha só 7,5% de retenção no pitch
 (Rubens Araújo — ver Padrão 6).
+
+Atualização 2026: João Tafuri (#175) registra 22% a 23% de retenção ao pitch com o pitch aos 38 minutos numa VSL de 50 minutos; Lucas Ramos (#178) escalou com 25% no pitch aos 35 minutos e 33% aos 20 minutos — e Reinaldo Medeiros e Bruna Campolina (#177) tiveram 38% no pitch aos 40 minutos numa VSL que mesmo assim não convertia até o criativo certo virar. André Xavier (#183) busca "uns 20% de retenção até o pitch para mais" e levou uma VSL de nutra de 17% para "20 e poucos por cento, quase 30%" só trocando o avatar do trecho de queda. Nathan Fuchs (#185) viu a retenção no pitch sair de ~20 para 50-60 com o quiz antes da VSL. No polo oposto, João Campos (#179) observa que as VSLs mais escaladas da VTurb chegam a só ~10% no pitch — e mesmo assim são as que mais vendem.
 
 ### Padrão 3 — Primeiro minuto: 60-70% de retenção é o piso de uma lead saudável
 Convergência forte no benchmark do minuto 1. Mínimo 60%, ideal 70-75%, acima de 80% é raro (Matheus
@@ -70,6 +74,8 @@ toda VSL é a lead/começo — "o começo é a venda da visualização"; só cai
 (João Campos, confirmado por Gustavo Menezes); ~10% do tráfego vai embora nos primeiros 5 segundos
 mesmo numa lead boa (João Campos); onde o gráfico "fica constante" é na história — ali está a maior
 retenção (Mateus Moreira).
+
+Atualização 2026: João Tafuri (#175) registra a retenção da lead em 50% a 55% e coloca 60% ou mais como meta; Lucas Ramos (#178) tem 78% no primeiro minuto na VSL escalada atual ("abaixo de 60%, acho que já fica um pouquinho complexo") e 90% no primeiro minuto da VSL de upsell; André Xavier (#183) busca "uns 60% para cima de retenção" olhando só o primeiro minuto; Rodrigo Krueger (#182) registra 82% a 88% no primeiro minuto (aproximado dele) após o quiz de pré-VSL.
 
 ### Padrão 4 — A lead é o 80/20 da VSL; a microlead é o 80/20 da lead
 Repetido por praticamente todas as operações grandes. Lead é o 80/20 da VSL: 80% do resultado com 20%
@@ -121,6 +127,8 @@ dificuldade de bater controle: estão na lead 28 de uma VSL e a lead 3 continua 
 difícil bater controle de lead"; no corpo, a versão .1 ganha da original com 15-20% a mais, mas nunca
 conseguiram fazer a .2 bater a .1 (Hugo e Derlan).
 
+Atualização 2026: Gustavo Lopes (#174) testa 10 leads por mês; João Tafuri (#175) rodou 12 leads simultâneas e escreveu 48 leads para a mesma VSL; Lucas Ramos (#178) está na lead 43 da VSL atual, sobe levas de 5 a 8 leads por vez e registra que, de 40 e poucas leads testadas, só 4 ou 5 escalaram de verdade (para R$5 milhões a R$10 milhões cada).
+
 ### Padrão 6 — Retenção não é conversão: a métrica que decide é venda/ROI
 O anti-padrão mais repetido do material: otimizar retenção como fim em si quebra operação. A VSL que
 mais retém NÃO é a que mais converte — a do próprio Luiz não é; o que define é o "poder de CTA" (Luiz
@@ -144,6 +152,8 @@ MESMA duração e MESMA psicologia (João Campos). E o corolário perigoso de co
 
 todo: cortaram um drop no minuto 1-2 da lead de ED e a retenção FINAL no pitch caiu — o trecho
 espantava céticos mas segurava quem comprava (Rafael Pires de Lima).
+
+Atualização 2026: João Tafuri (#175) — "tem muita gente vendo, mas, se não converter, eu prefiro que menos gente veja e eu ganhe mais dinheiro no final"; André Xavier (#183) manteve uma microlead em que a retenção diminuiu e a conversão aumentou — a comunicação que converte manda, o formato se ajusta depois.
 
 ### Padrão 7 — O player é alavanca de dois dígitos: headline, autoplay, fundo do vídeo e
 velocidade
@@ -244,6 +254,8 @@ melhor na vertical — testar a orientação (Álvaro Ezequiel); numa VSL analis
 ~40% maior que no mobile — o dono tinha otimizado só para mobile "porque todo mundo falou"; nunca
 ler retenção sem cruzar com fonte e anúncio (Bruno Monteiro).
 
+Atualização 2026: Rodrigo Krueger (#182) grava a VSL em vertical porque "90% dos nossos usuários são de celular" — quanto mais tela coberta, maior a imersão e a retenção.
+
 ### Padrão 11 — Pitch aos ~2/3 do vídeo; pós-pitch longo (e o close é a segunda maior alavanca
 depois da lead)
 Posição do pitch: numa VSL de 1 hora, o pitch (primeira revelação de preço) deve cair aos ~39-42 minutos,
@@ -272,6 +284,8 @@ história é o ponto mais fraco: nunca viu troca de história virar oferta (Joã
 sempre a mesma coisa" (Junior Iwanowski); os primeiros 10% são hook puro, de 10% a 50% (product
 reveal) é a parte mais difícil, depois do reveal é formulaico (Ning Li).
 
+Atualização 2026: Lucas Ramos (#178) — "quando abriu o carrinho, apareceu o botão, é aí que o jogo começa": o grande número de conversões vem no final, quase acabando a VSL; ele fecha com FAQ e quebra de 7 a 10 objeções, e refez a VSL de upsell de 15-20 para 25-30 minutos com mais ~10 minutos de repitch. Derick Carneiro (#184) chama o pós-pitch de "a maior alavancagem de todas" por ser "conversão grátis" — quem ficou depois do preço está em dúvida, a retenção deixa de importar e "quanto mais você fala, mais você vende".
+
 ### Padrão 12 — Duração é função de ticket e consciência: modele o comprimento (e cada seção)
 por quem já escala no nicho
 Regra ticket × duração: produto de R$47-97 nem recomenda vídeo (pode atrapalhar); R$197-297 = vídeo
@@ -294,6 +308,8 @@ tua" (Braz Cardoso / João Campos). Crença errada nº 1: "ninguém assiste víd
 quando a dor é forte; se a top do nicho tem 45 min (Mariana Rios), fazer a sua com 20 é o pior erro (Tiago
 Filemon). VSL de 30 minutos aquece um lead frio mais do que 6 meses de conteúdo orgânico (Tiago Filemon).
 
+Atualização 2026: Lucas Ramos (#178) — a VSL de 15-20 minutos funcionava melhor com R$197; ao passar para 35 minutos, R$297 "ganhou de lavada" e R$197 parou de funcionar. João Campos (#179) registra que a top VSL da VTurb hoje tem 1 hora e 10 minutos, contra o padrão de 20-25 minutos do infoproduto brasileiro.
+
 ### Padrão 13 — Encurtar antes de validar perde; cortar gordura depois de validar ganha
 Divergência aparente que o material resolve em duas fases. Contra encurtar: toda vez que encurtaram a
 copy, a conversão caiu (Cauê Atávila); antecipar o pitch de ~25 para ~20 min resumindo: o longo conti‐
@@ -308,6 +324,8 @@ afiliado tirou um pedaço inteiro da copy quebrando a lógica e vendeu MAIS — 
 (Alan Nicolas). Método cirúrgico: achar o declínio acentuado no gráfico e testar mudanças em faixas de
 ~15 segundos antes do ponto de queda; o objetivo não é evitar a queda (impossível), é achatar a curva
 (Iuri Meira).
+
+Atualização 2026: Braz Cardoso (#173) — diante de uma VSL que caiu de R$500 mil para R$400 mil no mês, a resposta é trocar anúncio, gancho e lead primeiro, não reescrever a VSL; Reinaldo Medeiros e Bruna Campolina (#177) tratam reescrever uma VSL validada como último recurso — primeiro se testam microleads e leads.
 
 ### Padrão 14 — Delay de botão sincronizado ao pitch + recuperação por desconto dentro do
 player
@@ -361,6 +379,8 @@ criativo faz o cara sair do vídeo (Denis Pereira); 99% dos criativos validados 
 hook→body→VSL (Bruna Campolina); Facebook é o termômetro: se a retenção lá ficou em 5% com CPA de
 $3.000, o Google não faz milagre (Denis Pereira).
 
+Atualização 2026: Matheus Lourenço (#171) usa o Analytics da VTurb (origem do tráfego, filtro por UTM Content) para ver qual criativo retém mais na VSL — e afirma que nem sempre é o criativo campeão de vendas: foi assim que descobriram que os criativos da Prissiane gravados de óculos retinham mais na VSL e convertiam mais upsell.
+
 ### Padrão 16 — Taxa de acerto de VSL: ~30% no topo, ~10-20% na média — o jogo é cadência de
 produção
 Números de assertividade convergem: de cada 3 VSLs, 1 dá certo — 30% já é acima da média (João Rocha / VTurb); maiores players giram em 30%, média do mercado ~20% ("dar certo" = faturar mais de R$1
@@ -390,6 +410,8 @@ tráfego do Thiago, 24-48h já cravam se a VSL é boa; página estática levaria
 boa nasce boa": o segundo dia de tráfego já mostra; otimização fina só em oferta validada (Hugo e Derlan,
 concordando com Rubens).
 
+Atualização 2026: Lucas Ramos (#178) e Reinaldo Medeiros e Bruna Campolina (#177) confirmam a assertividade baixa mesmo com volume — "para acertar, a gente tem que fazer muita coisa" (Bruna Campolina, #177).
+
 ### Padrão 17 — Play rate: 60-70% é o piso; headline, thumbnail e aviso prévio de vídeo são as
 alavancas
 Benchmarks: play rate mínimo aceitável 60%, ideal 70%, medido no primeiro minuto (Thiago Roas); abaixo
@@ -405,6 +427,8 @@ autoplay incongruente com a origem do tráfego; se play rate baixo, mexe primeir
 (Gabriel Covolan); connect rate acima de 80% — abaixo disso o gargalo é velocidade de carregamento
 (Pedro Andrade); a headline é lida nos ~3-4s que o Facebook conta como page view — anúncio falando A e
 página falando B derruba o connect rate (Pedro Aredes).
+
+Atualização 2026: André Xavier (#183) busca play rate "pelo menos acima de 70%" quando manda direto para a VSL; Rodrigo Krueger (#182) registra 98% de play rate com o quiz gamificado antes; Nathan Fuchs (#185) jogando direto fica em 55-57% ("dificilmente eu vou bater 60% de play rate jogando direto") e foi para 95-97% com o quiz antes.
 
 ### Padrão 18 — Métricas se leem em ordem e no momento certo: pré-escala, nunca no teste de
 criativo
@@ -440,6 +464,8 @@ Lucas); com pitch aos 40-50 min, a leitura de campanha só fecha ~1h depois do g
 no RedTrack, dar contexto à IA: "a VSL tem 1 hora, o lucro dessa hora veio de lead que entrou 1 hora atrás"
 (Anacleto).
 
+Atualização 2026: Lucas Ramos (#178) refina a leitura em 3 partes — retenção do primeiro minuto (lead), retenção até o pitch (body/mecanismos/história) e conversão sobre quem chegou ao pitch (oferta), cada uma com sua régua própria: "Se olhar a conversão geral e tiver pouca gente chegando ao pitch, é claro que ela vai estar ruim. Só que talvez não seja o problema dela."
+
 ### Padrão 19 — Miniganchos/fascinations nos pontos de queda do gráfico
 Otimização cirúrgica pelo gráfico de retenção, sem regravar. Mini gancho em ponto estratégico ganha +2%
 de audiência até o pitch (Luiz Filippe); miniganchos inseridos nos pontos de queda ajudaram a VSL a ir de
@@ -455,6 +481,8 @@ dá resultado astronômico (Bruno Bismaq); ganho de 4-5% na retenção já muda 
 R$150-160MM/mês, 15% a mais de conversão é a diferença do negócio (Diogo Gomes); 20% de conversão
 a mais muitas vezes É o lucro inteiro da operação (Gustavo Menezes); +5% em cada ponto de contato multiplica sobre toda a audiência; ordem de otimização segue o que é mais visto: criativo → lead → headline/
 autoplay/fundo (João Campos).
+
+Atualização 2026: Marconi Romulo (#179) defende transformar o melhor criativo em microlead/lead da VSL — a promessa do criativo abre a VSL e o primeiro minuto pode ser gravado no formato do melhor criativo, o que segura a retenção no ponto de maior queda.
 
 ### Padrão 20 — Pre-sell/quiz antes da VSL: perde tráfego de propósito, ganha retenção e
 conversão
@@ -476,3 +504,11 @@ pega play rate e retenção altíssimos (Anacleto); trocar a headline da pre-sel
 conversão (João Campos/VTurb); trocar apenas a headline em cima da pre-sell (funil native) multiplicou as
 vendas por 4 com playrate igual (João Campos); troca só da headline do advertorial: de 100 para 400
 vendas na mesma janela (João Campos, host).
+
+Atualização 2026: Rodrigo Krueger (#182) colocou um quiz gamificado de 6 perguntas antes da VSL — 90% completam o quiz, play rate de 98%, retenção até o final da VSL em torno de 53% ("53%, 55%") e conversão em venda de 7,8%; ressalva dele: só vale a pena se o custo por clique for muito barato e a retenção do quiz for muito boa. Nathan Fuchs (#185): "se eu perder 40% da galera no quiz e ter 95% de play rate, eu tô perdendo pouquíssimas pessoas" — a conversão foi de 1% para 2,5% e a operação bateu o recorde de abril.
+
+### Padrão 21 — Julgue a VSL pelo funil inteiro, não pela conversão isolada: 1% com CPC barato escala, 4% com CPM caro não escala
+A conversão da VSL, sozinha, não diz se ela é boa ou ruim. Gustavo Lopes (#174): um mentorado dele convertia 1% na VSL e escalou a R$200 mil por dia porque o CPC era R$0,70 (CTR altíssimo, CPM baixíssimo); outro mentorado convertia 4% e não escalava porque pagava CPM de R$220 num micronicho. A VSL do próprio Gustavo Lopes (#174) converte quase 3%. A conclusão dele: "o bom e o ruim de uma VSL não podem se basear só naquele número específico" — é preciso olhar CPM, CTR, CPC, connect rate, play rate, retenção, conversão e ticket médio juntos. João Tafuri (#175) reforça pelo outro lado: a VSL antiga do Sistema Singapura tinha ROAS 1,7-1,8 sustentado por criativos de CTR 4-5%, e ele sabia que, se o CTR caísse, "a conta já começa a não fechar" — a conversão da VSL nunca foi boa, apesar do faturamento. A alavanca mais barata do funil, na ordem de Gustavo Lopes (#174), é subir o connect rate antes de brigar por conversão na VSL: "Subir connect rate de 75% para 90% é mais fácil" do que ganhar 1 ponto de conversão na VSL. A rotina que sustenta o julgamento é a reunião semanal de funil com a régua completa — investimento, CPM, CTR, CPC, connect rate, play rate, retenção do pitch, conversão e ticket médio — e a pergunta "o que mudou da semana passada para cá?" (Gustavo Lopes, #174).
+
+### Padrão 22 — O nome chiclete é a variável que decide a escala da VSL: mesma copy, mesmo mecanismo, mesma edição — só trocar o gancho muda retenção e conversão
+A operação de Reinaldo Medeiros e Bruna Campolina (#177) rodou a mesmíssima VSL, com a mesma edição, em três versões que só mudavam o nome chiclete: banana, pink salt e gelatina. "A gente escalou o pink salt mais do que a banana depois. E era a mesma VSL, a mesma edição. A gente mudava somente o nome chiclete" (Bruna Campolina, #177). A troca mudou retenção e conversão — "Muda tudo. Os dois" (Bruna Campolina, #177). Das três, duas escalaram bem (banana e pink salt); a gelatina, na época, não escalou. Na copy, as partes de cada gancho eram grifadas por cor (banana de amarelo, pink salt de rosa, gelatina de laranja) para o editor só cortar. O teste barato vem antes da VSL: o time de criativo testa nomes chiclete em anúncios (muito mais baratos) e, se o gancho valida no criativo, vai para a VSL — "A melhor VSL atual da operação nasceu de um gancho descoberto pelo time de criativos" (Reinaldo Medeiros e Bruna Campolina, #177). Corroboração independente: Guilherme Chagas (#181) eleva o nome chiclete a "o 80/20 da VSL" e descreve o teste seco para validá-lo antes de escrever a VSL — o mesmo criativo para cada nome/mecanismo candidato, mudando só essa variável, numa campanha barata de engajamento no Meta, escolhendo o gancho pelo CPC e pelo engajamento. Difere do Padrão IV-7 (nome chiclete como conceito de copy): aqui a tese é métrica — o nome é a variável isolada que decide a escala de uma VSL já validada.

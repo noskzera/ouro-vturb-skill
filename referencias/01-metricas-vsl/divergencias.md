@@ -90,6 +90,16 @@ usam A/B e são os que faturam milhões — João Campos) e Felipe Ferreira (ver
 caso V Shred: US$300MM/ano SEM um único A/B na VSL, quiz idêntico por 7 anos — o sistema era instável demais para testar (Gabriel Medeiros). Exceção que confirma: escala extrema com máquina de aquisição
 travada também existe, mas ninguém do material recomenda replicar.
 
+VSL ruim: otimizar ou descartar? João Campos (#174), pela própria experiência: VSL que testa com ROAS 0,3-0,5 nunca conseguiu levar ao ROAS mínimo (1,6-1,8) com otimização — "o esforço para tentar mudar aquele negócio seria muito maior do que simplesmente criar uma nova VSL". Gustavo Lopes (#174) discorda em parte: já viu ajuste de lead fazer uma VSL voltar a performar, e defende julgar pelo funil inteiro antes de matar (o caso de 1% com CPC R$0,70). Os dois lados registrados; não resolvido no material.
+
+Métricas intermediárias: aliadas ou armadilha? Lucas Ramos (#178) defende olhar métricas secundárias de VSL (retenção de 1º minuto, retenção até o pitch, conversão sobre o pitch) para diagnosticar qual das 3 partes está ruim. João Campos (#178) pondera que as métricas são interligadas e podem induzir a decisão errada: uma lead clickbait com retenção alta pode ser o problema quando a retenção cai no mecanismo; um criativo "meme" com CPC de R$0,30 levou gente desqualificada e a VSL ficou com 1º minuto de 25% — mesmo com ROI de 2,5. A síntese dos dois: o gráfico só faz sentido se a copy for congruente em primeiro lugar ("faz o arroz com feijão, o by the book").
+
+Otimizar retenção no meio vs. na lead. João Campos (#178) relata o aprendizado com clientes VTurb avançados: 1 ponto de retenção a mais no meio da VSL vale mais que 1 ponto na lead, porque quem passou da lead já está comprado em assistir. Lucas Ramos (#178) foca a otimização na lead e no 1º minuto como primeira zona de arrebentação. Não há resolução no episódio — são ênfases diferentes.
+
+Métricas intermediárias vs. venda. João Campos (#179) questiona até onde vale otimizar métricas intermediárias: cita VSLs com ~10% de retenção no pitch que são as mais escaladas e um ROAS de 4 com play rate de 50% ("por que você não faz mais criativo para vender ainda mais?"). Marconi Romulo (#179) defende que as métricas são o diagnóstico dos "porquês" (onde está o furo: gancho, corpo ou CTA) e que a primeira métrica é sempre venda + initiate checkout — mas sem as intermediárias não se sabe por que um criativo vendeu ou não. Ecoa a divergência já registrada em "Retenção alta como meta"; nenhum dos dois fecha a questão.
+
+"VSL morreu" vs. Nathan Fuchs (#185). A narrativa de mercado é que "VSL morreu, não tá dando certo"; Nathan escalou com VSL em abril de 2026 (perto de R$12 milhões no mês, pico de R$1 milhão/dia) e afirma: "pega um cara escalando sozinho. A VSL tem teto de escala e pega o nosso resultado de abril". Ele atribui essas narrativas a quem vende educacional: "geralmente são feitas porque tem alguém querendo ter uma base educacional para vender".
+
 C A P Í T U LO II
 
 Métricas de Funil
