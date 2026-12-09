@@ -522,3 +522,35 @@ Mastermind Alta Cúpula             56 vagas, pré-requisito de 7 dígitos/ano c
 
 Sem SDR pra mentoria de            formulário de qualificação + demanda de conteúdo/anúncio + closer na         Felipe Gobbi, via
 R$20-25 mil                        call                                                                         Neto Simões
+
+Atualização #167–#185 — novos benchmarks
+
+| Métrica | Valor | Quem disse | Episódio | Contexto |
+|---|---|---|---|---|
+| Open doors (caixa guardado) | 12 a 16 meses de custos fixos | Ruy Guimarães | #172 | Na empresa e na vida pessoal; base para correr riscos calculados |
+| Equipe no 1º ano do VTSD | de 10 para quase 100 funcionários | Ruy Guimarães | #172 | Saíram da Cátia com 10 dos 50 funcionários; dobraram o faturamento no 1º ano |
+| Tempo focado num projeto | 12 anos com a Cátia | Ruy Guimarães | #172 | Recusando outras oportunidades de lançar experts |
+| Tempo para escrever a 1ª VSL | 40 dias focado | Alef Marqs | #167 | Seguindo o curso do Derick passo a passo + revisão com a comunidade |
+| Skills de tráfego no Claude | mais de 70 skills | Ruy Guimarães | #172 | Incluindo régua da morte e régua da vida; análise de campanhas em ~5 minutos |
+| Velocidade com IA | página em 1 hora (vs. 4 dias do programador) | Ruy Guimarães | #172 | Ele mesmo cria o HTML no Claude e passa para o time implementar/validar |
+| Time — operação Lucas Ramos | 5 pessoas | Lucas Ramos | #178 | 1 expert, 3 produtos, lucro de R$ 4 milhões/mês |
+| Time — operação Reinaldo e Bruna | 35 pessoas (8 no pico de R$ 1 milhão/dia, contando freelancers) | Reinaldo Medeiros e Bruna Campolina | #177 | "Com oito pessoas a gente chegou a ter [R$ 1 milhão por dia]. Só que viu a necessidade de crescer mais" |
+| Daily — duração máxima | 30 minutos (tem dia que é 15) | Reinaldo Medeiros e Bruna Campolina | #177 | Empresa inteira, segunda a sexta |
+| Squad global completo | copy pleno bilíngue + editor de criativo + editor de VSL + proofreader (+ gestor de projetos) | Fellipe Ferini | #176 | Squad para operação global |
+| Agência terceirizada de VSL multilíngue | R$ 30 a R$ 35 por minuto | Fellipe Ferini | #176 | VSL de 30 min sai por ~R$ 900 |
+| Equipe Viver de IA | 80 pessoas; 45 vendedores; marketing + vendas = 70% da empresa | Yago Martins | #180 | 30% é produto e entrega |
+| Turnover / trabalhistas | 2 ações trabalhistas na vida; ~8 mil a 10 mil pessoas já passaram pela mão dele | Yago Martins | #180 | Atribuído à clareza da cultura desde o dia zero |
+| Ritmo de fechamento | Empresa inteira até meia-noite no último dia do mês, 12 vezes por ano | Yago Martins | #180 | Todo mundo apoia vendas |
+| Equipe Guilherme Chagas | 25 pessoas hoje; chegou a 40 e poucas, beirando 50 | Guilherme Chagas | #181 | Redução por automação com IA |
+| RH Guilherme Chagas | 2 pessoas (1 de RH + 1 assistente) | Guilherme Chagas | #181 | 100% focado em contratação |
+| Idade / tempo de mercado (Chagas) | 21 anos; começou em 2020, aos 15 | Guilherme Chagas | #181 | 6 anos de mercado |
+| Tempo de mercado (Marconi) | Quase 10 anos (desde 2017); 7 de bastidores, 2 aparecendo | Marconi Romulo | #179 | Ex-VDN (Porto Alegre), ex-gestor de tráfego e copywriter |
+| Vendas geradas por Derick | +R$ 1,5 bilhão | Derick Carneiro | #184 | Brasil + EUA, desde 2019 |
+| Tráfego gerido por André | +R$ 100 milhões (metade só Meta) | André Xavier | #183 | 6 anos de mercado |
+| Faturamento da operação de Rodrigo | US$ 2 milhões+/mês (>R$ 10 milhões/mês) | Rodrigo Krueger | #182 | 2 experts nos EUA |
+| Folha de pagamento da operação | ~R$ 200 mil/mês | Nathan Fuchs | #185 | "Para pagar todo mundo, pelo menos uns 200 pau mês" |
+| Base de alunos | 100 mil+ alunos | Nathan Fuchs | #185 | Base da operação (Hélda/Nathan) |
+| Distribuição semestral de lucro | 6-7% do lucro operacional | Nathan Fuchs | #185 | Em julho e em janeiro, para o time |
+| Sazonalidade de vendas | Q1 e Q4 vendem bem (3 primeiros e 3 últimos meses) | Nathan Fuchs | #185 | Mercado de infoproduto BR |
+| RAP — concentração de faturamento | 70% no Dia das Crianças e no Natal | Nathan Fuchs | #185 | Analogia citada por ele |
+| Equipe de suporte | 4-5 pessoas | Nathan Fuchs | #185 | Suporte vira "psicólogos" do público de renda extra |

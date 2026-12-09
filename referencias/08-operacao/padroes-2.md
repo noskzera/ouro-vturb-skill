@@ -80,6 +80,8 @@ experientes: quem rompe o próprio limite quebra.
  • Falsa sensação de produtividade: sentar na frente do computador sem ter escrito antes o que vai fazer;
    em 3-6 meses parece que não evoluiu nada (Iago Peixoto).
 
+ • Multiplicou o faturamento por 6 a 7 vezes quando focou 100% no projeto da Diandra, depois de tocar vários projetos ao mesmo tempo (Braz Cardoso, #173).
+
 ### Padrão 14 — Networking é o 80/20 do conhecimento — mas exige resultado e reciprocidade
 Onze convidados dizem que o salto veio de rede, não de curso. E todos definem a mesma regra de etiqueta:
 não sugue, entregue primeiro.
@@ -176,6 +178,8 @@ não sugue, entregue primeiro.
 • Alerta: "o mercado toma pitch toda hora" — operações menores caçam colaboradores das grandes pra
  comprar know-how; retenção via motivação/lealdade vale mais que fixo (Lucca Cristovam + Felipe Ferreira). E: pós-mastermind é perigo — expert volta do evento querendo implementar tudo que ouviu de
  gente que fatura 10x MENOS que ele, no meio de lançamento que está indo bem (Rodrigo Dias).
+
+ • 3 níveis de networking: nível 1 (iniciante até ~R$1 milhão) — troca de informação entre pares; nível 2 — parcerias e terceiros que executam por você; nível 3 — furar a bolha (Fellipe Ferini, #176).
 
 ### Padrão 15 — Mentoria individual e emprego batem curso; "obesidade mental" é o problema
 real
@@ -389,6 +393,8 @@ operação dos outros de escola
    Bencivenga escrevia 2 versões: uma "parecida com o mercado" e uma nova que, se desse bom, pagava as
    outras 10 (João Melz).
 
+ • Seguiu o curso do Derick Carneiro passo a passo, modelando frase a frase — "ele escrevia uma frase, eu copiava e pensava como troco as palavras para fazer a minha" — 40 dias focado só nisso (Alef Marqs, #167).
+
 ### Padrão 18 — Timing e ciclos: formatos morrem, princípios ficam, e a janela fecha
  • "O mercado é feito de TIMING: formatos mudam, princípios permanecem; erro comum é pegar formato
    novo E ideia nova ao mesmo tempo — se o formato é novo, plugue um princípio já validado nele"
@@ -595,6 +601,8 @@ backend
    em Elementor/WordPress quando um HTML simples de R$50 seria muito mais leve" (Linecker Nunes e
    João Campos).
 
+ • Operação de US$2 milhões+/mês com 4 pessoas (ele no marketing com IA, Benny em vendas, Noa em integrações/tech, PR como CEO) — "a gente prioriza se manter lean, com margem de lucro muito boa" e "paz mental" (Rodrigo Krueger, #182).
+
 ### Padrão 21 — Efeito Lindy, fonte primária e inglês: onde os melhores estudam
  • Efeito Lindy aplicado a estudo: reler os melhores livros que passaram no teste do tempo > ler tudo (o
    conhecimento se cancela); cada releitura rende insight novo porque a consciência mudou (Angélica
@@ -729,6 +737,8 @@ backend
   (Pedro Andrade). E o alerta de carreira repetido: "se quer vida fácil, vai ser copywriter; gestor de tráfego
   é tomar na cara da plataforma" (Boaz e Cauê / Lucas Rêgo).
 
+ • O gestor de tráfego do futuro entende tráfego, copy, IA e o suficiente de programação para criar MVPs no Claude — "uma página que o cara falou que ia demorar 4 dias, fiz em 1 hora" (Ruy Guimarães, #172).
+
 ### Padrão 23 — Cashflow x equity: DR faz caixa, marca faz patrimônio (e há divergência sobre
 migrar)
  • Ordem de carreira consenso: primeiro fazer caixa com oferta/direct response, depois migrar pra marca/
@@ -799,3 +809,21 @@ migrar)
     dos clientes — os que fecharam sumiram do mercado (Moritz Neto / Jorge).
 
  • Sinal de negócio errado: ter vergonha de mostrar o produto pro próprio pai (Matheus Mota).
+
+### Padrão 24 — Sócio tem que complementar, ser previsível e somar 1+1=3; sem isso, não faz sentido dividir
+Dois convidados independentes chegam à mesma régua para sociedade, com vocabulários diferentes — e os
+dois tratam a escolha do sócio como decisão de soma, não de divisão.
+
+ • Teste do Yago: "se ele sair agora, você toca normal ou precisa dele?" — sócio é quem você precisa de
+   verdade, não quem só soma braço (Yago Martins, #180). A regra do jogo tem que estar clara desde o
+   início, inclusive o que cada um NÃO faz — no caso dele, as esposas não trabalham na empresa — e o
+   momento de vida tem que ser parecido. E a pergunta que separa os dois tipos de sociedade: "você quer
+   ganhar dinheiro ou construir uma empresa?" (Yago Martins, #180).
+
+ • Critério do Chagas: procurar alguém que supra seus pontos fracos, com caráter e passado verificáveis, e
+   que gere mais resultado junto do que separado — "1 mais 1 tem que dar 3" (Guilherme Chagas, #181).
+   A base da confiança é a previsibilidade: "se eu sei que você vai estar aqui amanhã, posso confiar em
+   você" (Guilherme Chagas, #181).
+
+ • O custo da escolha errada: é difícil achar bons sócios — Chagas hoje opera sozinho por isso (Guilherme
+   Chagas, #181).

@@ -257,4 +257,18 @@ Divergências e nuances
   vendeu o carro e largou USP — ambos ressalvam que só recomendam para quem não tem responsabilidades; Marcelo Távora, Duda Serenine, Guilherme Campos e o host recomendam manter emprego/
   negócio e investir uma % do salário.
 
+16. Mentor precisa ter operação ou basta o conselho ter mérito?
+ • Precisa ter feito: "o cara que só aprendeu para ensinar não ensina com consciência na hora do problema"; sem experiência com offshore, pode até atrapalhar o aluno (Fellipe Ferini, #176).
+ • Basta o conselho ter mérito: julgar o conselho pela pessoa é uma falácia — se o conselho tem lastro/documentação, qualquer pessoa pode dar; só quando exige experiência vivida é que a fonte importa (João Campos, #176).
+ • Meio-termo acordado no episódio: distinguir conselho documentado (commodity) de conselho que exige vivência.
+
+17. Transparência total vs. transparência parcial
+ • Abrir tudo: a execução é o diferencial, não o segredo, e esconder dá o recado de que o time não é confiável (Yago Martins, #180).
+ • Risco de vazar: abrir a estratégia para o time inteiro pode vazar para o concorrente (João Campos, #180, perguntando).
+ • Sem resolução no episódio — depende da cultura de cada empresa.
+
+18. "O que é suficiente?" — modelo exponencial vs. modelo que te leva onde você quer
+ • Exponencial: o VTurb vs. a Kiwify do Artur Ribas — ano 1-3, João faturava R$ 30-40 milhões e Artur zero; no ano 4, Artur passou de R$ 100 milhões — curva exponencial vs. curva linear (João Campos, #185).
+ • Suficiente: "você falou um negócio. O João no primeiro ano fez 30 milhões, no segundo 40. No terceiro 30. Aí o Artur no quarto ano fez 100. Pô, então o negócio dele é exponencial. Depende, porque o Artur de 30 milhões comparado ao cara que tem uma pequena empreiteira, o João é exponencial" — sempre há um modelo mais exponencial acima; a pergunta certa é o que é suficiente para onde você quer chegar na vida (Nathan Fuchs, #185).
+
 C A P Í T U LO IX

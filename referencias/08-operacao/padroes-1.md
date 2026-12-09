@@ -65,6 +65,8 @@ então faça NOVO. O erro universal é pular para o novo assim que algo dá cert
  +3% (área de membros) → lucra mais → paga mais caro pelo cliente → escala mais que os concorrentes (Kauê Pugliese/Slender). Versão do Gabriel Breier: "5% no CTR + 5% na VSL + 5% no upsell + 5%
  na recuperação = efeito composto absurdo".
 
+ • "Intensidade distorce o tempo" — 12 anos focados só na Cátia, recusando "uma centena de oportunidades de lançar outros experts": "se eu tivesse 3 projetos rodando ao mesmo tempo, não ia conhecer muito bem o meu público-alvo" (Ruy Guimarães, #172).
+
 ### Padrão 2 — A matemática da persistência: só perde quem desiste
 Dez convidados independentes chegam à mesma conta: se a chance de acerto por tentativa é baixa mas
 não-zero, o número de tentativas é a única variável sob controle. Vários chegam ao mesmo número (~100
@@ -125,6 +127,8 @@ tentativas).
    de perder migalha que você acaba perdendo milhões" — desistir de validar depois de investir R$300
    quando o máximo que se perde são os R$2 mil do teste (Iago Peixoto).
 
+ • Aluno de drop do Cadu: 3 produtos por dia durante 30 dias (100 produtos testados); no produto 30 ou 31, deu certo e bateu 7 dígitos (Fellipe Ferini, #176).
+
 ### Padrão 3 — O gargalo é sempre o empreendedor (e o antídoto é founder mode, não ausência)
 Praticamente todos os que passaram de R$300 mil/mês contam a mesma história: o teto era o dono no
 operacional. Mas o remédio consensual não é sumir — é descer ao operacional só no que é crítico.
@@ -175,6 +179,8 @@ operacional. Mas o remédio consensual não é sumir — é descer ao operaciona
 
  • "80/20 da campanha de marketing dar certo é a tomada de decisão ANTES de eu escrever" — por isso o
    dono revisa DMP e não revisa mais a copy escrita (Paulo Gulluzian).
+
+ • "A minha função é fazer os caninhos quebrarem" e "eu não resolvo gargalo, crio gargalo" — e contratar CEO (Lucas Riedo, ex-CEO do G4) foi "tirar o ego para entrar dinheiro" (Yago Martins, #180).
 
 ### Padrão 4 — Contrate PSD e treine do zero; a pior contratação é a do meio
 O perfil "PSD" (Poor/Pobre, Smart, Deep desire to get rich — do Sonho Grande/Lemann) aparece nominalmente em sete operações diferentes. E há consenso quase unânime de que sênior importado de fora quebra,
@@ -242,6 +248,8 @@ enquanto o "meio" (pleno de empresa grande, bom de entrevista) é a contrataçã
  • Filosofia oposta e complementar: contratam mesmo sem precisar, para achar talento — "imagina se o
    quarto copy que você contrata for uma lenda"; metade do time é dispensável do ponto de vista de
    necessidade, é aposta em talento (Arthur PC).
+
+ • Buscar gente do mercado tradicional (não do digital) para cargos comuns — "acostumadas a trabalhar mais duro, recebendo menos, e a serem cobradas" — com curva de aprendizado curta no DR (Guilherme Chagas, #181).
 
 ### Padrão 5 — Demissão previsível + densidade de talento
 Duas metades do mesmo padrão: (a) ninguém pode ser demitido de surpresa — existe um sistema de 2 ou
@@ -345,6 +353,8 @@ não muda nada — o que muda é ritual repetido e os quatro momentos em que a c
    idênticas, e vão pro Glassdoor/LinkedIn depois; o rótulo político é só proxy — "o que os clientes não
    querem é o cara mais interessado nos direitos do que nos deveres" (Kelly Eleto).
 
+ • Código de cultura escrito e demissão por cultura mesmo de quem entrega muito — "era o meu melhor vendedor, mas está fora da cultura, eu não aceito" — contada ao time ("sacrifica em praça pública") para provar que a cultura é executada, não só falada (Yago Martins, #180).
+
 ### Padrão 7 — Meta é lucro/margem, nunca faturamento — e o que importa é transformar meta
 em variável controlável
  • "NUNCA meta de faturamento — meta é lucro, sempre acompanhada de meta de margem e de satisfação do cliente (evita otimizar uma métrica piorando as outras); do lucro deriva o faturamento, que se
@@ -408,6 +418,8 @@ em variável controlável
    — 2 reports diretos, relatório escrito semanal por e-mail. "A cultura engole as metas e métricas".
    Também não dá pra fazer plano estratégico de faturamento em DR: "uma oferta faz um número que
    você não imagina; a operação vive de dias de glória e dias de luta" (Rubens Araújo).
+
+ • Meta 20% a 30% acima da capacidade — "se está tudo dentro do pace sempre, tua meta está errada" — com a meta desdobrada por engenharia reversa até a variável controlável (número de calls por dia) e pace diário verde/amarelo/vermelho (Yago Martins, #180).
 
 ### Padrão 8 — A cadência: daily / weekly / monthly, com pauta fixa e plano de ação
 Quase todas as operações convergiram para o mesmo esqueleto — e três delas citam a mesma fonte (EOS/
@@ -477,6 +489,8 @@ Traction, de Gino Wickman) sem combinar.
  • Arthur roda esteira SEM gestor de projetos, sem daily (chat assíncrono), uma única call obrigatória
    semanal de <30 min na segunda: "se preciso cobrar a pessoa pra trabalhar, ela já é o problema" (Arthur
    PC).
+
+ • Fechamento do mês com a empresa inteira até meia-noite no último dia do mês, 12 vezes por ano — "quem paga o salário de todo mundo é o time de vendas" (Yago Martins, #180).
 
 ### Padrão 9 — Diagnóstico por gargalo, não por ideia: pergunte "por que meu negócio NÃO
 cresce"
@@ -559,6 +573,10 @@ priorização é sempre uma matriz impacto × esforço.
 
  • "Esforço não é resultado": quando você faz muito esforço e não tem resultado, a leitura correta não é
    desistir, é "a parte difícil eu já estou fazendo — onde é que o processo/direção está errado?" (Felipe Gobbi).
+
+ • Inversão: em vez de diagnosticar o gargalo existente, criá-lo de propósito — gerar mais leads do que o time aguenta atender ("quantas leads você dá conta de atender no mês? 2 mil. Tá bom, gera 5 mil") para descobrir onde a máquina quebra e só então reforçar aquele ponto. "Você cresce para arrumar. Cresce, arruma, cresce e arruma" (Yago Martins, #180).
+
+ • Planilha manual diária com cada KPI do funil, preenchida à mão; todo dia o time se reúne 30 min para olhar o gargalo e "fica martelando aquilo o dia inteiro" até resolver — uma métrica por vez, um funil por vez (método Growth Engines, de Ryan Deiss) (Rodrigo Krueger, #182).
 
 ### Padrão 10 — Zona de genialidade, calculadora de delegação e a ordem certa de contratar
  • Framework da zona de genialidade — a pergunta: "O que você faz no seu dia a dia de trabalho que
@@ -672,6 +690,8 @@ priorização é sempre uma matriz impacto × esforço.
    ou barril (João Campos). Variação: "arma inicia e termina projetos carregando o time; sócio precisa ser
    arma — ninguém quer ser sócio de uma bala" (João Campos + Luisa Velozo).
 
+ • Não promover operacional bom a líder sem aptidão — "tirar o Cristiano Ronaldo do time e colocar como técnico": liderança se identifica por proatividade e por a pessoa pedir a responsabilidade, não por performance operacional (Guilherme Chagas, #181).
+
 ### Padrão 11 — Caixa compra o direito de errar; padrão de vida trava a escala
  • "Caixa é o que compra a capacidade de errar: o cara que acerta muito é o que tem caixa pra testar mais
    até acertar" — começou a priorizar caixa antes de aumentar custo/equipe (Jeoacas).
@@ -747,6 +767,10 @@ priorização é sempre uma matriz impacto × esforço.
    sair (Guilherme Campos). Idem: manter o emprego e queimar o excedente em 1 tiro de oferta por mês
    (Gabriel Saraiva / João Campos). Marcelo Távora concorda pelo erro: pedir demissão da Rock sem
    conhecer o outro lado — "6 meses depois não tinha emitido uma nota fiscal e baixou o CNPJ".
+
+ • "Open doors" — manter de 12 a 16 meses de caixa guardado (custos fixos da empresa), também na vida pessoal; o risco corrido era calculado: "um dinheiro que não ia me fazer ficar pobre, mas poderia me fazer ficar muito rico" (Ruy Guimarães, #172).
+
+ • "A glória é a exceção do mês": o pico de DR não é padrão — "o cara escala um mês ou dois, acha que é o resultado da vida dele, esse cara nunca mais volta a fazer esse resultado. 90% do mercado é assim" (Nathan Fuchs, #185). Ele quase quebrou no fim de 2025 por gastar 3x o que ganhava e misturar PF com PJ (Nathan Fuchs, #185).
 
 ### Padrão 12 — Ambiente e círculo social definem o teto (projete o ambiente, não confie na
 disciplina)
