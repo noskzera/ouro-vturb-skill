@@ -91,6 +91,43 @@ ROAS 8                                Funil de call high ticket          Nichola
 
 E-mail marketing (média mundial)      ROAS 36                            Laschuk           R$1.000 de ferramenta ⇒ deveria voltar
                                                                                            R$36 mil
+ROI do funil — só front               1,3 a 1,6                          Lucas Ramos       Front sozinho, antes do upsell (#178)
+
+ROI do funil — front + upsell         2 a 2,2                            Lucas Ramos       Com upsell validado (#178)
+
+ROI do funil — front + upsell +       perto de 3                         Lucas Ramos       "Terminamos o mês com ROI de mais ou menos 3 nessa escala" (#178)
+webinário
+
+ROAS mínimo no front                  1,56                               Gustavo Lopes     Abaixo disso, depois de reembolso e impostos, "a conta não fecha"
+                                                                                           (#174)
+
+ROAS do front em escala moderada      2 a 2,1                            Gustavo Lopes     Até ~R$100 mil/dia; cai a R$200-300 mil/dia (#174)
+
+Lançamento (investimento →            R$200 mil → R$500 mil              Alef Marqs        Esperava acima de R$1 milhão; motivo da migração para o DR (#167)
+faturamento)
+
+Melhor dia de faturamento             R$150 mil em um dia                Alef Marqs        Confirmado por ele após pergunta do host (#167)
+
+Lançamento (tráfego → faturamento)    R$40-50 mil → R$1-1,5M             Gustavo Lopes     25 a 30 mil inscritos; metade alunos/base e Instagram (#174)
+
+Escala do funil de VSL                R$250 mil em jan/2025 → R$20       Gustavo Lopes     Depois nunca mais parou, segundo ele (#174)
+                                      mil/dia em jul/2025 → R$100
+                                      mil/dia em ago/2025
+
+Black Friday vitalícia — 1º ano       quase R$25 milhões ("mais ou       Ruy Guimarães     Primeira Black vitalícia da Hotmart (#172)
+                                      menos")
+
+Black Friday — 2º ano (collab com     R$65 milhões                       Ruy Guimarães     Carrinho estendido de 7 para 30 dias, 3 lotes (#172)
+Érico Rocha)
+
+Black Friday — 3º ano (Grupo Primo)   cerca de R$70 milhões              Ruy Guimarães     Mais collabs e mais volume de produtos (#172)
+
+Pré-venda da 3ª Black (ticket R$50    20 mil vendidos                    Ruy Guimarães     Modelado do lançamento do Hormozi; venda de desconto para uma
+por desconto futuro)                                                                       oferta futura ainda desconhecida (#172)
+
+Leads da 3ª Black                     70 mil leads no time comercial; na Ruy Guimarães     Time de vendas de 80 pessoas; lançamento aberto, não pago (#172)
+                                      casa de 300 mil capturados
+
 
 CPA / CPC / CPL / Custo por IC
 
@@ -212,6 +249,11 @@ CPA por venda com reporta‐        R$4                                         
 gem no criativo                                                                                               dia
 
 Renova 31                         CPA R$30 p/ ticket R$400                            João Campos             ROAS ~10 no auge
+CPA do front                      R$250 a R$260                                       João Tafuri             Front de R$297 (#175)
+
+CPC por nicho                     R$0,50 (crochê, nicho católico) vs. R$3 a R$4       Lucas Ramos             Nicho barato converte menos; "as coisas se igualam" (#178)
+                                  (nichos sofisticados)
+
 
 Tickets, preços e AOV
 
@@ -298,6 +340,34 @@ MÉTRICA                    VALOR                                QUEM           
 
 US$1/mês por e-mail        US$1 por envio (Brunson)             Alex Gunoe / Paulo Santiago       Lista de 1 milhão = US$1
 na lista                                                                                          milhão por disparo
+Front / Upsell 1 / Upsell  R$297 / R$597 / R$797                Gustavo Lopes / João Tafuri       Upsell 2 é o produto de lançamento (R$997) vendido a R$797 (#174
+2                                                                                                 / #175)
+
+Upsell 1 / Upsell 2 (funil R$497–697 / R$997–2.000              Derick Carneiro                   Upsell 1 = acelerador/done for you; upsell 2 =
+expert)                                                                                           comunidade/mentoria (#184)
+
+Ticket médio do funil      R$480-500                            Nathan Fuchs                      Operação atual (#185)
+(front)
+
+LTV total por cliente      ~R$800                               Nathan Fuchs                      Operação atual (#185)
+
+LTV extraído em 7 dias     R$650                                Nathan Fuchs                      Janela de extração de 7 dias (#185)
+
+Ticket médio após upsell 2 R$600 (era R$480-500)                Nathan Fuchs                      Ganho de "R$100+" no ticket médio (#185)
+
+Ticket médio do funil de   R$400 a R$600                        Derick Carneiro                   Funil VSL + upsells + webinário, se bem-feito (#184)
+expert BR
+
+Ticket médio da escada     CAC R$150 → ticket médio R$450       Lucas Ramos                       R$300 front + R$120 upsell + R$120 back end (#178)
+(exemplo)
+
+Venda Todo Santo Dia —     R$2.500                              Ruy Guimarães                     Perpétuo vendido por anos nesse ticket (#172)
+ticket perpétuo
+
+Ticket médio Viver de IA   R$43 mil/ano                         Yago Martins                      Só vende no ARR (contrato anual) (#180)
+
+LTV por cliente            ~US$3 mil                            Rodrigo Krueger                   US$297 + US$1.000 + US$2.000 (lançamento) (#182)
+
 
 Conversões de funil (checkout, quiz, upsell, downsell)
 
@@ -368,6 +438,37 @@ Kits+checkout na página da      +15-20% de conversão             João Campos 
 VSL
 
 Trial R$1 vs grátis             conversão 2x                     Fernando Brasão              "Consegui pra você por R$1"
+Conversão upsell 1              ~25%                             Gustavo Lopes                Facilitador (#174)
+
+Conversão upsell 2              5% a 10%                         Gustavo Lopes                Aproximador; "nunca tive constância em 10%" (#174)
+
+Conversão do upsell (operação   20% a 30%, média de 25%          João Tafuri                  Upsell de R$597 (#175)
+Tafuri)
+
+Aumento de ticket médio pelo    ~40%                             João Tafuri / João Campos    20% × R$597 = R$119,40 sobre front de R$297 (#175)
+upsell 1
+
+Conversão de upsell             15% a 20%                        Lucas Ramos                  Upsell personalizado (formulário → diagnóstico pronto) (#178)
+(emagrecimento)
+
+Upsell bom — aumento no         35%                              João Campos                  Régua do curso Segredos do Upsell (#177)
+faturamento do front
+
+Conversão de upsell (meta)      15% para cima                    André Xavier                 Com escala cai: 15% → ~10%; 5–6% → 2–3% (#183)
+
+Conversão de checkout (meta)    30% para cima                    André Xavier                 Abaixo de 30% há algo errado no checkout (#183)
+
+Upsell 2 (mentoria R$2.000) —   ~8% de quem comprou              Nathan Fuchs                 Levou ticket médio de R$480-500 para R$600 (#185)
+take rate
+
+Proporção cartão/Pix no front   70% / 30%                        João Tafuri                  Front de R$297; ideal para o one-click do upsell (#175)
+
+Cashback: quem compra o upsell  90%                              Lucas Ramos                  Com o cashback do valor já pago (#178)
+e depois compra o back end
+
+Checkout mais barato que o      +5% de conversão do checkout     João Tafuri                  Anunciado 12x R$40, checkout 12x R$30 (#175)
+anunciado
+
 
 Webinário, desafio, evento, lançamento e comercial
 
@@ -549,6 +650,48 @@ Comprador volta à página       6 visitas em 2,4 dias                    Micha 
                                                                                                    dias, 30-40 ads
 
 SMS Black Friday               R$40 mil → R$400 mil (10x)               Alex Nosse                 Disparo a R$0,06-0,08
+Webinário diário (faturamento) R$30 mil a R$40 mil por dia              Gustavo Lopes              ~50% de comparecimento; ~20% dos presentes compram (~40 pessoas)
+                                                                                                   (#174)
+
+Ascensão ao vivo quinzenal     R$300 mil a R$500 mil por evento         Gustavo Lopes              Com sorteio de notebook (#174)
+
+Vendas por dia (front)         300 a 400                                Gustavo Lopes              Base do webinário diário (#174)
+
+Mentoria inicial (Braz)        R$15 mil; +120 aplicações; margem +20% a Braz Cardoso               Webinário para a base de alunos (#173)
+                               +30%
+
+Produto de método (Braz)       R$3 mil, webinário semanal automatizado  Braz Cardoso               1h30 a 1h50 de duração (#173)
+
+Conversão webinário (pitch →   ~13%                                     Rodrigo Krueger            De quem está no pitch; público jovem de baixo poder aquisitivo
+US$1.000)                                                                                          (#182)
+
+Conversão do webinário         10-15% de quem está ao vivo              Nathan Fuchs               Webinário diário para compradores (#185)
+
+Show up no webinário           30-40% (dias com 50%)                    Nathan Fuchs               Base de compradores dos últimos dias (#185)
+
+Cadastro no webinário          70% a 80% (meta 90%)                     Rodrigo Krueger            Setter faz o onboarding e inscreve no webinário (#182)
+(compradores)
+
+Comparecimento ao webinário    ~50% a 60% dos registrados               Rodrigo Krueger            "Entraram 100 alunos na semana, mais ou menos 50, 60 vão
+                                                                                                   aparecer" (#182)
+
+Vendas na janela de FOMO       60% das conversões do webinário          Rodrigo Krueger            Mostrar ao vivo os compradores entrando na comunidade (#182)
+
+Caixa do ano por fonte         60% webinário, 30% software, 10% front   Nathan Fuchs               Caixa gerado no ano (#185)
+                               DR
+
+Compra no webinário — mesmo    ~33%                                     Nathan Fuchs               Ver ressalva: a soma das janelas na fala passa de 100% (#185)
+dia
+
+Compra no webinário — após 4   ~4-5% da base                            Nathan Fuchs               Janela fria (#185)
+dias
+
+Show rate                      De 22% para 46%                          Yago Martins               Antes 78% de no-show; war room mirando 40% (#180)
+
+Ciclo reunião → venda          3 dias (média)                           Yago Martins               Da reunião coletiva à venda (#180)
+
+Vendas diárias Viver de IA     R$400 mil a R$500 mil por dia            Yago Martins               R$1 milhão no último dia do mês (#180)
+
 
 Reembolso, chargeback e garantia
 
@@ -587,6 +730,8 @@ Garantia 30/60/90 no BR            não aumentou conversão                 Mich
                                                                           Aredes
 
 Desistência high ticket            7% pós-fechamento                      Leandro Ferrari         Desistente perde a matrícula
+Reembolso saudável                 5% a 9% (5% sem escala, 9% escalando)  Lucas Ramos             Garantia de 30 dias; "5% a 8% acho que fica interessante" (#178)
+
 
 Margens, lucro e economia da operação
 
@@ -650,6 +795,46 @@ Taxa Hotmart             9,9% caindo a 6,9%             Otávio Passos          
 
 Taxa sobre gasto Fa‐     ~11-13%                        Henrique Paixão                                       TikTok conta agência: 0%
 cebook BR
+Faturamento / lucro no   R$6 milhões / R$4 milhões      João Campos (apresentando Lucas Ramos)                Infoproduto white no Brasil, 1 expert, 5 pessoas, 3 produtos, sem
+mês anterior                                                                                                  mentoria; margem de ~66% no mês (#178)
+
+Média diária de          R$150 mil a R$200 mil por dia  Lucas Ramos                                           Média (com webinário em alguns dias) (#178)
+faturamento
+
+Margem líquida Viver de  ~35%; mês passado 34,6%        Yago Martins                                          Última linha, por competência; modelo B2B de ARR (#180)
+IA
+
+Margem do produtor / do  5-10% / 15-20%                 Luan Chendes                                          Top operações, segundo ele (#168)
+afiliado
+
+Faturamento da oferta    R$40 milhões em 8 meses        Gustavo Lopes / João Tafuri                           Sistema Singapura, 1 expert (Guilherme Cirilo) (#174 / #175)
+(2026)
+
+Lucro mensal             R$1 milhão a R$3 milhões/mês   João Campos (sobre a operação de Gustavo)             Lucro, não faturamento (#174)
+
+Média mensal de          R$5 milhões a R$5,5            Gustavo Lopes                                         Janeiro R$3 milhões; melhor mês R$7 milhões (#174)
+faturamento              milhões/mês
+
+Faturamento em           Perto de R$12 milhões no mês   Nathan Fuchs / João Campos                            Infoprodutos, Brasil; recorde educacional (#185)
+abril/2026
+
+Pico de faturamento em   R$1 milhão/dia                 Nathan Fuchs                                          Abril/2026, Brasil (#185)
+um dia
+
+Recorrência (software)   R$150-250 mil/mês              Nathan Fuchs                                          Março, abril e maio/2026 (#185)
+
+Faturamento Viver de IA  R$21 milhões em 7 meses        Yago Martins                                          Empresa começou em maio/2025 (#180)
+2025
+
+Faturamento BH — mês     R$80 milhões no mês            Luan Chendes                                          BH, ano passado (2025) (#168)
+recorde
+
+Faturamento interno BH — Média de R$1 milhão/dia (~R$30 Luan Chendes                                          2026, após retomar a tração (#168)
+mar/abr                  milhões/mês)
+
+Faturamento atual        US$2 milhões+/mês              Rodrigo Krueger                                       2 experts, funil VSL + webinário + lançamento (#182)
+(operação Rodrigo)
+
 
 Validação, custos de teste e caixa mínimo
 
@@ -732,3 +917,10 @@ ta em escala                                                                    
 
 Vida de produto    3-6 meses                                                  Caio Calderaro              Operar com 3 produtos si‐
 ClickBank                                                                                                 multâneos
+Chance de acertar  2%                                                         Nathan Fuchs                "A cada 2% eu vou gastar R$1.000; 50 vezes = R$50.000" (#185)
+uma oferta
+
+Vida útil de       cerca de 3 meses                                           Reinaldo Medeiros e Bruna   "É coisa de meses. Vamos colocar três meses" (#177)
+oferta de R$1                                                                 Campolina
+milhão/dia
+

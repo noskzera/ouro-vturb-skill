@@ -102,6 +102,139 @@ VSL e perpétuo (Brasil)
  • Efeito colateral do funil de VSL: quiroprata com ~R$500 mil/mês triplicou o valor das consultas pela
   demanda do Instagram (Tiago Filemon).
 
+ • Planejamento anual em outubro (Ruy Guimarães, #172): em outubro do ano anterior, cria toda a agenda
+   de ações do ano seguinte, com faturamento previsto de cada ação e quanto vai gastar em cada uma. O
+   plano muda ao longo do ano (produtos novos entram), mas "quase sempre faz a gente bater a meta de
+   faturamento". A Black Friday NÃO entra no faturamento previsto do ano — é tratada como bônus.
+
+ • Anatomia da Black Friday (Ruy Guimarães, #172): volume real de produtos (ancoragem verdadeira,
+   porque os produtos existem e vendem), 3 lotes (lote 1 maior, lotes 2 e 3 menores, porque quando o preço
+   sobe fica mais difícil vender), carrinho estendido (7 → 30 dias na 2ª Black), antecipação de 1 semana (na
+   2ª Black, briga encenada entre Leandro e Érico no palco de um evento da Hotmart, com 5 mil a 8 mil
+   pessoas, antes de abrir a captação), captação com criativos "fora da caixa", e collab entre experts (2ª
+   Black com Érico Rocha; 3ª com Grupo Primo).
+
+ • Escada de 3 produtos com cashback (Lucas Ramos, #178): front R$197-297 (curso curto + IA de suporte
+   + templates genéricos) → upsell ~R$597 (personalizado: formulário → perfis pré-prontos) → back end
+   R$1.000-2.000 (comunidade + suporte humanizado no WhatsApp + aulas ao vivo). Quem comprou o
+   front ganha desconto no back end; quem comprou o upsell ganha cashback do valor já pago — e 90%
+   deles compram o back end depois.
+
+ • Upsell personalizado com perfis pré-prontos (Lucas Ramos, #178): não criar um material novo por
+   cliente; ter perfis prontos (ex.: 50+ querendo ganhar massa, 50+ querendo perder peso, menopausa) e
+   fazer só uma adaptação simples com o nome da pessoa.
+
+ • Transformar low ticket em VSL quadruplicando o preço (Lucas Ramos, #178): trocar o nome do produto
+   e adicionar a IA de suporte; nos poucos questionamentos, oferecer o mais barato sem a IA — "foram 5
+   casos e muitos, muitos alunos" (eram ~10 mil alunos por mês no low ticket).
+
+ • Teste de ticket por A/B no player (Lucas Ramos, #178): subir duas VSLs idênticas na VTurb trocando só
+   o momento do pitch (tela preta ou áudio do expert com o preço diferente) e o checkout; testar R$197
+   vs. R$297 em front, upsell e back end.
+
+ • Webinário de ascensão para a base de compradores (Lucas Ramos, #178): convite pela API oficial do
+   WhatsApp 25 minutos após a compra do front (timer de 20 min = tempo da VSL de upsell, para não
+   interrompê-la); 78% de CTR na primeira mensagem; 88% de quem clica entra no grupo; 45% a 55% do
+   grupo entra ao vivo; queda do pico ao pitch de 5% (era 25-30% no início); conversão de 20% a 25% do
+   pico; 10% a 12% sobre os alunos; 2x por semana (segunda e quinta, 20h); carrinho aberto 26 horas;
+   aula prática de 1h-1h15 + seeding nos últimos 15 min + pitch + repitch de 5 min + 1h de
+   tira-dúvidas; gravado converte tão bem quanto ao vivo.
+
+ • Cashback por WhatsApp na hora do pitch (Lucas Ramos, #178): cruzar quem está no grupo do
+   webinário com quem comprou o upsell e mandar o link com cashback pela API oficial no momento do
+   pitch; quem compra pelo preço cheio por engano tem o upsell reembolsado.
+
+ • Nutra no upsell do info antes de virar front (Reinaldo Medeiros e Bruna Campolina, #177): colocar o
+   Nutra primeiro no back end/upsell do infoproduto (mesmo pedindo o endereço só no upsell) e só depois
+   vender no front — foi a primeira grande guinada da operação.
+
+ • Ordem de acoplamento dos funis (Gustavo Lopes, #174): quem já faz lançamento, pluga o lançamento
+   primeiro (já domina o processo); quem é só DR, começa pela ascensão ao vivo (1 aula, sem captação,
+   disparo por API para a base), mede em quantos dias a maioria compra, e só depois grava o webinário
+   diário. A ascensão ao vivo continua quinzenalmente para quem precisa de mais tempo. Nunca plugar
+   tudo de uma vez: "um funcionar, pluguei o outro, plugou o outro".
+
+ • Webinário diário D+1 (Gustavo Lopes, #174): quem compra hoje é convidado para a aula de amanhã
+   (não no mesmo dia), com antecipação às 20h do dia da compra, de manhã e na hora da aula, tudo por
+   API oficial de WhatsApp. Comparecimento de quase 50% das 300 a 400 vendas diárias; ~20% dos
+   presentes compram. A aula ao vivo quinzenal fica para quem precisa de mais tempo (7 a 15 dias) e
+   carrega o sorteio de notebook (R$2.500 a R$3 mil).
+
+ • Usar o upsell 1 como âncora/barganha na ascensão (Gustavo Lopes, #174): "se você levar o meu
+   produto de upsell 2, vou te dar o 1" — o upsell 1 vira bônus do upsell 2 nas ofertas de ascensão.
+
+ • Time comercial como lubrificação, não recuperação (Gustavo Lopes, #174): o comercial liga no dia da
+   compra do front, no dia seguinte (pós-webinário, priorizando quem assistiu) e no D+2; vende upsell 1 e
+   2 por ligação (não call de vídeo), tickets de R$600 a R$1.000. Não é só recuperação de checkout
+   cancelado: é contato com quem comprou o front e ainda não comprou os upsells.
+
+ • Funil de aplicação com lead score (Braz Cardoso, #173): quem entra no produto inicial responde
+   formulário; o time comercial aborda por faixa de faturamento/potencial. Sem os dados, "está deixando
+   muito dinheiro para trás".
+
+ • Founder vende primeiro (Braz Cardoso, #173): do zero, o founder é o closer; 1 SDR marcando 4 a 5
+   calls por dia. Só depois escalar o time (hoje: 3 SDRs e 3 closers, segundo Braz Cardoso, #173).
+   Consultoria contratada para o comercial: Full Sales (Matheus Matuta).
+
+ • Tripé de receita: front + software + webinário (Nathan Fuchs, #185): o front (VSL) compra o cliente; o
+   software dá recorrência e colchão de caixa; o webinário diário é o funil de maior lucro. "Quando a
+   montanha dá ruim, a gente cai no colchão. O colchão mantém o fluxo de caixa da empresa".
+
+ • Webinário diário para compradores — logística (Nathan Fuchs, #185): 6-7 pontos de contato — página
+   de obrigado com botão do "presente" (o webinário), WhatsApp na compra, área de membros, e-mail,
+   disparo de API oficial todo dia para a base dos últimos 7 dias e cards na área de membros. O 80/20 é a
+   API oficial. Mesma copy todo dia, mesmo grupo, mesma antecipação; o webinário é o mesmo, gravado,
+   desde janeiro. Quem compra na 3ª vez compra; da 4ª em diante reclama — aí o suporte faz retenção
+   com desconto em outro produto (nunca na mentoria).
+
+ • Upsell 2 = mesmo produto do webinário, 7-8x o ticket do front (Nathan Fuchs, #185): o produto do
+   upsell 2 e do webinário é o mesmo (mentoria de R$2.000, 7-8x o ticket do front); ele não usa o
+   webinário para recuperar o upsell 1, porque "o ticket não vai ser tão alto" e o esforço não compensa.
+
+ • Software no backend — modelo Smart Fit (Nathan Fuchs, #185): o software tem que ser essencial na
+   jornada do aluno; o curso é construído ao redor do software; uma aula dentro do curso vende o
+   software. Foco em tokenização do cartão, não em uso: trial de 30 dias, cobrança pequena que o cliente
+   esquece; ~20% continuam pagando no mês seguinte.
+
+ • Programa de parceiros/afiliados como linha de receita (Nathan Fuchs, #185): afiliado vira revendedor;
+   indicações de ferramentas (Tomcat citada) e da plataforma de pagamento (Rubla) geram receita; "você
+   não tem custo quase que nenhum para manutenção do afiliado".
+
+ • Arquitetura do funil em órbita, não linear (Rodrigo Krueger, #182): não olhar o funil como sequência
+   1→2→3→4; olhar clientes orbitando a marca do expert, com vários funis trazendo-os para dentro (VSL,
+   webinário, lançamento, call). Tanto faz por onde o cliente entra; o que importa é ter um funil principal
+   redondo antes de plugar o próximo.
+
+ • Funil de expert no Brasil (Derick Carneiro, #184): VSL longa no front; upsell 1 acelerador/done for you;
+   upsell 2 comunidade/mentoria (R$997–2.000); quem não compra o upsell 2 vai para webinário
+   (mensagem no dia da compra + convite na área de membros). Funciona, segundo ele, em quase todos
+   os nichos: renda extra, emagrecimento, saúde, lei da atração.
+
+ • Leitura do funil de trás para frente (André Xavier, #183): começar pelo upsell (conversão ≥15%), depois
+   checkout (≥30%), depois VSL (play rate, retenção até o pitch, retenção do 1º minuto). Só então decidir
+   onde testar — "o cara tem que ter isso primeiro e olhar para esses números para definir onde vai
+   testando".
+
+ • Teste de checkout (André Xavier, #183): fundo branco → preto rendeu 5% a mais de conversão; banner
+   de garantia com print de WhatsApp de reembolso atendido sem burocracia subiu a conversão de 7 a 8
+   pontos; testar plataforma de checkout (segundo ele, a Payt ganhou em todos os testes que fez contra
+   outras); adquirente ruim derruba aprovação de cartão e quebra a venda no momento da compra.
+
+ • Webinário como peça de marketing (Rodrigo Krueger, #182): estrutura Perfect Webinar (Russell
+   Brunson) — 3 segredos (veículo, crença interna, crença externa) + microcompromisso ao fim de cada
+   segredo ("Você se compromete a aplicar o que acabei de mostrar?") + pedir permissão para fazer o
+   pitch ("Vocês querem que eu termine a aula ou que apresente essa nova oportunidade?"). Não entregar
+   aula densa: "trate o funil como um funil, não como uma aula". Giveaway de US$100 (Cash App) no final
+   para segurar retenção. Critério de encerramento: se ficar 15 minutos sem cair uma venda, desliga. Usa
+   Zoom (não WebinarJam) por parecer reunião e reter mais. Drop ideal do segredo 1 para o 2: no máximo
+   3%.
+
+ • Captação do webinário (Rodrigo Krueger, #182): setter inscreve no onboarding; banner na área de
+   membros; lista de pré-checkout (pop-up) convidada como "penetra"; anúncios estáticos de convite único
+   para público de engajamento (ideia do Guilherme Wrights: capa de Netflix no Pinterest com a cara do
+   expert, CTR de 5% a 6% segundo ele); régua de SMS + e-mail + Telegram por 7 dias; copies novas toda
+   semana (swipe de 300 cartas/300 ângulos de e-mail na IA).
+
 Nutra e afiliado gringa (EUA/Europa/Latam)
  • Matemática afiliado vs produtor: como afiliado US$160 de CPA; como produtor AOV líquido de
   US$200-220 = US$40 a mais por venda → com 100 vendas/dia, +US$4.000/dia (Elton Cipriano). Hoje
@@ -295,6 +428,75 @@ High ticket, comercial e eventos
  • IA no comercial: SDR com IA no WhatsApp levou rede de clínicas de R$1,3MM pra R$2,4MM/mês (implementação de 30-40 dias) (Alan Nicolas); IA de acompanhamento atende 400 conversas/dia e passa
    pro comercial quando o cliente toca no programa principal (Lucas Ramos); chatbot GPT-4 mal otimizado
    fez 12 vendas de R$888 com US$55 de API (Alan Nicolas).
+
+ • Call coletiva segmentada (Yago Martins, #180): quando o produto é igual para todos, venda em grupo,
+   não um a um — a Viver de IA abandonou a venda individual e passou a agendar todos os leads no mesmo
+   horário, em salas de 5 a 10 empresas do mesmo segmento, com o vendedor que mais converte naquele
+   nicho e um roteiro montado por IA com os cases certos para quem está na sala. Resultados citados: ciclo
+   médio da reunião até a venda de 3 dias; vendas de R$400 mil a R$500 mil por dia, com R$1 milhão no
+   último dia do mês; 60% dos participantes vão para uma call individual depois da coletiva (os demais
+   compram pelo WhatsApp).
+
+ • Engenharia reversa da meta por calls (Yago Martins, #180): da meta de faturamento (R$100 milhões)
+   para clientes novos (6.000), daí para quantas pessoas precisam ver o produto por dia — a métrica-mestra
+   passa a ser o número de calls, não o faturamento. Pergunta-guia: "como mostro o meu produto para o
+   maior volume de pessoas num curto espaço de tempo?"
+
+ • Agenda coletiva com janela curta (Yago Martins, #180): o calendário só abre os próximos 4 dias
+   (agendamento para além disso dá mais no-show); a agente Nina confirma no WhatsApp, manda cases
+   do segmento do lead, reagenda faltas e preenche o CRM automaticamente.
+
+ • Roteiro de call montado por IA em tempo real (Yago Martins, #180): a IA estuda os modelos de negócio
+   preenchidos no formulário, monta a apresentação personalizada por call (só cases do segmento
+   presente) e vai dando check no roteiro durante a call, dizendo o que o closer deve falar/mostrar a cada
+   momento.
+
+ • Roleplay diário com nota de corte (Yago Martins, #180): todo dia das 9h às 9h30 o closer treina com uma
+   IA simulando vendas, treinando exatamente onde errou nas calls reais; nota acima de 8 para voltar a
+   receber calls, e as melhores notas pegam os melhores horários.
+
+ • War room por métrica (Yago Martins, #180): quando o show rate estava em 22%, criou-se uma sala de
+   guerra com dono único (Rafa) e meta de chegar a 40%; o grupo só se desfaz quando a meta bate. Regra:
+   cada gargalo tem um dono cujo salário/vida depende daquela métrica.
+
+ • Revisão financeira mensal com financeiro sênior (Guilherme Chagas, #181): call mensal para ver CMV,
+   reembolso, chargeback, distribuição de lucro, pró-labore e custo de pessoal; cortar ferramentas paradas
+   (ex.: Semrush esquecida) e renegociar centavos com fornecedor/gateway antes de tentar faturar mais.
+
+ • Call funnel plugado no upsell 2 (Rodrigo Krueger, #182): depois da primeira compra, oferecer no upsell
+   2 uma consultoria 1 a 1 gratuita (VSL curta de 2 a 4 minutos + calendário ou formulário). Não tirar o
+   upsell 1 — quem recusa ou aceita o upsell 1 vai para a mesma página do call. Ele calcula que o call
+   funnel dobraria o faturamento da operação dele (tirado há ~2 meses por risco de multa da FTC, de
+   US$10 milhões, com time de vendas jovem). Ticket recomendado para vender por call: a partir de R$5
+   mil até R$30 mil/R$100 mil; produto done for you ou done with you (comunidade + calls + método).
+
+ • Qualificação no call funnel (Rodrigo Krueger, #182): começar sem formulário; se chegarem leads
+   desqualificados ao closer, adicionar Typeform multi-etapas com perguntas das menos pessoais para as
+   mais pessoais/financeiras ("Quanto dinheiro tem guardado?", "Está OK com produto na faixa de R$4
+   mil?"). Cada pergunta precisa servir ao closer na call. Atribuir nota (A–E) por qualificação e, se houver
+   múltiplas ofertas, direcionar a oferta ao nível da nota. Janela de agendamento: 48 a 72 horas (máximo 3
+   dias).
+
+ • Página de confirmação do call funnel (Rodrigo Krueger, #182): headline com "nosso time vai entrar em
+   contato com você nos próximos X minutos"; VSL obrigatória explicando os próximos passos e quem vai
+   chamar; vídeos de FAQ (cerca de 20 vídeos de 1 a 2 minutos, um por objeção); depoimentos em
+   vídeo/prints; vídeo longo de autoridade (ex.: podcast "1 versus 10"). Métrica a otimizar: tempo de tela
+   na página — cada scroll é mais consciência. Trackear speed to lead (quão rápido o time chama o lead).
+
+ • Aquecimento entre agendamento e call — Hammer (Rodrigo Krueger, #182): anúncios de alcance para
+   quem agendou, com frequência de 15 a 20 vezes, quebrando objeções (tempo, "já comprei outro
+   produto") e mostrando o produto por dentro; somado a mensagens do setter (SMS/e-mail/Telegram)
+   com conteúdos e ao vídeo de quebra de objeções. "Cada anúncio que ela vê, estou economizando tempo
+   da call."
+
+ • Setter/SDR (Rodrigo Krueger, #182): função é aumentar comprometimento e consciência do produto,
+   não vender. Comissão citada: em torno de 5% (segundo ele, "a gente é bem generoso").
+
+ • Contratação de time de vendas com funil de VSL (Rodrigo Krueger, #182): anúncio com ICP ("If you
+   work in sales in life insurance..."), VSL explicando empresa/problema/mecanismo, formulário denso
+   multi-etapas + vídeo Loom de no mínimo 5 minutos do candidato. Custos citados: US$20 a 30 por
+   aplicação, US$60 a 70 por aplicação qualificada, US$120 a 130 por contratação; LTV médio por vendedor
+   de US$24 mil (conta feita pelo sales manager dele).
 
 E-mail, lista e assinatura
  • Sequência de recuperação padrão: 4 e-mails + 1 WhatsApp (15min, 45min, 2h, 1 dia); o 1º converte ~1

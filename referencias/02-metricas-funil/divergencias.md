@@ -79,6 +79,56 @@ Divergências e nuances
    mil/dia no pico) e Ana Neves (1.500-2.000 vendas/dia a R$99) — ambos, note-se, com recorrência/
    backend de múltiplos 7 dígitos por trás (Victor Xisto / Ana Neves).
 
+16. Perpétuo a R$2.500 vs. o teto de R$997 para perpétuo. Ruy Guimarães (#172) vende o Venda Todo
+   Santo Dia a R$2.500 no perpétuo há anos, com excelente resultado — e diz que "muita gente falava que
+   era impossível vender um produto perpétuo nesse valor" e que o máximo seria R$997. Isso tensiona o
+   Padrão 13 (tickets validados por formato de funil): o teto percebido de R$997 para perpétuo não se
+   sustenta neste caso; o ticket alto no perpétuo funcionou com produto forte e base quente.
+17. Order bump: usar ou não. O Padrão 11 registra que order bump de 30-40% é a taxa boa. Lucas Ramos
+   (#178) discorda na prática: "Eu não rodo order bump, não coloco no checkout, porque vai reduzir a
+   conversão do checkout e do upsell também." João Tafuri (#175) testou tirar o order bump na operação
+   dele e afirma que, "nos nossos casos", a conversão do checkout subiu e o upsell também — "sem foi
+   melhor para ter o ticket médio maior". Ele mesmo ressalva que é "cagar regra" e que vale para os casos
+   dele.
+18. Upsell: medir por conversão vs. nunca por conversão. O Padrão 3 diz que upsell se mede por
+   contribuição no ticket médio, NUNCA por taxa de conversão. André Xavier (#183) diz que olha conversão
+   do upsell — mas só depois de já ter testado o ticket e encontrado o que dá maior ROAS: "depois que eu
+   encontrei isso, eu não olho mais tanto para essa questão de ticket médio". Nuance de ordem: ticket
+   primeiro (teste), conversão depois (otimização em escala, porque a conversão cai com o volume).
+19. Upsell mais barato que o front. Regra de mercado citada por André Xavier (#183): "upsell só é mais
+   caro que o produto do front". Ele discorda e cita funis próprios: front de R$297 com upsells de R$97,
+   depois R$57, depois R$97, esteira com 5 a 6 upsells. "A combinação de upsells que maximiza o ticket
+   médio é o melhor upsell."
+20. Webinário diário gravado vs. semanal ao vivo. Derick Carneiro (#184): "vejo mais sucesso no pessoal
+   fazendo webinários diários" (gravados). Rodrigo Krueger (#182): testou webinário gravado diário e as
+   métricas de conversão não bateram o ao vivo semanal — o expert é bom ao vivo, o chat ao vivo dá
+   feedback para otimizar o script, e o volume maior do semanal compensa o show-up menor. Lucas Ramos
+   (#178) registra o mesmo na operação dele: o webinário gravado (replay de um ao vivo) "converteu tão
+   bem quanto" e com muito menos esforço. Dois lados registrados; não resolvido.
+21. Margem líquida acima do teto de ~30% — tensionamento, não nova régua. Lucas Ramos (#178): no
+   mês anterior, faturou R$6 milhões e lucrou R$4 milhões (margem de ~66% no mês, segundo os números
+   do episódio) com infoproduto white no Brasil — fora do teto citado no Padrão 16, marcado como exceção
+   de infoproduto com esteira e sem mentoria. Yago Martins (#180) registra 34,6% de margem líquida no
+   mês passado — acima do teto, mas o modelo é B2B de ARR com ticket de R$43 mil/ano e venda por
+   inside sales, não front-end de DR com tráfego frio. Não é uma refutação do padrão; é um teto diferente
+   para um modelo diferente.
+22. R$97: morto ou vivo? Lucas Ramos (#178) diz que R$97 "não funciona mais" para VSL ("para mim
+   nunca deu ROI"). João Campos (#178) lembra que escalou muito a R$97 — em 2016 ("faz 10 anos").
+   Divergência resolvida pelo tempo: o ticket de 2016 não é o de 2026.
+23. Primeira ação para construir LTV: produto melhor vs. entender a VSL como aquisição. João Campos
+   sugere que a primeira ação seria "ter um produto minimamente melhor"; Nathan Fuchs (#185) discorda:
+   "Eu discordo. [...] a primeira coisa é o cara conseguir entender que a VSL, o Direct Response, ele é um
+   modelo de aquisição dele". Só depois vêm os funis de LTV e, por último, criar o produto.
+24. Upsell 2 vs. webinário de recuperação de upsell 1. Nathan Fuchs (#185) não usa o webinário para
+   recuperar quem não comprou o upsell 1 ("eu não gosto"), porque o ticket é baixo e o esforço não
+   compensa; outros operadores fazem webinário para recuperação de upsell 1. Ele usa o webinário para
+   vender um produto novo, 7-8x o ticket do front.
+25. Produtor interno vs. afiliado. O mercado migrou para o modelo afiliado/produtor separado; Reinaldo
+   Medeiros e Bruna Campolina (#177) se mantêm 100% produtores com tráfego interno "porque está dando
+   ROI" — e alertam que CPA alto (citam "pagar 260 de CPA") corrói a margem e o produtor arca com
+   reembolso e chargeback de afiliado que roda errado. Lucas Ramos (#178) estima que, se pivotasse para
+   afiliado, reduziria o time em uns 70% — mas não pivota.
+
 C A P Í T U L O I II
 
 Estrutura de VSL

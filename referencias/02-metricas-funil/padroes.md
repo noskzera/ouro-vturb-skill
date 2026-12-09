@@ -69,6 +69,15 @@ webinário, high ticket. Quem exige lucro gordo no front trava a escala.
  • Otávio Passos: havia mês com 0% de ROI no front que fechava com 20-30% de margem só com
    remarketing e recuperação de venda (Otávio Passos).
 
+ • Ruy Guimarães: a maioria dos compradores do Venda Todo Santo Dia compra os outros produtos —
+   "a gente tem um dos maiores LTVs da Hotmart" (Ruy Guimarães, #172).
+
+ • Gustavo Lopes: "se tivesse só o funil de DR, a gente teria uma margem dessas ou até menor" — o lucro
+   de 7 dígitos vem dos funis acoplados (Gustavo Lopes, #174).
+
+ • Nathan Fuchs: do caixa gerado no ano, "60% deve ter vindo de webinar, 30% deve ter vindo de
+   software, 10% de funil direct response" (Nathan Fuchs, #185).
+
 Divergência importante registrada na seção "Divergências": Jorge/Moritz (Unfair Advantage), Tiago
 Filemon e Julio Mulati recusam o "zero a zero no front".
 
@@ -122,6 +131,9 @@ concorrente pelo mesmo clique.
  • Eduarda Bach: "não tem como ter resultados expressivos só com front-end — a escala vem do funil de
    vendas" (Eduarda Bach).
 
+ • João Tafuri: CPA de R$250 a R$260 num front de R$297 — o front quase não lucra; o que sustenta é o
+   ticket médio (front + upsells chega a ~R$500) (João Tafuri, #175).
+
 ### Padrão 3 — Upsell se mede por contribuição no ticket médio, NUNCA por taxa de conversão
 Repetido por pelo menos 6 convidados + o host, com casos numéricos: a métrica do upsell é conversão ×
 ticket do upsell (quanto ele adiciona ao AOV), não a taxa isolada.
@@ -160,6 +172,13 @@ ticket do upsell (quanto ele adiciona ao AOV), não a taxa isolada.
    consulta R$400 com 30% de conversão via WhatsApp ativo); Matheus Lourenço roda front R$297 →
    upsell R$697 (Matheus Lourenço). Contraponto de Márcio Araújo na seção de divergências.
 
+ • João Tafuri: upsell de R$597 com 20% a 30% de conversão representa cerca de 40% a mais no ticket
+   médio (João Campos faz a conta no episódio: 20% × R$597 = R$119,40 por venda de front, ~40%
+   sobre R$297) (João Tafuri / João Campos, #175).
+
+ • Nathan Fuchs: o upsell 2 (mentoria de R$2.000) tem "mais ou menos 8% de quem comprou" e levou o
+   ticket médio de R$480-500 para R$600 (Nathan Fuchs, #185).
+
 ### Padrão 4 — Upsell responde por ~30-35% do faturamento (e fatia bem maior do lucro)
  • Davi Meurer: upsell representa 30-35% do faturamento; ROAS sai de 1,5 pra 2,2 com upsell (Davi Meurer).
 
@@ -175,6 +194,12 @@ ticket do upsell (quanto ele adiciona ao AOV), não a taxa isolada.
 
  • Matheus Lourenço: ROI 1,8-2 no front vira ROI 3, 4, 5 em 3-6 meses com o LTV do expert (Matheus
    Lourenço).
+
+ • Lucas Ramos: upsell de R$600 convertendo 15% dá R$90 de ticket médio por aluno; um de R$400
+   convertendo 20% dá R$80 — "está pior, então vou no de R$600" (Lucas Ramos, #178).
+
+ • João Campos: régua do curso Segredos do Upsell — upsell bom aumenta o faturamento do front em 35%
+   (R$10 mil sem upsell → R$13.500 com upsell) (João Campos, #177).
 
 ### Padrão 5 — Recuperação de vendas é lucro puro sobre tráfego já pago (+15% a +40% de
 faturamento)
@@ -286,6 +311,9 @@ ROAS alto é sintoma de operação pequena.
  • Elton Cipriano: critério de "errar" hoje: pôr R$1.000 e voltar R$1.500 (ROI 1,5) gerando ~R$30 mil de
   lucro — prefere pausar e partir pra próxima (Elton Cipriano).
 
+ • Gustavo Lopes: ROAS 2 a 2,1 até ~R$100 mil/dia, e diminui quando a escala vai a R$200-300 mil/dia —
+   queda aceita de propósito porque o volume alimenta os outros funis (Gustavo Lopes, #174).
+
 ### Padrão 7 — Jogo do lucro > jogo do ROI: escala é aceitar ROI achatado com lucro absoluto
 maior
  • Iuri Meira: botar 100 e voltar 1.000 (ROI 10, lucro R$900) vs botar 2.000 e voltar 5.000 (ROI 2,5, lucro
@@ -310,6 +338,9 @@ maior
 
  • Márcio Araújo: melhor fase = R$200k/DIA de investimento, R$1,8M investidos num único mês numa
   oferta só, com lucro estimado de R$1,5-2M no mês (Márcio Araújo).
+
+ • Gustavo Lopes: "consigo diminuir meu ROAS, só que tenho uma quantidade de pessoas muito grande
+   entrando. Aí acoplo os outros funis e consigo fazer meu ROI final valer" (Gustavo Lopes, #174).
 
 ### Padrão 8 — Esteira de ascensão multi-degrau: front → upsell → programa → high ticket
 Quem lucra alto tem escada com 3+ degraus e mede o LTV da escada, não a venda isolada. As esteiras relatadas:
@@ -365,6 +396,13 @@ Quem lucra alto tem escada com 3+ degraus e mede o LTV da escada, não a venda i
    entram no grupo = 1.200; 30% comparecem ao webinário = 360; 10% convertem no pitch = 36 vendas
    a R$500 = R$18K de lucro incremental com CAC já pago (Vicente Lima).
 
+ • Ruy Guimarães: Venda Todo Santo Dia (R$2.500, perpétuo) → Stories 10X (R$1.000) e Light Copy
+   (R$2.000) como LTV → Mentoria Fluxo (R$25 mil a R$40 mil, 1.200 mentorados) → Master Fluxo
+   (Ruy Guimarães, #172).
+
+ • Rodrigo Krueger: US$297 → US$1.000 (webinário) → US$2.000 (lançamento trimestral), LTV de US$3
+   mil e pouco (Rodrigo Krueger, #182).
+
 ### Padrão 9 — Webinário/live perpétua para a BASE de compradores é máquina de lucro
 recorrente
 Variante da monetização de base que aparece em número surpreendente de operações: aula ao vivo ou
@@ -405,6 +443,20 @@ gravada, recorrente, vendendo o próximo degrau só pra quem já comprou.
    3; webinário da oferta R$997 + 6 meses de VTurb: CPL R$15, comparecimento 25-30%, conversão
    10-13% dos presentes, ~2-3% da lista (João Campos).
 
+ • Gustavo Lopes: webinário gravado diário (D+1 da compra) + aula de ascensão ao vivo quinzenal — o
+   diário faz R$30 mil a R$40 mil por dia (~50% de comparecimento; ~20% dos presentes compram) e a
+   ascensão, R$300 mil a R$500 mil por evento (Gustavo Lopes, #174).
+
+ • Lucas Ramos: o webinário de ascensão (gravado) converte 20% a 25% do pico e leva o ROI do funil de
+   2-2,2 para perto de 3 (Lucas Ramos, #178).
+
+ • Rodrigo Krueger: webinário semanal ao vivo só para compradores do front — 70% a 80% dos alunos se
+   cadastram (meta de 90%); conversão de cerca de 13% de quem chega ao pitch no produto de US$1.000
+   (Rodrigo Krueger, #182).
+
+ • Nathan Fuchs: o webinário diário para compradores "foi o funil principal de lucratividade desse ano" —
+   conversão de 10-15% de quem está ao vivo (Nathan Fuchs, #185).
+
 ### Padrão 10 — Meteórico / raspagem de base: ROAS ~10 com teto baixo
 A ação de juntar leads quentes não-compradores (ou compradores) num grupo e fazer oferta relâmpago
 aparece com ROAS absurdo e limitação explícita de volume.
@@ -439,6 +491,10 @@ aparece com ROAS absurdo e limitação explícita de volume.
 
  • Édipo Tolentino: campanha de backend pra base própria: R$1.800 investidos retornaram seis dígitos
    (Édipo Tolentino).
+
+ • Ruy Guimarães: as 3 Black Fridays (quase R$25 milhões, R$65 milhões e cerca de R$70 milhões) são
+   o maior caso de meteórico do material — monetização da base + público quente com oferta vitalícia,
+   lotes e collab (Ruy Guimarães, #172).
 
  • Divergência: na PetV o meteórico NUNCA funcionou ("nem de longe"), embora funcionasse muito na
    Diatena do João — funil é nicho-dependente (Max Peters).
@@ -487,6 +543,12 @@ aparece com ROAS absurdo e limitação explícita de volume.
    lead pra ascensão (Élida Dias).
 
  • Davi e Paulo: ~80% das vendas de low ticket são via Pix (Davi Meurer).
+
+ • João Tafuri: a operação trabalha com 70% cartão / 30% Pix no front de R$297; com front de R$197 a
+   proporção vai para ~50/50 ou 60/40, e "tem muita gente que você perde" (João Tafuri, #175).
+
+ • Gustavo Lopes: já viu aumento de Pix derrubar a conversão do upsell sem nenhuma mudança na VSL
+   (Gustavo Lopes, #174).
 
 ### Padrão 13 — Tickets validados por formato de funil
 Convergência forte sobre qual ticket cada formato aguenta em tráfego frio:
@@ -554,6 +616,10 @@ portfólio
  • Gustavo Menezes: replicar a estrutura pra nicho novo não valida de primeira — precisou de 2-3 copies
   por nicho mesmo com a mesma estrutura (Gustavo Menezes).
 
+ • Nathan Fuchs: "qual é a chance de dar certo? 2%. Tá beleza. A cada 2% eu vou gastar R$1.000. Então
+   2% tem que fazer 50 vezes. Vou gastar R$1.000. Então vou gastar 50.000 para fazer 50 vezes
+   diferente" (Nathan Fuchs, #185).
+
  • Regras de descarte por caixa: ~20 tickets do produto em tráfego (10 no teste de criativo + 10 na préescala) — oferta de R$100 com R$2.000 gastos sem resultado = abandona (Pedro Andrade / João Campos); Micha valida perpétuo em 90 dias mexendo em tudo ("o pessoal de VSL testa em 2 dias e mata a
   oferta") (Micha Menezes); Luisa Velozo define limite de otimização e, se não der, descarta e faz outro
   funil (Luisa Velozo).
@@ -620,6 +686,14 @@ portfólio
   por escala descontrolada (Gabriel Breier); cliente de R$2M/mês em físico com R$10 mil de lucro no
   mês, pagando 1% DO GASTO ao gestor (Fernando Brasão); Victor Xisto no drop: R$400 mil de faturamento e R$20-25 mil de lucro — motivo da migração pro low ticket (Victor Xisto).
 
+ • Tensionamento registrado (não é nova régua): Lucas Ramos faturou R$6 milhões e lucrou R$4 milhões
+   no mês anterior (~66% de margem no mês, segundo os números do episódio) com infoproduto white no
+   Brasil — fora do teto de ~30% do padrão, marcado como exceção de infoproduto com esteira e sem
+   mentoria (Lucas Ramos, #178). Yago Martins registra 34,6% de margem líquida no mês passado — acima
+   do teto, mas num modelo B2B de ARR (ticket médio de R$43 mil/ano), não de front-end de DR com
+   tráfego frio (Yago Martins, #180). Luan Chendes, no Nutra, registra o outro lado da mesma moeda:
+   margem do produtor de 5-10% e do afiliado de 15-20% nas top operações (Luan Chendes, #168).
+
 ### Padrão 17 — CPA não se otimiza olhando CPA: planilha de KPIs, métricas antecedentes e
 caminho reverso
  • Wesley Cleam: CPA é consequência das métricas antecedentes do funil — otimiza-se o que forma a
@@ -671,6 +745,9 @@ caminho reverso
  • Nicholas Fonseca: em teste A/B de página/VSL de high ticket não se olha qual trouxe mais dinheiro, e
   sim qual trouxe respostas de formulário alinhadas ao ICP — lead mal qualificado é problema da página,
   lead qualificado que não fecha é problema do time de vendas (Nicholas Fonseca).
+
+ • Gustavo Lopes: a análise é sempre pelo funil inteiro e pelo gargalo mais barato — "subir connect rate de
+   75% para 90% é mais fácil" do que ganhar 1 ponto de conversão na VSL (Gustavo Lopes, #174).
 
 ### Padrão 18 — O gerenciador mente: 25-60% das conversões se perdem sem trackeamento
  • Pedro Andrade: o Facebook perde pelo menos 60% das conversões — num teste com 4 vendas, 3 sumiriam; impossível otimizar sem ferramenta de trackeamento; pontuação de qualidade do pixel sobe de
@@ -733,6 +810,12 @@ a base que paga o lançamento
  • Ana Neves: 2º lançamento (mudou preço E tema ao mesmo tempo): investiu R$50-60 mil e vendeu
   R$10 mil (Ana Neves).
 
+ • Alef Marqs: o lançamento era mais trabalho, mais imprevisível e mais caro — investiu R$200 mil
+   esperando acima de R$1 milhão e faturou R$500 mil; no DR, "o que eu invisto hoje eu vejo o resultado
+   disso hoje. Se não der resultado hoje, eu vou conseguir ajustar a campanha hoje" — e: "Desde que a
+   gente começou o DR, não teve um único mês que eu faturei menos do que o meu melhor lançamento.
+   Às vezes duas vezes mais do que o meu melhor." (Alef Marqs, #167).
+
  • Contrapontos (ver Divergências): Leandro Ferrari faz 7 dígitos TODO MÊS com lançamento de 4 aulas
   gratuitas em subnicho de direito; Ana Neves tem 70% dos compradores de lançamento vindos da base
   de ALUNOS; Gabriel Martins defende o lançamento PAGO (conversão 18-20%, sem os 30-40% de verba
@@ -759,3 +842,92 @@ a base que paga o lançamento
  • Divergência de mercado: no Brasil recorrência não converte no low ticket direto — Gabriel Saraiva e
     amigos testaram em emagrecimento e não funcionou; lá fora o upsell de comunidade a US$6/mês converte muito alto, e US$27 recorrente converte IGUAL a US$27 avulso (Gabriel Saraiva); caso oposto:
     4.000 assinantes num produto de artrite e o chargeback comeu todo o lucro (João Campos).
+
+### Padrão 21 — Pico de vendas no perpétuo: o mesmo produto, aberto o ano inteiro, ganha momentos de oferta superior para quem viu a página e não comprou
+O pico não é um lançamento (carrinho aberto 7 dias, 3 vezes ao ano) — é pegar um produto perpétuo,
+aberto o ano inteiro, e criar momentos com uma oferta melhor, anunciando para quem viu a página e não
+comprou.
+
+ • Ruy Guimarães: "A maior parte não vai comprar" na primeira passada; no pico, "aquela pessoa que
+   ficou na dúvida e está indecisa tem uma oferta muito melhor. Então, anuncio para ela, ela compra."
+   (Ruy Guimarães, #172).
+
+ • A esteira empilha perpétuo + picos por produto: 1 produto = perpétuo + 3 picos/ano; com 2 produtos
+   são 6 picos; com 3 produtos, 9 — e assim por diante (Ruy Guimarães, #172).
+
+ • Fronteira com o Padrão 10 (meteórico): o meteórico monetiza a base por e-mail/WhatsApp com oferta
+   relâmpago em grupo; o pico reoferta para quem viu a página de vendas e não comprou, com oferta
+   melhor — público e mecanismo diferentes. A Black Friday vitalícia é o caso extremo dos dois mundos:
+   quase R$25 milhões no 1º ano, R$65 milhões no 2º (collab com Érico Rocha) e cerca de R$70 milhões
+   no 3º (Grupo Primo) (Ruy Guimarães, #172).
+
+### Padrão 22 — Upsell não é o próximo passo: é facilitador ou aproximador da mesma promessa
+O erro clássico é vender o próximo passo no upsell. A tese, confirmada em dois episódios da mesma
+operação com vocabulários diferentes, é que o upsell vende a MESMA promessa do front — mais rápida
+ou mais próxima — e nunca o passo seguinte.
+
+ • Gustavo Lopes: "upsell não é o próximo passo. Upsell é um facilitador ou um aproximador" — o upsell 1
+   acelera a promessa do front (facilitador, ~25% de conversão) e o upsell 2 aproxima o cliente do expert
+   (aproximador, 5% a 10%). O erro clássico, segundo ele, é vender o próximo passo (ex.: produto de
+   emagrecimento com upsell de estrias — a pessoa ainda nem emagreceu) (Gustavo Lopes, #174).
+
+ • João Tafuri, da mesma operação, chama o mesmo mecanismo de "garantidor": o upsell "fura a fila" —
+   entrega pronto um pilar que já foi citado no front (no caso dele, a loja montada com os produtos mais
+   validados), garantindo a execução, sem descredibilizar o front ("vai funcionar, você vai ter o mesmo
+   resultado, mas você quer furar a fila") (João Tafuri, #175).
+
+ • A escada da operação: front R$297, upsell 1 R$597, upsell 2 R$797 (o produto de lançamento de
+   R$997 vendido a R$797 no upsell 2) (Gustavo Lopes, #174; João Tafuri, #175).
+
+ • Refina o Padrão 3 (a métrica é o ticket médio) e o Padrão 5 do Cap. VII (upsell tem fórmula): a fórmula
+   não é "o que vem depois", é "a mesma promessa, mais rápida ou mais próxima".
+
+### Padrão 23 — Valide o front junto com o upsell: o upsell é parte da validação, não o passo depois dela
+ • Lucas Ramos: "Esse, inclusive, é o maior erro que vejo o pessoal cometendo" — validar só o front e só
+   depois pensar no upsell. Um front com ROI de 1,3 a 1,6 não escala sozinho; com um upsell minimamente
+   bom vai para ROI de 2 a 2,2 — e escala. "Já peguei projetos em que o front dava um ROI de 1,3, 1,4 e,
+   com upsell, ia para 2, projetos escalados." (Lucas Ramos, #178).
+
+ • O upsell não tem desvantagem (só acontece depois da compra do front, não reduz a conversão do
+   checkout); se converter 1%, já é melhor que nada — "coloca por escrito" se ainda não tiver VSL de
+   upsell. O back end, sim, é facultativo no início (Lucas Ramos, #178).
+
+ • Refina o Padrão 4 (ROI por camada): a régua de validação é o ROI do funil com o upsell, não o ROI do
+   front isolado.
+
+### Padrão 24 — O funil de expert que escala em 2026: VSL no front + upsell + webinário no backend vendendo o high ticket
+A pilha concreta que dois convidados independentes descrevem como o padrão de 2026 para expert:
+front de VSL que compra o cliente (empata ou vai no prejuízo), upsell que eleva o ticket médio e webinário
+para a base de compradores vendendo o high ticket.
+
+ • Rodrigo Krueger: front de VSL a US$297 captando cerca de 6.000 alunos novos por mês; webinário
+   semanal ao vivo com o expert vendendo produto de US$1.000 (conversão de cerca de 13% de quem
+   chega ao pitch); lançamento trimestral para o produto principal (antes US$5.000, agora US$2.000); LTV
+   em torno de US$3 mil (Rodrigo Krueger, #182).
+
+ • Derick Carneiro: "está todo mundo fazendo e está dando bom" — VSL longa no front, upsell 1 de R$497
+   a R$697 (acelerador ou done for you), upsell 2 de R$997 a R$2.000 (comunidade/mentoria), e webinário
+   (de preferência diário, gravado) para quem não comprou o upsell 2; ticket médio geralmente em torno de
+   R$400 a R$600; "você consegue escalar o front empatado, até no prejuízo, e ter o lucro no restante"
+   (Derick Carneiro, #184).
+
+ • Refina os Padrões 1, 8 e 9 ao fixar a pilha concreta e o ticket médio observados em 2026.
+
+### Padrão 25 — Janela de extração de LTV de 7 dias: escale pelo que o cliente gasta na primeira semana, não pelo ticket médio do front
+A confusão comum é chamar o ticket médio de LTV. A métrica de escala é o que o cliente gasta na
+primeira semana — webinários diários, ações e recuperações durante 7 dias.
+
+ • Nathan Fuchs: "o LTV é o quanto o cliente vai gastar contigo ao longo de toda a vida dele" — e a confusão
+   comum é chamar o ticket médio de LTV ("meu LTV é R$400. Não, R$400 é o ticket médio do teu
+   funil"). A operação dele tem ticket médio do funil de R$480-500, LTV total de R$800, mas extrai R$650
+   em uma semana (webinários diários, ações e recuperações durante 7 dias): "a gente escala no front
+   pensando na média semanal. E não só no ticket médio" (Nathan Fuchs, #185).
+
+ • O efeito: "se você vê que dentro de uma semana você tem mais R$120 de respingo, fala assim: 'Pô, eu
+   consigo talvez botar mais R$50 para trazer esse cliente, ele vai me dar R$70, eu ganho uma fatia maior
+   no leilão'". Foi assim que escalaram em abril: "ninguém conseguia bater com a gente no leilão, porque
+   a gente tinha um ticket médio maior que todo mundo" (Nathan Fuchs, #185).
+
+ • Corroboração na base: Élida Dias já operava a mesma lógica no Padrão 1 — aceita CPA de R$400-500
+   num front de R$299 porque o funil devolve R$3-5 mil por lead na mesma semana. A novidade aqui é a
+   janela nomeada (7 dias) como a métrica de escala.
