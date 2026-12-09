@@ -285,3 +285,231 @@ Afiliados, e-mail e canais alternativos
  YouTube → remarketing → página de aula (script do podcast viral regravado trocando o CTA) → WhatsApp; validação de conteúdo com tráfego antes de publicar (melhores momentos + thumbs como ads de
  engajamento) (João Campos/VTurb; teste de thumbnail via campanha de cliques no Meta e A/B nativo
  do YouTube — João/VTurb + Nicholas Fonseca).
+
+Advantage/Andromeda e gestão por IA — arsenal (Ruy Guimarães, #172)
+ • Andromeda vs. Advantage: Andromeda é o motor — algoritmo (com hardware desenvolvido com a
+  Nvidia) que ranqueia milhares de criativos até o melhor para cada pessoa. Advantage é o tipo de
+  campanha — automações de IA de orçamento, público, criativos e entrega no nível do conjunto. "A
+  melhor maneira de usar hoje é criar campanhas Advantage com público aberto."
+ • Públicos de sugestão no lugar certo: colocar clientes, compradores, participantes de lançamento e
+  engajados como público de sugestão no nível do conjunto de anúncios (não na configuração de
+  publicidade, que serve só para relatórios). O Facebook entrega primeiro para os públicos de sugestão
+  (quentes/mornos) e depois expande automaticamente para público aberto — "o novo lookalike". Ver nas
+  colunas de detalhamento para quem está entregando: clientes, engajados ou novos públicos — "o
+  suprassumo é aquele criativo estar vendendo para novos públicos" — e o alcance incremental (vender
+  para quem normalmente não compraria).
+ • Líder vendedor vs. líder ímã vs. clicador: o Advantage elege um líder na campanha. O vendedor é o
+  ideal. O ímã gera muito clique e impressão sem initiate checkout; o clicador, idem. Regra: matar o
+  ímã/clicador o mais rápido possível (desativar) para o Advantage eleger um novo líder — até encontrar
+  o vendedor. "Tem que ter regras pré-estabelecidas de métricas, de quando matar e quando não matar."
+ • Régua da morte e régua da vida: skills no Claude com as regras de quando desativar um anúncio/
+  campanha (morte) e quando otimizar e escalar (vida). Mais de 70 skills criadas para tráfego pago; a
+  análise que demoraria horas é feita em cerca de 5 minutos. O gestor passa 90% do tempo no Claude
+  conectado via MCP.
+ • CDP próprio há 5 anos: central de dados com todos os pontos de contato (clicou, rolou a página,
+  submeteu formulário, viu vídeo, percentualmente). Antes de matar um criativo, ver se ele fez assistência
+  de venda para outro vender — "não matar um criativo que está me ajudando a vender". Criado para
+  resolver um problema interno (melhorar vendas e automação do time comercial) e depois vendido para
+  a Hotmart (C Leads).
+ • Distribuição de conteúdo em etapas: tráfego nas etapas de descoberta e relacionamento (conteúdo
+  distribuído para topo de funil), público de video view de 95% vira base, depois anúncio de conversão
+  para essa base + remarketing em paralelo. "Hoje o que filtra o público é o próprio conteúdo, não é a
+  segmentação."
+ • Gestor de tráfego como estrategista full-stack: "o gestor de tráfego que só faz tráfego hoje é um
+  gestor que vai ganhar pouquíssimo e perder cada vez mais espaço" — tem que avaliar página de vendas,
+  VSL, criativo, copy e trazer ideias. "80% do resultado dele não está no gerenciador de anúncios." O
+  produtor/expert também tem que entender de tráfego ("não pode ser refém de um gestor") — ele passou
+  um prompt ("auditor do gestor de tráfego") para os mentorados colarem no Claude conectado à Meta e
+  auditarem o gestor.
+
+Sistema de 3 contas, limite de lance e orçamento total — arsenal (André Xavier, #183)
+ • Sistema de 3 contas: (1) conta de limite de lance — validação e preservação de ROAS; (2) conta de
+  CBO Advantage — escala controlada; (3) conta de orçamento total — escala anticrise. Cada conta com
+  a mesma configuração de publicidade (público engajado = InitiateCheckout; público comprador =
+  Purchase). Nunca misturar outra estrutura na conta de limite de lance: "o Meta vai diminuir o
+  investimento no limite de lance, porque ele não quer que você controle ele."
+ • Validação com limite de lance (bid cap): CBO (1 campanha, 1 conjunto, todos os criativos, mínimo
+  15) + ABO (1 criativo por conjunto), ambas com limite de lance = ticket e orçamento de R$ 1.000.
+  Rodar 2 dias sem mexer. Ajustar o limite para R$ 10 acima do maior CPA. "Limite de lance não é para
+  escalar, é para preservar meu ROAS" — no pior caso a campanha empata (se ganhar todos os leilões
+  no ticket, empata; nunca fica R$ 500 negativa num leilão, como sem limite). Se não gastar no limite,
+  o criativo é ruim — "sempre que tentei isolar/forçar, tomei prejuízo."
+ • Pré-escala com limite de lance: no conjunto que vendeu, subir o orçamento (R$ 1.000 → R$ 50 mil →
+  R$ 100 mil) mantendo o limite. Quando bater o teto (ex.: só gasta R$ 30 mil/dia ou R$ 70 mil/dia e
+  não passa disso), ir para a escala nas outras contas. Toda sexta subir nova campanha ABO com a leva
+  da semana, já no limite validado; contas chegam a 50 campanhas ativas.
+ • Escala com CBO Advantage: 1 campanha, 1 conjunto, só os melhores criativos (de preferência 10+
+  vencedores, do maior lucro para baixo). Começar com R$ 1.000 e aumentar R$ 500 toda sexta até
+  achar o teto (campanhas param em R$ 2 mil, R$ 5 mil, R$ 10 mil). Se o CPA estourar por 2 dias,
+  voltar ao degrau anterior; se continuar estourando, ir diminuindo até morrer. Redução de orçamento:
+  no mesmo dia em que piorar. Otimização: a cada 2 dias, olhando os últimos 7 dias. Começar com
+  orçamento maior (ex.: R$ 5 mil) é possível, mas só com valor cuja perda seja suportável.
+ • Escala com orçamento total (lifetime budget): colocar o orçamento de 6 meses (ex.: R$ 1 milhão)
+  com o limite de lance validado — o Meta considera o valor total no leilão e você ganha de quem usa
+  orçamento diário. Na sexta, encurtar o fim da campanha para 5 a 7 dias (força o gasto no fim de
+  semana); na segunda, voltar para 6 meses. Mexer só no período não volta a campanha para
+  aprendizado. Se chegar perto do fim do prazo, somar mais orçamento e estender o período em vez de
+  desligar. NUNCA sem limite de lance (primeira tentativa dele sem: R$ 50 mil de prejuízo). Para o
+  primeiro teste: calcular o gasto diário atual × 6 meses. Usar o limite de lance com que já está
+  acostumado; se não gastar ao encurtar, aumentar R$ 5 a R$ 10 no lance no próximo fim de semana.
+  Refina o "Hack lifetime budget" já registrado nos benchmarks (Gabriel Medeiros): aqui o prazo é de
+  6 meses e o limite de lance é obrigatório.
+ • Anti-sobreposição de leilão (2 manobras): (1) domínio novo + link de checkout novo por conta
+  (como ser afiliado de si mesmo — o robô do Meta vê um ID novo); mesmo pixel pode ficar. (2) Se os
+  custos continuarem altos, alongar o criativo (fundo preto + 1 minuto, reloginho no fim) para virar um
+  ID novo. E a regra geral: "onde o criativo nasce é onde ele tem mais resultado" — não duplicar o
+  mesmo criativo em várias campanhas.
+ • Configuração de publicidade: em cada conta, na aba de configurações de publicidade, cadastrar
+  público engajado (quem chega no checkout) e público comprador (Purchase do pixel). O aprendizado
+  passa a ser a nível de conta, não de campanha — "tira essa aleatoriedade". Fazer o mesmo em todas as
+  contas que abrir. Converge com os públicos de sugestão de Ruy Guimarães (#172), aqui aplicados a
+  nível de conta.
+ • Primeiro clique vs. último clique: com rastreamento avançado (click ID via GTM/Claude),
+  identificar os criativos que dão o primeiro clique para os que vendem no último clique. Regra: escalar
+  o do último clique e MANTER o do primeiro ativo no mesmo orçamento — não aumentar o orçamento
+  do primeiro (o CPA dele estoura, porque ele não vende no primeiro contato) e nunca desligá-lo.
+ • Contingência e rejeição em 2026: período eleitoral estreita TODAS as políticas (não só as
+  políticas), por liminar do STF — até anúncio de padaria/crochê cai. Manobras: (1) análise de copy com
+  IA para achar o trecho que caiu na política e corrigir; (2) subir em catálogo; (3) BM de backup
+  aquecida, já com campanhas em catálogo prontas antes da crise. Farm: criar ativos no celular como
+  pessoa; ter uma pessoa só para os ativos. Comprar BM só de fornecedor de confiança, com gastos
+  comprovados, e nunca com verificação recente. Detalhe citado: o único dado que o Meta consegue
+  cruzar com o Google é o e-mail — BM passada para outro e-mail/domínio é facilmente detectada como
+  comercialização de conta.
+ • Fontes de atualização: testar sempre; documentação e newsletter do Meta (recebe e-mail a cada
+  atualização); Twitter/X — pesquisar "media buyer" e "Meta Ads"; perfis citados: Sapo (DR), Andrei
+  Lunevi e Manny Barbas (e-commerce; Manny só roda limite de lance), Alanzord (BR, bid cap).
+  Aprendizado: em 2022 aprendeu limite de lance no Twitter; em 2023, a estratégia de mais contas.
+
+Internacionalização por idioma — arsenal (Fellipe Ferini, #176)
+ • Lingo 2 em tier 1: a maior arbitragem do DR global, segundo ele, é anunciar em espanhol nos Estados
+  Unidos — "uma língua pouco sofisticada, só que você vende para alguém que tem poder aquisitivo".
+  Classificação dele: tier é a sofisticação digital do país (tier 1 = EUA; tier 3 = pouco sofisticado; tier 4 =
+  nem consegue vender); lingo é a sofisticação da língua (lingo 1 = português e inglês, ultra
+  sofisticadas; lingo 2 = espanhol e outras sem um "Érico Rocha" ou "Russell Brunson" formando gente
+  em cadeia). "Quer ganhar dinheiro? Anuncia em espanhol nos Estados Unidos." Os gringos só falam
+  dos Big Four em inglês (EUA, Canadá, Austrália, Reino Unido) — e nunca de espanhol, francês, alemão,
+  italiano ou hindi.
+ • Dark countries: país com marketing digital muito fraco (tier 3) e meio de pagamento muito local.
+  Sem o meio local, a conversão desaba (ex.: Moçambique: 200 pessoas por dia no checkout e nenhuma
+  compra; Nigéria: só 1,9% a 2% têm cartão internacional segundo o Google, mas cerca de 80 milhões
+  têm cartão Verve, segundo Ferini). Com plataforma local, o ROAS explode ("já acompanhei pessoas
+  que tiveram ROAS de 20 na Angola", com Multicaixa Express); Nigéria tem a Selar; Polônia usa BLIK
+  (Ferini considera a Polônia um dark country por isso); Moçambique, M-Pesa. Nesses mercados, VSL
+  curta (ex.: 6 minutos) e copy simples bastam — "o público nunca viu aquela oferta" e "o cara vai
+  comprar". A complicação é sacar o dinheiro: plataformas locais às vezes só aceitam empresa local e
+  vetam brasileiros (a plataforma de Angola "tesourou todos os brasileiros" porque o saque via PayPal
+  custava 6% de taxa).
+ • Preço em dólar na VSL, moeda local no checkout: "o dólar é a única moeda padrão que tem alcance
+  global"; na VSL fala-se em dólar e o checkout converte e cobra na moeda local do comprador, o que
+  aumenta a aprovação do cartão.
+ • Começar pelo espanhol: língua paralela ao português, 500 milhões de falantes, mercado pouco
+  sofisticado e muita gente com cartão de crédito; melhores países: Colômbia, Peru, Paraguai, Uruguai,
+  México, Estados Unidos e Espanha (Espanha em euro; os demais em dólar).
+ • Ranking de poder aquisitivo por idioma: 1º inglês (de longe), 2º alemão, 3º francês e espanhol
+  empatados; em tamanho de público, o espanhol vem depois do inglês.
+ • Plataforma por idioma/país: Hotmart/Kiwify com checkout internacional passa cartão; para meios
+  locais, usar plataforma local (Selar na Nigéria, Gumroad na Índia com preço em rúpias) ou gambiarra
+  via Stripe + offshore (ex.: Stripe aceitando BLIK via site "cart DNA" — citado por Ferini como
+  gambiarra, não recomendação).
+
+Taboola/Newsbreak — operação (Anthony Carreiro, #170)
+ • Conta gerenciada ("network"): a conta gerenciada tem um gerente por trás e acesso aos publishers
+  premium (Yahoo, MSN etc.); "todas são iguais. Não tem network bom, network ruim. Se ela é
+  gerenciada, ela vai jogar com os mesmos publishers" — não há aquecimento nem diferença por gasto.
+  Dentro dela, criam-se infinitas subcontas (o equivalente ao Business Manager do Facebook). Como
+  conseguir: chamar os gerentes de vendas do Taboola (LinkedIn, WhatsApp, e-mail), preencher
+  formulário e mandar os funis; ou alugar subconta de agências gringas (5-10% do spend; Aurora
+  citada). Self-service vira gerenciada com ~R$ 50-60 mil de gasto.
+ • Setup de validação: 1 oferta, 1 presell, 1 campanha em 1 subconta, com 5 imagens + 3 headlines =
+  15 anúncios. Setup avançado: 2 campanhas em 2 subcontas. "Tu vai pegar provavelmente uma oferta
+  que tá vendendo no Meta, tu vai jogar lá, 90% das vezes dá bom" — a oferta fica isolada como
+  variável.
+ • Max Conversion com CPA alvo, 100%: nunca rodou bid no Taboola; usa Max Conversion buscando
+  CPA, com postback S2S do RedTrack.
+ • Otimização de publishers (7h, 8h, 9h): cola a blocklist de ~1.000 publishers ruins antes de rodar; de
+  manhã, remove só os publishers ruins que gastaram (não queima exclusão com quem não gastou — há
+  limite de exclusões, algo em torno de 1.000-2.000); os publishers bons (MSN, Yahoo, CBS, ABC etc.)
+  só são avaliados depois das 16h. "Se gastou em Yahoo, MSN, CBS e não vendeu, é o criativo ou a
+  presell" — porque esses sites trazem público qualificado.
+ • Desktop vertical, mobile lateral: desktop = menos campanhas com orçamentos grandes (ROAS maior,
+  CPA menor, gasta nos publishers certos); mobile = muitas campanhas com orçamentos menores (mais
+  inventário, mais publishers ruins). Iniciante começa no desktop. Uma campanha por subconta: "se tu
+  sobe a mesma campanha, sobe duas campanhas numa subconta, uma já bate na outra" — uma fica boa
+  e a outra para de vender.
+ • Regra de decisão oferta vs. presell: "quando a VSL e a presell estavam boas, muitos anúncios
+  vendiam. Quando não estava, nenhum anúncio vendia". Duas levas de criativos sem venda → testa uma
+  nova presell; de novo sem venda → descarta o funil.
+ • "Levantar a peteca e não deixar a peteca cair": duas etapas diferentes — levantar é acertar
+  criativos, presell e volume; não deixar cair é otimizar (teste de microlead 1x por semana, teste de
+  presell). "Se cai o volume de gasto é como se tu tivesse em cima da montanha e caísse lá para baixo,
+  tu tem que subir de novo".
+
+Decisão, contexto e rotina — arsenal (Luan Chendes, #168; Gustavo Lopes, #174; Yago Martins, #180; Guilherme Chagas, #181; Braz Cardoso, #173)
+ • Mentalidade ofensiva — ataque vs. defesa (Luan Chendes, #168): analogia do futebol — Tite
+  (retranca, 1x0 é goleada) vs. Guardiola (jogar para frente, fazer mais gols do que toma). "Não importa
+  quantos gols eu tomo, eu só preciso garantir que eu vou fazer mais gol do que eu tomei". No tráfego:
+  "eu não quero só conter prejuízo, eu quero buscar a venda. Se eu vender mais do que eu tô investindo,
+  a minha conta vai fechar". O gestor defensivo analisa o que dá ruim; o ofensivo ataca o problema e
+  testa. Ele cobra isso do time e prefere "uma pessoa com essa mentalidade do que uma pessoa
+  extremamente boa tecnicamente" — já teve no time gente tecnicamente melhor que ele que não gerava
+  resultado por não ter a mentalidade.
+ • Poucas contas boas + poucas campanhas boas, contra a escala baiana (Luan Chendes, #168): "o jeito
+  que eu gosto de trabalhar é encontrar umas contas boas e escalar naquelas contas". Na BH, o que
+  escalou foi "algumas contas e o método de ocultar os anúncios", com 20-30 contas — não o volume de
+  contas da baiana, que ele chama de "trabalho braçal" e "não considerava um trabalho muito
+  inteligente". Campanha de teste 1x1 (1 campanha, 1 conjunto, 1 anúncio; joga todos os anúncios ali,
+  escala os bons, mata os ruins) e campanha "gol bolinha" (só anúncios validados, geralmente CBO;
+  testou ABO também). Estrutura 1-100-1 (1 campanha, 100 conjuntos, 1 anúncio em cada; orçamento
+  de US$ 100-300 por conjunto; volume total de US$ 10-30 mil) — "funciona muito bem,
+  principalmente com criativo validado".
+ • Descobrir a causa raiz derrubando conta de propósito (Luan Chendes, #168): com queda de contas
+  no catálogo, subiu campanha e derrubou umas duas contas de propósito para entender por que caíam;
+  achou a causa, testou, e a queda foi de ~50% para 10% das contas. "O cara que realmente é sênior
+  vai conseguir: pera aí, isso é um problema que não tem como resolver? Eu testei todas as
+  possibilidades, eu esgotei tudo, eu peguei esse problema e fui até os primeiros princípios dele".
+ • Google: trocar o anúncio antes da rejeição (Luan Chendes, #168): teoria dos dois robôs — o
+  primeiro robô passa e levanta um flag, o segundo analisa e rejeita (mesmo que o anúncio já tenha
+  sido removido). Ele identificou o padrão de queda (9h, 15h/16h e meia-noite) e trocava os anúncios 3x
+  por dia (até 9h, até 15h, até 19h); as contas passaram a durar mais e no 1º mês faturou múltiplos 7
+  dígitos.
+ • "Se tem alguém escalando é porque tá dando certo" (Luan Chendes, #168): "tem uns romeno, tem
+  uns russos, tem uns chinês, tem uns indianos. Os caras sempre tão escalando. Se tem alguém escalando
+  é porque tá dando certo. A gente só precisa descobrir qual é essa forma". Foi assim que descobriu o
+  catálogo: o Mateus contou que afiliados russos rodavam assim; ele foi clicando e fuçando no
+  gerenciador até achar.
+ • Bidcap vs. CPA desejado (Luan Chendes, #168): bidcap (limite de lance) "nunca trouxe escala pra
+  gente, nem seis dígitos"; o CPA desejado "funciona melhor pra escala" (menos preciso, mas
+  traciona). Bidcap dá estabilidade/previsibilidade (ou vende ou não gasta), mas trava. Ver Divergências.
+ • Atacar o gargalo mais barato (Gustavo Lopes, #174): "o que é mais fácil: conseguir 5% de conversão
+  numa VSL ou aumentar em 0,5% o seu CTR?" — com CPM fixo, subir CTR derruba o CPC e leva mais
+  gente para a VSL. Se o CTR não sobe mais, mexer no ticket médio (mais um upsell) para compensar o
+  CPM que subiu. A ordem dele: CPC → connect rate → conversão → ticket médio.
+ • "20 segundos de coragem" (Gustavo Lopes, #174): o salto de R$ 20 mil para R$ 100 mil por dia foi
+  botar dinheiro no tráfego com o funil estruturado + acertar um criativo — "o mais difícil é começar a
+  faturar R$ 15 mil a R$ 20 mil por dia. Depois disso, de R$ 20 mil para R$ 100 mil, é só replicar".
+ • Não mexer em nada na primeira semana (Luan Chendes, #168): ao entrar num projeto (ex.: Cariani),
+  passou ~10 dias só analisando (campanha, página, criativo, botão, jornada, connect rate) antes de
+  subir qualquer coisa; "deixa eu ver se a experiência do lead tá boa. Tá demorando muito para entrar
+  no grupo do WhatsApp? [...] só nisso aí tu já perdeu metade do tráfego". Tática: redirect de 5
+  segundos para o grupo de WhatsApp se a pessoa não clicar no botão.
+ • Pesquisa pós-captação para qualificar lead (Luan Chendes, #168): no lançamento do Pablo, fazia
+  pesquisa logo depois que o lead entrava (quanto ganha, empregado/desempregado, filhos, já comprou
+  curso online) para saber se o lead era qualificado; "nem sempre o lead mais barato é o melhor lead".
+ • Media for equity + founder-led growth como canal inicial (Yago Martins, #180): dar equity aos
+  sócios do G4 (Thales, Alfredo, Nardon) em troca de mídia; os 5 fundadores se posicionando como
+  criadores geraram confiança antes de a marca existir. Hoje o Instagram do Viver de IA traz mais
+  receita que os Instagrams pessoais de Yago e Rafa juntos — a audiência foi transferida para a marca.
+ • Automação de contingência/farm de contas (Guilherme Chagas, #181): cita quem automatizou o farm
+  de contas no YouTube/Google, mas ressalva que contingência "antes não era tão chata, hoje está" e
+  que é o ponto mais manual e difícil de automatizar no tráfego.
+ • Orgânico alimenta o pago (Braz Cardoso, #173): o público que chega pelo Instagram vira público de
+  envolvimento para o tráfego — mais qualificado, converte melhor na ponta. Por isso os dois canais
+  juntos: "por que não os 2? Quando você consegue ter os 2, domina os canais de aquisição".
+ • Rodar sem Instagram e com conta nova (Lucas Ramos, #178): ficaram 30 dias rodando sem
+  Instagram, com conta do Facebook nova de 10 seguidores — e bateram o ápice de resultado. Audiência
+  não é pré-requisito para o funil.
+ • Tráfego é a parte mais simples (Lucas Ramos, #178): "considero, desses pilares todos, sem sombra
+  de dúvidas, o mais simples e o menos importante"; estrutura 1-3-1 em CBO, público aberto, sem bid
+  cap/cost cap. "Quando soltou o Andromeda, foi um auê, o pessoal todo desesperado, mas eu não senti
+  diferença de resultado. Até melhorou."

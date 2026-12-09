@@ -136,6 +136,23 @@ Custo de teste    ~R$1.000                                                     L
 por anúncio                                                                                       validados
 EUA
 
+Estrutura Advan‐    1 campanha, 1 conjunto, público aberto, 12 criativos;       Ruy Guima‐     de 8 criativos para frente; até 50;
+tage+ / Andromeda   orçamento inicial R$700/dia                                 rães (#172)    públicos de sugestão no nível do
+                                                                                                conjunto
+
+CPA máximo (Ad‐     10% do ticket (ex.: produto de R$2.500 → CPA máximo de      Ruy Guima‐
+vantage)            R$250)                                                      rães (#172)
+
+Validação com li‐   CBO 1-1 + ABO, limite de lance = ticket, R$1.000, 2 dias    André Xavier   ajuste: R$10 acima do maior CPA
+mite de lance       sem mexer                                                    (#183)         (ex.: CPA R$180 → limite R$190-200)
+
+Criativos mínimos   acima de 15                                                  André Xavier   "Quanto mais criativos, menos chance
+por teste                                                                                (#183)         de a campanha morrer rápido"
+
+Orçamento de vali‐  R$1.000                                                      André Xavier   CBO: 1 campanha/1 conjunto/todos os
+dação (CBO e ABO)                                                                        (#183)         criativos; ABO: R$1.000 por con‐
+                                                                                                junto, 1 criativo por conjunto
+
 Métricas de criativo e funil
 
 MÉTRICA                   VALOR                                        QUEM                          CONTEXTO
@@ -217,6 +234,13 @@ Custo por seguidor        R$4-5 (vs R$1 do mercado)                   Cadu Neiva
 
 Seguidores/dia sem        ~3.000/dia como efeito colateral do funil   Élida Dias                     tráfego direto como modelo de
 campanha de seguidor      de conversão                                                               aquisição
+
+CPMR (custo por     métrica de saturação: alcance (pessoas únicas), não         Ruy Guima‐     CPMR subindo + frequência subindo
+mil pessoas alcan‐  impressões                                                  rães (#172)    = saturando, sempre as mesmas
+çadas)                                                                                         pessoas
+
+CPC por nicho       R$0,50 (crochê, nicho católico) vs. R$3 a R$4 (nichos      Lucas Ramos    nicho barato converte menos; "as
+                    sofisticados)                                              (#178)         coisas se igualam"
 
 Regras de escala (gatilho → ação)
 
@@ -337,6 +361,32 @@ por lucro/                                                                      
 hora, não                                                                                            (Wellington)
 ROAS
 
+Escala Advan‐    +20% a cada 48h até o CPA máximo                              Ruy Guima‐     "quase a cada 48 horas, mas poderia
+tage             rães (#172)    ser todo dia também"
+
+Desligar cam‐    CPA caiu 6 vezes; alcance subiu 9 vezes                       Ruy Guima‐     manuais "roubavam" atribuição das
+panhas manuais                                                              rães (#172)    Advantage
+
+Aumento de Ad‐   R$500 em R$500, toda sexta; CPA estourar 2 dias → volta ao    André Xavier
+vantage          degrau anterior                                             (#183)
+
+Pré-escala com   R$1.000 → R$50 mil → R$100 mil por conjunto, sem mudar o      André Xavier   campanha de R$500 mil de orçamento
+limite de lance  lance                                                        (#183)         gasta R$200-250 mil/dia
+
+Orçamento total  R$50 mil de prejuízo na 1ª tentativa                         André Xavier   3 meses → 30 dias sem limite de
+sem limite de                                                               (#183)         lance
+lance
+
+Aumento de or‐   ~30% por vez, quando vende no CPA                            Anthony Car‐
+çamento (Taboola)                                                           reiro (#170)
+
+Orçamento do     Começa R$1.000, termina R$10.000; dia seguinte começa       Anthony Car‐   campanha vendendo
+dia (Taboola)    R$2.000                                                      reiro (#170)
+
+Gasto sem venda  R$1.000 gastos até meio-dia, zero vendas; depois 3-4        Anthony Car‐   pico de vendas 11h-16h
+antes do pico    vendas                                                      reiro (#170)
+(Taboola)
+
 Volumes, escalas e resultados operacionais
 
 MÉTRICA              VALOR                                          QUEM                  CONTEXTO
@@ -411,6 +461,78 @@ go                   de 2h
 
 Amanda: eficiên‐     ~90 anúncios testados → R$30 milhões (vs        Amanda Khayat          teto dela: 8 ads/dia
 cia de copy          100+ ads → R$100 mil de outro copy)
+
+Investimento em     R$1 milhão+/dia (máx. R$1,2 milhão)                       André Xavier   máx. em 4 campanhas de limite de
+1 dia (infoproduto                                                             (#183)         lance, nicho emagrecimento; antes,
+BR)                                                                                         máx. ~R$400 mil/dia
+
+Split de resultado  ~50% limite de lance / ~20% Advantage / ~30% orçamento    André Xavier   média quando as 3 estruturas rodam
+por estrutura       total                                                      (#183)         juntas
+
+Orçamento total     R$1,5-2 milhões/dia                                        André Xavier   só com orçamento total, várias
+(Nutra gringa)                                                               (#183)         campanhas
+
+Campanha "vovó"     1 ano e meio ativa, sem desligar                           André Xavier   quando piora, reduz orçamento até
+(limite de lance)                                                            (#183)         R$50 e deixa
+
+Investimento em     ~R$50 mil por dia                                          Yago Martins   escala: R$10 mil → R$80 mil →
+ads Viver de IA                                                              (#180)         R$300 mil → R$600 mil/mês
+
+Faturamento em      R$4,7 milhões                                              Luan Chendes   BH; recorde do squad até hoje;
+um dia (squad de 3)                                                          (#168)         3 pessoas
+
+Gasto em mídia em   R$3 milhões e pouco                                        Luan Chendes   BH; "mais de R$100.000 por hora
+um dia (DR)                                                                  (#168)         gasto"
+
+Gasto em mídia em   R$1,2 milhão                                               Luan Chendes   campanha política do Pablo Marçal
+um dia (política)                                                            (#168)
+
+Faturamento em      R$400 mil                                                   Anthony Car‐   afiliado, sozinho, sem equipe
+um dia (Taboola)                                                             reiro (#170)
+
+Faturamento         R$200-300 mil/dia                                          Anthony Car‐   com volume
+"fácil" no Taboola                                                           reiro (#170)
+
+Lucro no News‐      R$2-3 mil/dia                                              Anthony Car‐   mesmos anúncios do Taboola
+break                                                                        reiro (#170)
+
+Campanhas ativas    120                                                          Lucas Ramos    por isso a análise de tendência em
+na operação                                                                  (#178)         massa
+
+Orçamento de cam‐   R$30 mil a R$40 mil por dia por campanha                    Lucas Ramos    campanhas de teste 1-3-1 ou "me‐
+panhas mais esca‐                                                           (#178)         lhores da semana"
+ladas
+
+João Campos no      R$60-70 mil/dia em 3 semanas                               João Campos    maior anunciante de Taboola do
+Taboola (2018-19)                                                            (#170)         Brasil na época
+
+Expert orgânico     R$5-6 milhões só de tráfego                               Luan Chendes   perpétuo, ticket R$590 e R$497;
+2M/mês → 8M em                                                             (#168)         45 dias
+45 dias
+
+Caixa para come‐    ~R$20 mil                                                   Anthony Car‐   com network + conhecimento; saques
+çar no Taboola                                                               reiro (#170)   3x/semana
+
+Caixa mínimo para   R$100 mil no mínimo                                        Luan Chendes   "Tem que ter 100.000 e estômago
+começar como afi‐                                                           (#168)         para aguentar o tranco"
+liado (DR)
+
+Caixa que Luan      R$300 mil                                                   Luan Chendes   1º mês só para tracionar; lucro de
+colocou ao virar                                                             (#168)         7 dígitos chegando meses depois
+afiliado
+
+Reaproveitamento    8 mil+ vídeos analisados; 19 lotes de 12 criativos         Ruy Guima‐     só do VTSD; trabalho de 4 meses
+de histórico com                                                             rães (#172)    feito em 1 dia (segundo ele)
+IA
+
+Gestão via Clau‐    80% a 90% do tempo no Claude, não no gerenciador            Ruy Guima‐     Claude conectado à Meta via MCP;
+de/MCP                                                                       rães (#172)    time de 2 pessoas de tráfego
+
+Publishers no       ~30.000; 95% com zero spend                                Anthony Car‐   top 5-10 publishers vendem
+Taboola                                                                      reiro (#170)
+
+Blocklist de pub‐   ~1.000 publishers                                           Anthony Car‐   colada na campanha antes de rodar
+lishers ruins                                                                reiro (#170)
 
 Contingência e contas (custos e números)
 
@@ -495,3 +617,65 @@ dos"                  perdida = R$20-30K                                        
 
 Google: perda de      1 conta em ~3 anos (escalou R$10 mil→R$50 mil num Lucas Rego               2-3 contas de backup bastam;
 conta                 dia em conta nova)                                                         Dolphin antidetect
+
+Crédito Meta        R$2 milhões no início; hoje quase R$10 milhões; pago      Yago Martins   crédito herdado do deal com o G4
+(Viver de IA)       em 60 dias                                                 (#180)         (mesmo grupo/CNPJ)
+
+Limite de gasto     R$1 milhão/dia                                             Luan Chendes   contas principais da BH batiam o
+diário por conta                                                             (#168)         teto
+
+Queda de contas     De ~50% para 10%                                           Luan Chendes   catálogo (ocultar anúncio) na BH
+após descobrir a                                                             (#168)
+causa
+
+Self-service →      ~R$50-60 mil de gasto                                      Anthony Car‐   vira gerenciada por convite
+conta gerenciada                                                             reiro (#170)
+(Taboola)
+
+Aluguel de sub‐     5-10% do spend                                             Anthony Car‐   agências gringas (Aurora citada)
+conta (Taboola)                                                              reiro (#170)
+
+Estrutura para      30-40 contas/BMs; mesmo criativo em 10-15 BMs              Anthony Car‐   Meta em 2026, segundo ele
+escalar no Meta                                                              reiro (#170)
+hoje
+
+Internacionalização (por idioma)
+
+MÉTRICA              VALOR                                          QUEM                  CONTEXTO
+
+ROAS em Angola       20                                             Fellipe Ferini        com Multicaixa Express; "já acom‐
+(dark country)                                                              (#176)              panhei pessoas que tiveram ROAS
+                                                                                                de 20 na Angola"
+
+Hispanofalantes      500 milhões / 21 países                        Fellipe Ferini        por que começar pelo espanhol
+no mundo / países                                                           (#176)
+
+Pessoas no planeta   "acho que 25%" (aproximado dele)               Fellipe Ferini        "você perde 75% das pessoas" sem
+com cartão                                                                  (#176)              meios locais
+
+Nigéria — cartão     1,9% a 2% vs. cerca de 80 milhões com Verve    Fellipe Ferini        o número do Google (1,9-2%) é
+internacional vs.                                                           (#176)              "mentira", segundo ele; Verve é o
+Verve                                                                                           cartão local
+
+Nigéria — habitan‐   cerca de 200 milhões                           João Campos           "um pouquinho menos" que o Brasil
+tes                                                                         (#176)
+
+Angola + Moçambi‐    cerca de 80 milhões somados                    Fellipe Ferini
+que — habitantes                                                            (#176)
+
+ROAS mínimo para     1,5                                            Fellipe Ferini        e-book com ROAS mínimo de 1,5 en‐
+"cavalo de Troia"                                                           (#176)              quanto cria audiência em outro
+(e-book farmando                                                             idioma
+audiência)
+
+Ticket por idioma    US$7 a US$27                                   Fellipe Ferini        low ticket; acima de US$7 já há
+— espanhol                                                                  (#176)              problema de poder aquisitivo
+
+Ticket por idioma    US$7 a US$97                                   Fellipe Ferini        front end de infoproduto
+— inglês                                                                    (#176)
+
+Ticket por idioma    €17 a €47 (escala em €27 a €37)                Fellipe Ferini        "€47 já é bem difícil"
+— francês                                                                   (#176)
+
+Ticket por idioma    €67                                            Fellipe Ferini        curso de 10 aulas vendido a €67
+— alemão                                                                    (#176)              com VSL estourando

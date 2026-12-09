@@ -30,6 +30,8 @@ anúncio só — a exigência real é variedade criativa de ângulos (Boaz e Cau
 anúncios redundantes — mil afiliados subindo o mesmo anúncio = todo mundo penalizado" (Gabriel Covolan); Rubens Araújo reduziu de 12 para 10 anúncios/dia por oferta porque "não dá mais para modelar tão
 modelado".
 
+Ruy Guimarães (#172) detalha a diversidade que o criativo precisa cobrir: territórios (ideias), ângulos, formatos, públicos e níveis de consciência dentro da mesma campanha — "quanto mais criativos diferentes você tiver, seguindo aqueles 5 pontos, maior a probabilidade de vender mais". Rodrigo Krueger (#182) opera na mesma lógica com anúncios de ICP ("Se você tem 18 a 25 anos...", "Se você trabalha com construção...") para o Meta distribuir para a audiência certa. Braz Cardoso (#173) reforça o lado da variedade: com o Andromeda, variações pequenas do mesmo anúncio performam pior; o que funciona é subir anúncios novos, feitos do zero, 15 a 20 por semana. André Xavier (#183) registra a penalidade do outro lado: desde o Andromeda, o Meta penaliza coisa igual — sem avisar, aumenta CPM e CPC e às vezes nem gasta.
+
 ### Padrão 2 — Validação é por venda/ROI; métrica secundária não valida nada
 Regra quase unânime: o critério final de validação de criativo/oferta é venda com ROI, nunca CTR ou
 métricas de engajamento. "Validação é 100% por ROI desde o primeiro teste, nunca por CPL ou métrica intermediária" (Lucas Ramos). "Validação do criativo = VENDEU (ignora CTR abaixo de 2)" (Eduarda Medina). "Critério é vendeu/deu ROI; se não vendeu, descarta e escreve outro" — nem Rafael Pires de Lima nem
@@ -43,6 +45,8 @@ deu CPL 1/4 do normal e o lançamento deu prejuízo" (Lucas Ramos). Exceção pa
 caro: em nutra EUA Pedro Andrade corta precocemente por métricas globais (CTR ≥6%, CPM US$40-200,
 CPC ≤US$2,70, hook rate ≥50%, hold rate ≥8% — fora de 2+ métricas, pausa), mas em info a régua volta
 a ser 3+ vendas com ROAS 2.
+
+Matheus Lourenço (#171) aplica a regra na repescagem: só entram criativos que venderam e travaram na pré-escala — "se não vendeu, não entra na repescagem" — e João Campos (#171) resume o próprio processo antigo: "se ele vendeu, é bom. Se não vendeu, é ruim". Luan Chendes (#168) acrescenta o falso positivo do barato: um criativo com CPL muito barato trazia público "extremamente desqualificado" — "nem sempre o lead mais barato é o melhor lead".
 
 ### Padrão 3 — Custo por initiate checkout é a métrica intermediária rainha
 Entre a impressão e a venda, o número que os operadores mais confiam é o custo por IC. "Custo por initiate
@@ -98,6 +102,8 @@ viciam; às vezes só trocar de conta melhora o ROI". Lucas Rêgo e Denis Pereir
 ("Google é volume de conta": 10-40 contas; raríssima empresa escala com poucas). Álvaro Ezequiel sobe 4
 setups de geografia em TODA conta nova porque "tem conta que só performa em um setup específico".
 
+André Xavier (#183) opera com 3 contas com a mesma configuração de publicidade e, quando uma estrutura trava na 3ª/4ª conta, muda a estrutura em vez de insistir. Gustavo Lopes (#174) confirma pelo outro lado: a troca de conta de anúncio mudou retenção e conversão com tudo o mais igual — dashboard próprio integrando VTurb, Hubla e Facebook.
+
 ### Padrão 6 — Não existe estrutura universal: teste de estrutura por conta e por oferta
 CBO vs ABO vs bid cap vs Advantage não tem vencedor fixo — o padrão entre os grandes é testar a estrutura como variável. "Não existe jeito único de escalar: CBO, ABO, muitas campanhas ou uma só" e "a quanti‐
 
@@ -143,6 +149,8 @@ crava: "90% das ofertas hoje não aguentam escala vertical". Gabriel Medeiros le
 aguenta 10x segurando performance SE a campanha saiu do learning (Facebook = speedboat; Google =
 navio de cruzeiro).
 
+André Xavier (#183) escala o Advantage em degraus semanais: sobe R$ 500 toda sexta e, se o CPA estourar por 2 dias, volta ao degrau anterior — redução de orçamento é no mesmo dia, aumento é semanal. Luan Chendes (#168) alerta para a janela de conversão da VSL: o lead vê o anúncio agora e compra 1-2h depois, após assistir a VSL — quem corta a verba cedo ("gastou R$ 1.000 e não teve nenhuma venda") perde a venda que pingaria depois.
+
 ### Padrão 8 — Reduzir antes de matar: campanha/criativo em queda leva corte de verba, não
 pausa
 Padrão forte de preservação de inteligência: Pedro Andrade reduz 30% por vez ("reduzir orçamento comunica ao Facebook: o CPA está caro, me traz conversão mais barata — muitas vezes o ROAS dobra na otimização seguinte"; se recuperou, volta ao orçamento anterior, nunca dobra de novo; se só cai por 2 otimizações seguidas, mata). Thiago Roas corta verba 50-70% em vez de desligar campanha com histórico bom em
@@ -182,6 +190,8 @@ que a duplicação em massa morreu pós-melhora da IA da Meta). Hack de laterali
 estrutura de escala em conta nova quase sempre dá prejuízo — refaça o TESTE de criativo na conta nova
 com os já validados; só o que validar lá recebe escala (Pedro Andrade).
 
+Anthony Carreiro (#170) lateraliza no mobile: de 1 campanha para 4, depois 8, até 20 campanhas simultâneas, uma por subconta. André Xavier (#183) lateraliza por contas e estruturas (limite de lance + Advantage + orçamento total), com domínio e link de checkout novos por conta para evitar sobreposição de leilão.
+
 ### Padrão 10 — Day trade de horário: orçamento baixo na largada, subir antes do pico, meianoite como linha de partida
 Gestão por relógio aparece em dezenas de operações. Descobrir o horário de pico de venda da oferta e
 escalar ANTES: Davi Meurer entra 1h-1h30 antes do pico (pico 7h → entra 5h40-5h50); Paulo Henrique
@@ -201,6 +211,8 @@ JÁ recalcula o público naquele momento (aumento manual demora 2-3h); um amigo 
 2,0. Nichos têm relógio próprio: memória roda em horário diferente de emagrecimento — rodar igual dá
 prejuízo (Gabriel Covolan).
 
+Anthony Carreiro (#170) otimiza o Taboola às 7h, 8h e 9h removendo publishers ruins que gastaram; o pico de vendas é das 11h às 16h — "eu não otimizo nada antes das 4 da tarde" em relação aos publishers bons.
+
 ### Padrão 11 — Calendário: fim de semana é ouro; criativo se testa no pior dia, oferta no melhor
 Sexta-sábado-domingo como melhores dias aparece em: Pedro Andrade (roda sáb-dom-seg; "se prepara na
 semana, vai pra guerra no fim de semana" — Felipe Ferreira), Victor Xisto ("sempre testar oferta nova em
@@ -217,6 +229,8 @@ Andrade / Dairo Júnior). Sazonalidade anual: janeiro é recorde (leilão barato
 virada de ano — Gustavo Cezar; transição nov→fev — Otávio Passos; janeiro muito mais barato que novembro — Matheus Matuta). E toda oferta tem dia ruim fixo ("tem oferta que sempre perde na segunda,
 outra na quinta" — Pedro Andrade; terça é dia negativo no TikTok — João Lucas/Henrique Paixão; segunda
 é dia ruim — Pedro Andrade).
+
+André Xavier (#183) confirma o relógio da oferta: os melhores dias são sábado, domingo e segunda — por isso sobe criativos e aumenta orçamento na sexta — e testar numa terça, dia ruim da oferta, sai enviesado.
 
 ### Padrão 12 — Nunca uma fonte só: diversificação é seguro de vida (o trauma de 2018)
 "O número mais perigoso nos negócios é 1 — uma única mídia é sentença de morte" (Brian Kurtz, citando
@@ -237,6 +251,8 @@ volume massivo derruba o CPA de todas as outras fontes por frequência de exposi
 Regra de quem pode desbravar: só quem tem menos a perder (3 fontes + caixa); iniciante vai "onde tem
 mais informação" (Guilherme Karkling). Contraponto consciente registrado nas divergências (foco >
 diversificação para alguns).
+
+Reinaldo e Bruna (#177) operam Meta e YouTube e estão voltando ao Taboola — "às vezes uma fonte não vai tão bem e a gente acaba indo para outra". Anthony Carreiro (#170) roda o Taboola como fonte principal e o Newsbreak como complementar, com os mesmos anúncios ("tu consegue facilmente fazer 2, 3 mil por dia de lucro").
 
 ### Padrão 13 — Cada fonte pede criativo, copy e funil próprios (dopamina vs educação vs
 congelado)
@@ -325,6 +341,8 @@ agência mata conversão de criativo agressivo (Pedro Andrade) e fica cara demai
 prefere equipe interna); modelo dos tops: híbrido agência + BMs próprias (mesa Meta Ads). E a divergência do "hoje o básico funciona": Arthur PC roda com Chrome normal e Wi-Fi comum, sem proxy nem 4G —
 "o que importa é ter BMs boas, várias contas e limites altos".
 
+Luan Chendes (#168) isolou tudo no projeto de fundo de funil — uma BM com suas contas e domínio, outra BM com as suas, tudo diferente — "quando caía uma, a outra ficava de pé" — e, ao descobrir o catálogo (ocultar anúncio), a queda de contas caiu de ~50% para 10%. André Xavier (#183) farma ativos como pessoa: criar no celular, não no computador, curtir, mandar direct e usar como pessoa por 1–2 semanas antes de criar a BM; BMs antigas (2019, 2020) com histórico sofrem menos rejeição — e ter BM de backup aquecida.
+
 ### Padrão 17 — Tracking: o gerenciador mente, a UTM/tracker decide; pixel vale pouco no DR
 "100% da atribuição via UTM + nomenclatura de campanha como redundância; se o Facebook fala que
 vendeu a campanha 1 e a UTM fala que foi a 3, é a 3 que eu duplico" (Julio Mulati). "As únicas métricas
@@ -348,6 +366,8 @@ analytics nunca bate (Linecker Nunes); "trackeamento não é só colocar dinheir
 onde não está" (Linecker Nunes). No Facebook especificamente o track pesa menos: "testamos com e sem
 ferramenta e não vimos diferença gritante; no YouTube marcar bem as conversões é o que dá inteligência à
 conta" (Arthur PC).
+
+Ruy Guimarães (#172) ancora tudo nos "sinais": eventos da página (rolou, clicou, checkout) via API de Conversão no servidor — porque a web foi bloqueada no iOS 14 — mais as bases de públicos (clientes, participantes de lançamento, engajados) cadastradas como públicos de sugestão. Anthony Carreiro (#170) usa o RedTrack com postback S2S para o Taboola ("o RedTrack manda a conversão pro Taboola, então marca certinho") e nunca usou o pixel do Taboola.
 
 ### Padrão 18 — Jogo de spy dos dois lados: esconder os próprios criativos e ler os sinais certos
 nos alheios
@@ -392,6 +412,8 @@ backend na Europa é minado pela lei de dados); LATAM: Colômbia e Argentina for
 sobre o gasto (Wellington Costa); modelagem entre países funciona até no sentido inverso (ad escalando no
 Brasil adaptado validou nos EUA — Amanda Khayat).
 
+Lucas Ramos (#178) usa a internacionalização para brasileiros nos EUA e em Portugal (língua portuguesa) como fase de escala. Fellipe Ferini (#176) confirma a tese na forma e tensiona no conteúdo: traduzir e multiplicar é a escala mais barata, mas a tradução direta da oferta brasileira não basta — precisa de adaptação cultural em português antes e de checkout com meios de pagamento locais (ver Divergências).
+
 ### Padrão 20 — Remarketing é camada de lucro com teto (e regras próprias)
 "Remarketing TEM que converter mais barato que o público frio — é o aumentador de lucro; se o CPA
 estoura, 90% das vezes é falta de criativo" (Pedro Aredes). Estruturas: CBO onde cada conjunto é um
@@ -433,6 +455,8 @@ armadilha (João Campos); "quando o resultado cai: ou paramos de fazer algo que 
 fazendo menos" (Boaz Oliveira); e a matemática de ofertas: com 20-30% de acerto, 10 ofertas/mês acertam
 2-3; 2/mês levam 5 meses (Felipe Ferreira). O contraponto qualidade > volume está nas divergências.
 
+Matheus Lourenço (#171) roda o setor de criativos com meta de 60 por semana, levas semanais permanentes e reteste de antigos a cada 3 meses. Guilherme Chagas (#181) desloca o gargalo: com 50 anúncios/dia por pessoa, o limitante deixa de ser a produção e passa a ser o quanto se consegue testar, editar e revisar.
+
 ### Padrão 22 — Diagnóstico de trás pra frente e papel do tráfego que termina no clique
 Ordem de diagnóstico consolidada: começa no fim do funil e sobe. "Conversão do checkout → passagem
 pitch-checkout → retenção no pitch → retenção da lead → custo por play único → CPC/CPM; nunca descartar uma VSL antes de 2 leads e 2 levas de 10 anúncios" (Boaz e Cauê). "Otimiza primeiro checkout,
@@ -450,3 +474,9 @@ tráfego em si é apertar botão" (Bruna Pereira); "9 de 10 vezes que o lucro ca
 tem a melhor VSL, é quem tem o tráfego mais barato" (Boaz Oliveira); "nunca se otimiza tráfego antes de
 otimizar funil — um upsell de 3% indo pra 15% rende mais que um criativo que baixa 50% do CPC"
 (Thiago Roas).
+
+### Padrão 23 — Contexto é rei: a mesma decisão de tráfego inverte conforme o contexto; primeiros princípios acima de regra de guru
+Luan Chendes (#168): "cada projeto, cada lugar que tu entra, vai ter um contexto diferente. E contexto é rei. [...] a mesma decisão não serve para vários contextos diferentes, porque senão tu se perde, né? Tu fica preso em regrinha, que é o que a maioria faz, pega o que um guru fala e acredita que aquilo ali vai ser aplicado para tudo". Na BH, ele tomou uma decisão e depois tomou a decisão contrária no contexto seguinte — "analisa esse contexto. Nesse contexto eu tomei essa decisão. Agora é outro contexto". Anthony Carreiro (#170) dá o caso concreto: a mesma oferta que não vendia no Meta vendeu no Taboola, e desktop e mobile pedem escalas opostas (vertical vs. lateral). Nathan Fuchs (#185): "tudo funciona. Você só tem que saber o que funciona melhor para você" — "tem certas coisas que vão funcionar para você que talvez não vão funcionar para outra pessoa" (o exemplo do Gel, que escala com uma engenharia de tráfego que não funcionou para ele). O corolário operacional é o dos primeiros princípios: Luan Chendes (#168) derrubou contas de propósito para achar a causa raiz da queda — "o cara que realmente é sênior vai conseguir: pera aí, isso é um problema que não tem como resolver? Eu testei todas as possibilidades, eu esgotei tudo, eu peguei esse problema e fui até os primeiros princípios dele" — e a queda foi de ~50% para 10% das contas. Refina o Padrão 6 (não existe estrutura universal): aqui a variável não é só conta ou oferta, é o contexto inteiro do projeto. A mesma expressão aparece no Cap. VIII como confirmação do Padrão VIII-1 (vício em iteração), em outro ângulo — a tese de tráfego vive aqui.
+
+### Padrão 24 — Pense em idioma, não em país: rode global filtrando por idioma
+Fellipe Ferini (#176): "Você não pensa em país, pensa em língua". No Facebook, roda-se global filtrando o idioma — o espanhol, por exemplo, tem 500 milhões de falantes em 21 países, e os melhores para rodar são Colômbia, Peru, Paraguai, Uruguai, México, Estados Unidos e Espanha. A adaptação cultural é feita por língua, não por país, porque não dá para variar por país quando se roda em vários países de uma língua. Refina o Padrão 19 (internacionalização da oferta validada): a unidade de expansão deixa de ser o país e passa a ser o idioma — e a adaptação cultural em português vem antes de traduzir (ver Cap. IV). Promovido com fonte única (#176) pela cláusula de refinamento de padrão existente com ângulo novo de tese; sem confirmação cruzada em outro episódio até aqui.

@@ -20,7 +20,7 @@ Divergências e nuances
  Andrômeda), Thiago Lucena (não mexe no meio do dia), Kaio Larroque (native: nunca intraday), Dairo
  (nunca otimiza depois das 18h; subir 30% a cada 30 min bagunçou a campanha), Wellington (escala
  baiana: não mexe o dia inteiro). Nuance de fonte: Facebook aguenta mudança drástica, Google não
- (Gabriel Medeiros).
+ (Gabriel Medeiros). André Xavier (#183) é o extremo da estabilidade: aumenta R$ 500 por semana (sexta) e reduz no mesmo dia se piorar; operou duplicando orçamento no dia no passado e considera pouco inteligente ("o Meta vai ficando confuso", sem previsibilidade, montanha-russa de lucro/prejuízo, risco de travar cartão e restringir a conta).
 
 • Volume × qualidade de criativo: volume industrial (Hugo/Derlan 800-1.000/semana; Arthur PC 200/
  dia; Iuri 5-10/dia; Igor 15-20/dia) vs Amanda Khayat (teto de 8 ads/dia: "50-200/dia joga ad bosta na
@@ -34,7 +34,7 @@ Divergências e nuances
  ("day trade de duplicar nunca funcionou no white e pós-Andrômeda piorou"), Hugo/Derlan (funciona
 
  mas não escala), Davi Meurer (duplicar campanha gera leilão interno — lateraliza sem duplicar).
- Eduarda Bach: tem conta que só performa o baiano e conta que só performa o método dela.
+ Eduarda Bach: tem conta que só performa o baiano e conta que só performa o método dela. Luan Chendes (#168) rejeita a baiana como método ("não é o jeito que eu gosto de trabalhar", "trabalho de baiano mesmo, de ficar subindo coisa igual maluco"); testou na BH, "não deu muito bom, eu acabei abortando a missão" — mas ele mesmo registra que em novembro/dezembro a BH voltou a usar a baiana e "começou a dar certo", e em janeiro/fevereiro voltou a tracionar até ~R$ 1 milhão/dia. A divergência é de método, não de resultado.
 
 • Público quente: Ana Neves exclui TUDO (seguidores, engajados, alunos; perpétuo existe pra fabricar
  aluno novo e preservar a vida útil do expert) × Cadu Neiva não exclui nem compradores (anúncios
@@ -98,6 +98,16 @@ Divergências e nuances
 • Mistério não resolvido: métricas constantes (CTR, retenção) com conversão de checkout caindo ao
  longo do tempo — teoria de que o Facebook passa a entregar público mais curioso; ninguém no
  mastermind Nothing Held Back soube explicar (João Campos).
+
+• Campanhas manuais em paralelo vs. só Advantage: Ruy Guimarães (#172) rodava campanhas manuais em paralelo com Advantage e as duas pioravam — as manuais "roubavam" conversão/atribuição das Advantage. Ao desligar todas as manuais, o CPA caiu 6 vezes e o alcance subiu 9 vezes. Diverge da prática de testar estruturas em paralelo (Padrão 6: "não existe estrutura universal: teste de estrutura por conta e por oferta") — neste caso, o teste em paralelo corrompeu a atribuição; a conclusão dele é priorizar Advantage + Andromeda e desligar as manuais.
+
+• Traduzir a oferta validada funciona na gringa?: o Padrão 19 diz que traduzir e multiplicar países é a escala mais barata. Reinaldo Medeiros e Bruna Campolina (#177) registraram o contrário na prática: "Todo mundo que via que a gente tinha sucesso no Brasil chegava e falava: 'Reinaldo, você tem que simplesmente traduzir essa oferta'. E a gente tentou, mas não deu certo." O que funcionou foi um gancho que o mercado considerava saturado (a banana). Fellipe Ferini (#176) explica o porquê: tradução sem adaptação cultural e sem meios de pagamento locais não converte.
+
+• Aprendizado de campanha é bom vs. regra dos 30%: regra de mercado citada por André Xavier (#183): "só posso aumentar o orçamento em 30%, porque se aumentar mais volta para aprendizado". Ele discorda: aprendizado é bom — o Meta aumenta o volume de pessoas e precisa aprender para manter o resultado em mais gente; a regra equivale a dizer "não quero ganhar mais dinheiro".
+
+• Criativo novo: campanha nova vs. adicionar na campanha que roda: André Xavier (#183) sempre abre campanha nova — numa campanha rodando, "o Meta pode levar meses para dar espaço a um criativo novo"; na nova, a otimização é mais rápida. É a prática contrária à comum de plugar o criativo na campanha vencedora existente.
+
+• Bid cap: escala vs. trava: Gabriel Medeiros (citado por João Campos, #170) escala com bid e limite de orçamento × Luan Chendes (#168): "a gente nunca conseguiu escalar muito ela. [...] Eu nunca, a gente nunca escalou, tipo, sei lá, nem seis dígitos com ela" — bidcap dá estabilidade, mas o CPA desejado escala melhor. André Xavier (#183) está no mesmo lado de Luan: usa o limite de lance só para preservar ROAS, não para escalar ("limite de lance não é para escalar, é para preservar meu ROAS").
 
 C A P Í T U L O V II
 
