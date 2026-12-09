@@ -84,6 +84,23 @@ freela               (Thiago Roas); fixo de R$120 mil/mês (Amanda Khayat)
 Validação barata     texto pra lista; ≥0,5% de conversão vira VSL + tráfego          Rodrigo Dias (Em‐   cartas numeradas em
 de carta                                                                             piricus)            "32", "50" por produto
 
+Produção de anúncios Média de 50 anúncios/dia (3-4 levas/dia, 15 por leva)           Guilherme Chagas    time de 3 pessoas (VSL +
+com IA por                                                                                               anúncios) com agentes de IA
+copywriter
+
+Leads testadas numa  43 leads; 4-5 escalaram (R$5-10 milhões cada)                   Lucas Ramos         VSL atual, na lead 43; de 40 e
+VSL                                                                                                      poucas testadas
+
+Tempo para escrever  1 mês só pensando nisso                                         João Tafuri         VSL do Sistema Singapura
+a VSL
+
+VSLs escritas numa   3 (uma a cada 2 dias); a 1ª vendeu R$1 milhão                   Braz Cardoso        final de 2022, Dr. Frederico
+semana                                                                                                   Porto
+
+Gravações/semana     5-7 gravações → 30-35 anúncios                                  Rodrigo Krueger     VSL convertendo: funil
+virando anúncios                                                                                         intocado há meses, só anúncios
+                                                                                                         novos
+
 Números de resultado atrelados a táticas de copy
 
 MÉTRICA              VALOR                                                     QUEM                CONTEXTO
@@ -159,6 +176,12 @@ IA                                                                              
 Qualificação com       ~50% de lead qualificado mesmo com copy agressiva de Matheus Matuta              criou produtos para os desqua‐
 desqualificação        filtro                                                                           lificados
 
+Comentário mais        20.000 likes = 20.000 pessoas pensando igual; 30.000 no      Alef Marqs          hook construído contra a
+curtido como hook      exemplo do Pantera                                                               emoção do comentário
+
+Nome chiclete isolado  mesma VSL, mesma edição; só o nome mudou (banana/pink        Bruna Campolina     retenção e conversão mudaram;
+decide a escala        salt/gelatina)                                                                   banana e pink salt escalaram
+
 Limites e extensões de texto
 
 PEÇA                           MEDIDA                                                                       QUEM
@@ -206,3 +229,5 @@ min
 Descrição de pin          3 linhas, breve, sinalizando próximo passo                                Duda Serenine
 
 E-mail                    subject listicle ou pergunta; corpo só faz clicar, não vende; PS sempre   Kyle Dana; Laschuk
+
+Lead (tamanho total)      600 a 1.000 palavras; as que mais escalaram, ~700                         João Campos

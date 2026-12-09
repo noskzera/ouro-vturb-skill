@@ -60,6 +60,30 @@ Pesquisa e mineração
   research de IA + manual sempre juntas: IA dá a lista exaustiva em linguagem clínica; fóruns dão as
   palavras emocionais (Kim Krause Schwalm).
 
+ • Comentário mais curtido como atalho de pesquisa (Alef Marqs, #167): abrir os comentários de um
+    vídeo viral e usar o mais curtido como hook ou ângulo — a favor ou contra. Se for contra, gera
+    contraste: a audiência ama a simplicidade do Pantera; o hook vai contra isso ("é sério que ele
+    tá feliz em comprar 20 kg de sobrecoxa?") e a pessoa não consegue ignorar. "Apagando o testão" —
+    comentário no vídeo da Hana: "achei que você ia falar mal, mas você falou bem" — o contraste faz
+    a emoção contrária ficar mais intensa.
+
+ • Google Trends para achar o hype (Reinaldo Medeiros e Bruna Campolina, #177): ver o que as pessoas
+    estão buscando sobre o tema e testar.
+
+ • Banco de dados de criativos com metadados (Guilherme Chagas, #181): subir o vídeo validado,
+    deixar a IA transcrever via API, e registrar nicho, data, nível de escala e se está validado ou
+    não, para a IA ponderar recência e validação ao gerar novos anúncios.
+
+ • Agentes que simulam o público (clusters) (Guilherme Chagas, #181): configurar agentes como
+    personas do público-alvo ("a partir de agora, você é uma senhora de 50 anos...") para reagir ao
+    anúncio e testar sem gastar tráfego. Chagas ressalva que é o passo mais complexo e que, no MVP,
+    deve ficar de fora — o 80/20 é pesquisa + agente que escreve + agente que revisa.
+
+ • Checklist de pesquisa de 20 páginas (Guilherme Chagas, #181): na época pré-IA, para cada produto,
+    o checklist de pesquisa de 20 páginas do João Campos (blog, fórum, comentários de YouTube,
+    conversa interna do público) — e hoje a pesquisa de mercado continua sendo o input humano que a
+    IA não faz ("você não vai deixar a IA buscar o criativo validado").
+
 Big idea, ângulo e ganchos
  • Big idea (Mark Ford): intrigante, excitante, benéfica — Helena adiciona compartilhável ("olha isso
   aqui") (Helena de Guidi). Big idea segundo Csaba: mensagem única que faz sentir "isso é diferente e
@@ -122,6 +146,43 @@ Big idea, ângulo e ganchos
  (Luisa Veloso, João Campos, Paola Barbosa — hook dissecado de diabetes: qualifica + impacto +
  curiosidade; erro clássico do modelador: tirar o elemento bizarro que faz parar).
 
+ • Ângulo de mercado antes do produto (Braz Cardoso, #173): "um ângulo de mercado é extremamente
+    importante para o sucesso da campanha… Isso muda business, muda negócio". Teste: milhas (boring)
+    vs. viajar o mundo pagando barato (mesmo produto); algoritmo/métricas de Instagram (boring) vs.
+    autoridade e alcance (o que o público quer).
+
+ • Combinar dois elementos validados (Reinaldo Medeiros e Bruna Campolina, #177): pegar um gancho
+    que já funcionou muito (ex.: Pink Salt) e combinar com outro elemento que também já funcionou
+    (ex.: gelo, gelatina com gelo).
+
+ • Renovar copies antigas (Reinaldo Medeiros e Bruna Campolina, #177; João Campos, #177): ter um
+    swipe file e retestar copies de 1 a 1,5 ano atrás — "coisas que funcionaram três anos atrás
+    estão voltando a funcionar agora" porque o público se renova ("todo dia, no mercado de
+    emagrecimento, uma mulher sobe na balança"). João Campos: uma copy antiga dele, só trocando o
+    checkout, estourou e faturou "uns 40 milhões" (dica do Artur Ribas).
+
+ • Ganchos universais reutilizáveis (Lucas Ramos, #178): "Se eu fosse morrer amanhã, isso é tudo que
+    ensinaria sobre tal assunto"; "Se você já comprou algum curso sobre tal coisa, para tudo e dá
+    uma olhada nisso daqui"; "Dia 1 te ensinando tal coisa". Dá para colocar o mesmo gancho em todos
+    os bodies validados.
+
+ • Referências antigas e de outros nichos (Lucas Ramos e João Campos, #178): as melhores ideias de
+    lead/criativo vêm de outros nichos e de copies antigas (ex.: a copy dos 2 irmãos do Wall Street
+    Journal; a copy da barbearia Corte). "Não tentar inventar muito a roda."
+
+ • Big idea como conceito, não como frase (Derick Carneiro, #184): a big idea é o motivo pelo qual
+    QUALQUER pessoa assistiria, mesmo sem ter o problema. Técnica: pegar tópicos do mecanismo ou da
+    dor e combiná-los de forma incongruente. Exemplos de anúncios dele: médica fumando com um bebê
+    no colo ("depois que comecei a fumar perto do meu filho, ele nunca mais ficou doente"); café
+    dando um soco no café concorrente ("weak coffee"); mulher segurando a cueca borrada do marido
+    ("você cagou na cueca?"); expert aplicando caneta de Mounjaro num cachorro. Não é clickbait: tem
+    que ter relação com o nicho para qualificar o clique depois.
+
+ • Teste seco do nome chiclete antes da VSL (Guilherme Chagas, #181): fazer o mesmo criativo para
+    cada nome/mecanismo candidato, mudando só essa variável, e rodar uma campanha barata de
+    engajamento no Meta; escolher o gancho pelo CPC e pelo engajamento. "Esforço extremamente baixo,
+    investimento baixo" — e melhora a assertividade do gancho.
+
 Mecanismo (criação, expansão e reposicionamento)
  • Extração do expert: perguntas "o que IMPEDE a pessoa?" e "qual a solução?" até a origem técnica, depois
   NOMEAR ("reset metabólico", "energia masculina/feminina") (Wesley Cleam); 5 porquês até o expert
@@ -183,6 +244,23 @@ Mecanismo (criação, expansão e reposicionamento)
   base de toda a copy (Bruno Simantob/João Campos); mecanismo inteiro de refluxo (quase R$10 milhões) saiu de 30 segundos de um vídeo do Lair Ribeiro (Lucas Nóbrega); Kim bateu controle escolhendo ingrediente esquecido da fórmula (manga africana) + notícia dos gêmeos astronautas (Kim Krause
   Schwalm).
 
+ • Achar o gancho pela crença existente (Bruna Campolina, #177): listar com IA os alimentos com o
+    componente do mecanismo (glicina) e escolher o que o público já associa ao benefício (gelatina →
+    saciedade).
+
+ • Mecanismo do problema por bom senso de mercado (Rodrigo Krueger, #182): em vez de pedir à IA que
+    "invente um mecanismo", olhar o mercado e concluir o problema: público saturado de gurus,
+    assistindo a tudo sem focar em nada ("produtividade fake"). Mecanismo da solução: "AI hidden
+    system" (sistema oculto de IA) — prestar serviço sólido (gestão de tráfego com IA para negócios
+    locais). Adaptado para a FTC: nada de promessa de ganho ("o cara não pode, em momento nenhum na
+    VSL, entender que, se comprar, vai ganhar dinheiro").
+
+ • Escolher o ingrediente pelo Google Trends (Derick Carneiro, #184): mecanismo de ED construído
+    sobre crenças existentes — gordura nas artérias → fluxo sanguíneo → ereção; sal marinho
+    escolhido pelo Google Trends (maior busca depois do sal de cozinha). A afirmação dele de que 70%
+    dos homens americanos com disfunção erétil também sofrem com hipertensão não tinha fonte externa
+    no episódio e não foi registrada como dado.
+
 Lead, microlead e abertura
  • 4 formas de fazer lead: (1) modelar os primeiros 3-5 min do vídeo mais assistido do nicho no YouTube
   — youtubers são mestres de retenção; (2) expandir anúncio validado; (3) "Frankenstein" dos padrões de
@@ -243,6 +321,31 @@ Lead, microlead e abertura
    maternidade: problema → medo → promessa → quebra de objeções ("mesmo se a avó dá o celular") →
    mecanismo → analogia → prova social → escassez → história (Felipe Ferreira).
 
+ • Estudo de bullets na prática (Braz Cardoso, #173): ler os bullets de Bencivenga/Halbert na hora
+    de fazer a campanha e adaptar ("A regra de ouro número 1 para tal" → "A regra de ouro número 1
+    para deixar o cara louco por você"), até ter repertório para criar do zero. Foi assim que nasceu
+    a "Cavalgada da Monalisa".
+
+ • Fórmula de lead em 3 elementos (João Campos, #175): numa única frase de abertura — por que é
+    diferente/único + qual é o benefício + qual é a prova. Depois, 3 a 4 elementos de prova (o mais
+    forte primeiro, de preferência o mecanismo) e fechar com curiosidades/fascinations. Exemplo
+    dele: "A Universidade de São Paulo acabou de descobrir um novo método… eles estão chamando isso
+    de cola egípcia".
+
+ • Lead como conteúdo, não como promessa (João Tafuri, #175): pensar a lead como o começo de um
+    conteúdo que o avatar já consumiria — notícia, sensacionalismo, fofoca. A lead da escala 6×1
+    nasceu de deep research (com Claude) sobre o que o público CLT já discute e compartilha no
+    WhatsApp.
+
+ • Lead contraintuitiva (Lucas Ramos, #178): abrir com uma frase que contraria o consenso do mercado
+    ("Postar nos stories a sua rotina todo dia é a melhor forma de acabar com o seu engajamento";
+    "Pare de economizar dinheiro"; "Pare de gerar rapport com seu cliente"). "As minhas melhores
+    leads são frases contraintuitivas."
+
+ • Lead de promessa + prova imediata (Lucas Ramos e João Campos, #178): toda promessa precisa de
+    prova logo em seguida, ainda mais em público frio; depoimento em foto/print no início, vídeo só
+    no final.
+
 História e narrativa
  • História em 3 partes: fundo (credibilidade), emocional (UMA dor central, sem exagerar — "morava no
    carro basta, não precisa comer lixo"), descoberta (transição pro mecanismo via tentativa frustrada)
@@ -289,6 +392,12 @@ História e narrativa
   Cardoso/Wesley Klin). Referência de linguagem: tabloides britânicos — "morte, sexo e drama" (Fábio
   Cavalcante). Aprender roteiro é o caminho mais rápido pra melhorar copy — show don't tell (David
   Deutsch: Syd Field, McKee, Save the Cat).
+
+ • "Mas" como hack de contraste (Alef Marqs, #167): construir a frase com "mas" para inverter a
+    emoção no meio — ex.: "comecei a aplicar os formatos e comecei a viralizar muito, o Instagram me
+    chamou pra uma collab, só que... mas mesmo assim tem gente que duvida" → print da mensagem "Eu
+    te achava marqueteira, mas acabei pagando a língua" → "o primeiro vídeo dele bateu 100.000
+    visualizações".
 
 Oferta, fechamento e pós-pitch
  • Estrutura de close: produto → benefícios (funcional/dimensional/emocional) → ancoragem → preço →
@@ -341,6 +450,35 @@ Oferta, fechamento e pós-pitch
    ta); em low ticket o gancho é o PREÇO no criativo (Matheus Matuta); low ticket exige sub-lows por
    avatar — especificidade mata abrangência (Paulo Henrique); estrutura de página low ticket com a seção
    "por que é tão barato? é pegadinha?" (Matheus Matuta).
+
+ • A copy obriga o produto a melhorar (Alef Marqs, #167): ao aplicar a equação do valor (desejo,
+    percepção de possibilidade, tempo, esforço/sacrifício), ele viu que fazia "o completo oposto
+    disso": o primeiro módulo do curso era pesquisa de empatia/branding e a pessoa demorava 3 a 4
+    dias sem fazer o primeiro conteúdo. Redesenhou: o primeiro módulo passou a ser os formatos
+    virais validados para copiar e colar — a pessoa faz no primeiro dia, tem resultado rápido (aluno
+    com 200 seguidores pegando 1 milhão de views no primeiro vídeo, segundo ele) e continua. "A copy
+    me obrigou a fazer um produto melhor."
+
+ • Não quebrar objeções que o público nem tem (Fellipe Ferini, #176): em mercado pouco sofisticado,
+    uma VSL americana quebra 500 objeções que o público local não tem; usar copy simples e curta
+    (ex.: VSL de 6 minutos em dark country).
+
+ • Oferta como 80/20 da VSL (Rodrigo Krueger, #182): framing "o curso é grátis, você só compra as
+    ferramentas" — o método (que custava US$ 4 mil) é dado de graça; o cliente paga o software
+    parceiro (CPA). "A oferta é o 80/20 dessa VSL." No Brasil, replicável com softwares com aporte
+    de venture capital que pagam CPA por aquisição (ele cita Wix como exemplo).
+
+ • Produto hipotético (Derick Carneiro, #184): imaginar a melhor oferta possível — "Ferrari de graça
+    para quem quer uma Ferrari" (100 unidades, só convencer o dono) — e aproximar o produto disso ao
+    máximo. Oferta dele: "Me paga R$ 100 mil, eu te dou uma VSL validada e, se não validar, devolvo
+    o dinheiro" (João lembra que antes era R$ 50 mil). Regra: quanto mais done for you, melhor a
+    oferta — "o produto brilhante vence a caneta talentosa" (Gary Bencivenga, citado por Derick).
+
+ • "Dar o que as pessoas querem" como síntese da copy (Derick Carneiro, #184): todas as decisões
+    (ideia, mecanismo, história, produto) passam pelo filtro do que o público quer, com o menor
+    esforço e tempo possíveis. Exemplo: Mounjaro vence dieta agressiva não por dar mais resultado,
+    mas por exigir menos sacrifício. "As pessoas querem mais o que é fácil e sem esforço, mesmo que
+    o resultado seja menor."
 
 Anúncios e criativos (copy)
  • Divisão gancho/conteúdo/chamada com gancho em duas camadas (visual + narrativo) (Guilherme Serraglio); corpo = mecanismo do problema + solução + 1-3 provas modulares (Guilherme Serraglio);
@@ -413,6 +551,13 @@ Anúncios e criativos (copy)
    no pin diferencia venda de conteúdo bonito; congruência laranja/limão (Duda Serenine); palavra-chave
    fora da bolha (pose de foto) fura o nicho (Duda Serenine).
 
+ • Adaptação cultural em português antes de traduzir (Fellipe Ferini, #176): reescrever a copy em
+    português claro antes de traduzir — tirar gírias ("mano"), expressões locais ("achar pelo em
+    ovo") e referências só brasileiras (iFood, "a USP revelou") e trocar por universais (Harvard,
+    "aplicativo"). Depois traduzir com IA e passar por um proofreader no Upwork ou Fiverr. Rodar
+    global por idioma, não por país — não dá para fazer variação cultural por país quando se roda em
+    vários países de uma língua.
+
 Quiz e funis de qualificação
  • SPIN Selling como espinha das perguntas (Situação = quebra-gelo/"primeiro sim", Problema, Implicação, Necessidade) (Davi Meurer, Davi e Paulo, Paulo Santiago — "SPIN é copy aplicada no 1 a 1"); quiz é
    sobre as RESPOSTAS: manipular opções pra pessoa sempre responder o que você quer, sem rota de fuga
@@ -425,6 +570,11 @@ Quiz e funis de qualificação
    solução acreditável → oferta, com as duas transferências de desejo obrigatórias (João Campos); "se a
    pessoa não acreditar na ação acreditável, ela não acredita em mais nada" (João Campos); pré-VSL
    qualificadora transformou oferta em prejuízo em 100K/dia (Gabriel Pinto).
+
+ • "Cagar regra" para topo de funil (Gustavo Lopes, #174): não dar livre-arbítrio — "é desse jeito e
+    pronto". Quem vende para topo de funil precisa de uma única direção ("o papel do mentor é levar
+    do ponto A ao ponto B"); dar muitas opções faz o aluno se perder. Exemplo: o Duolingo funciona
+    não porque o inglês é diferente, mas porque dá um só caminho.
 
 Página, teste e CRO de copy
  • Texto do botão é a primeira variável de A/B: "Clique aqui pra fazer sua inscrição" > "Sim, quero
@@ -518,3 +668,38 @@ Gestão, formação e carreira de copywriters
  Direct Mail do Vögele (esgotado, ~€312) (Csaba Borzasi/João Campos); marketing bullets do Bencivenga; The True Believer (Hoffer), Win Your Case (Spence), guia de redação do Jordan Peterson (Tiago
  Filemon/David Deutsch/Filipe Santana); árvore genealógica do marketing: puxar de Russell a Kern,
  Abraham, até 1900-1940 pra aprender princípios, não táticas (Filipe Santana).
+
+ • IA como mentor de princípios, não como escritora (Alef Marqs, #167): "a gente tem acesso ao maior
+    mentor do planeta. E a galera é idiota e vai lá para, tipo, ah, escreve essa copy aqui para
+    mim." Ele discute com a IA até chegar na explicação mais simples dos princípios ("quando esses
+    princípios explicam o mundo para mim", em várias áreas, ele considera que entendeu). Exemplo:
+    testou a equação do valor no Monjaro — desejo enorme e renovável, percepção de possibilidade
+    alta (só aplicar uma agulha, atrizes emagrecendo), tempo curto (20 kg em 3 meses, segundo ele),
+    esforço nulo.
+
+ • Repertório em 3 partes (Braz Cardoso, #173): (1) experiência/bagagem pessoal; (2) estudo do
+    momento — macroeconomia, mercado, política; (3) técnica — ex.: os bullets de Gary Bencivenga e
+    Gary Halbert ("as ideias fazem sexo"). É o critério dele para contratar copywriter.
+
+ • Auditoria de copy por etapa (Guilherme Chagas, #181): call semanal revisando pesquisa de público
+    → big idea/nome chiclete → história → mecanismo, antes de escrever a VSL; corrigir no doc, não
+    na VSL produzida.
+
+ • Construção de automação em camadas com portões (Guilherme Chagas, #181): criar PRD/spec, deixar a
+    IA fazer perguntas (quem usa, objetivo, web ou local), construir em camadas (camada 1, 2, 3, 4)
+    e só avançar depois de testar e auditar cada camada; nunca construir tudo e testar só no final.
+
+ • Lições dos agentes (Guilherme Chagas, #181): registrar as lições aprendidas e alterar os prompts
+    para os agentes não cometerem os mesmos erros; o sistema se retroalimenta a cada criativo
+    validado.
+
+ • Custo por camada de modelo (Guilherme Chagas, #181): modelo mais caro/inteligente para construir
+    o sistema (roadmap, arquitetura) e modelo barato para rodar o dia a dia (ex.: DeepSeek para
+    escrever anúncios dentro do framework pronto).
+
+ • Visualização como técnica de execução (Nathan Fuchs, #185): "ensaio mental" (fechar o olho e
+    imaginar executando: digitando a copy, subindo o Facebook, ROAS 3-4) e "teatro da mente"
+    (imaginar-se sentado no cinema vendo a si mesmo executar). Ele chama a lei da atração de
+    "mitomaníaco do bem": repetir a história para si mesmo até agir de acordo com ela. Cita Roger
+    Gracie (livro Respire), Ayrton Senna, Verstappen, Slash e Michael Phelps como praticantes de
+    visualização.
