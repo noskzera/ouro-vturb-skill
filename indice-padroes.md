@@ -1,4 +1,4 @@
-# Índice dos 168 padrões
+# Índice dos 187 padrões
 
 Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o arquivo dele.
 
@@ -27,6 +27,8 @@ Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o a
 - [Padrão 18 — Métricas se leem em ordem e no momento certo: pré-escala, nunca no teste de criativo](referencias/01-metricas-vsl/padroes.md)
 - [Padrão 19 — Miniganchos/fascinations nos pontos de queda do gráfico](referencias/01-metricas-vsl/padroes.md)
 - [Padrão 20 — Pre-sell/quiz antes da VSL: perde tráfego de propósito, ganha retenção e conversão](referencias/01-metricas-vsl/padroes.md)
+- [Padrão 21 — Julgue a VSL pelo funil inteiro, não pela conversão isolada: 1% com CPC barato escala, 4% com CPM caro não escala](referencias/01-metricas-vsl/padroes.md)
+- [Padrão 22 — O nome chiclete é a variável que decide a escala da VSL: mesma copy, mesmo mecanismo, mesma edição — só trocar o gancho muda retenção e conversão](referencias/01-metricas-vsl/padroes.md)
 
 ## Cap. II · Métricas de Funil
 
@@ -50,6 +52,11 @@ Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o a
 - [Padrão 18 — O gerenciador mente: 25-60% das conversões se perdem sem trackeamento](referencias/02-metricas-funil/padroes.md)
 - [Padrão 19 — Lançamento puro está em decadência: caixa falso, CPL inflado — o perpétuo vira a base que paga o lançamento](referencias/02-metricas-funil/padroes.md)
 - [Padrão 20 — Recorrência anual > mensal: o mensal quebra o caixa e o cliente](referencias/02-metricas-funil/padroes.md)
+- [Padrão 21 — Pico de vendas no perpétuo: o mesmo produto, aberto o ano inteiro, ganha momentos de oferta superior para quem viu a página e não comprou](referencias/02-metricas-funil/padroes.md)
+- [Padrão 22 — Upsell não é o próximo passo: é facilitador ou aproximador da mesma promessa](referencias/02-metricas-funil/padroes.md)
+- [Padrão 23 — Valide o front junto com o upsell: o upsell é parte da validação, não o passo depois dela](referencias/02-metricas-funil/padroes.md)
+- [Padrão 24 — O funil de expert que escala em 2026: VSL no front + upsell + webinário no backend vendendo o high ticket](referencias/02-metricas-funil/padroes.md)
+- [Padrão 25 — Janela de extração de LTV de 7 dias: escale pelo que o cliente gasta na primeira semana, não pelo ticket médio do front](referencias/02-metricas-funil/padroes.md)
 
 ## Cap. III · Estrutura de VSL
 
@@ -76,6 +83,7 @@ Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o a
 - [Padrão 21 — Validação em degraus: uma variável não-validada por vez, funil mínimo primeiro](referencias/03-estrutura-vsl/padroes-2.md)
 - [Padrão 22 — O player como estrutura: autoplay, headline, thumb de recuperação e botões são parte da VSL](referencias/03-estrutura-vsl/padroes-2.md)
 - [Padrão 23 — Front enxuto que fabrica a próxima venda (nunca criar "produto canibal")](referencias/03-estrutura-vsl/padroes-2.md)
+- [Padrão 24 — VSL é striptease, não aula: revele por último e mostre a demonstração sem entregar o mecanismo](referencias/03-estrutura-vsl/padroes-2.md)
 
 ## Cap. IV · Copy
 
@@ -99,6 +107,10 @@ Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o a
 - [Padrão 18 — Formação por imersão: ler, transcrever e escrever copy em volume todos os dias](referencias/04-copy/padroes.md)
 - [Padrão 19 — IA é executora com julgamento humano: bloco a bloco, nunca a VSL inteira, e júnior não encosta 129](referencias/04-copy/padroes.md)
 - [Padrão 20 — Sofisticação importa mais que consciência; identificar, não escolher](referencias/04-copy/padroes.md)
+- [Padrão 21 — Superestrutura: pegue o significado que já existe na cabeça do público e transfira para a sua oferta — ou construa uma](referencias/04-copy/padroes.md)
+- [Padrão 22 — Densidade psicológica: empilhe elementos de persuasão numa frase sem aumentar o esforço cognitivo](referencias/04-copy/padroes.md)
+- [Padrão 23 — Oferta é oportunidade menos risco — e o risco que trava é o de execução, não o financeiro](referencias/04-copy/padroes.md)
+- [Padrão 24 — Copy com IA escala por memória: agentes que escrevem, revisam e traduzem consultando um banco de criativos validados e não validados](referencias/04-copy/padroes.md)
 
 ## Cap. V · Ads e Criativos
 
@@ -122,6 +134,8 @@ Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o a
 - [Padrão 18 — A volta das imagens estáticas (com teto de escala)](referencias/05-ads-criativos/padroes.md)
 - [Padrão 19 — Rejeição e aprovação são rotina operacional, não acidente](referencias/05-ads-criativos/padroes.md)
 - [Padrão 20 — IA na esteira: avatar próprio licenciado, locução em blocos e mistura com real](referencias/05-ads-criativos/padroes.md)
+- [Padrão 21 — Ancoragem de autoridade: um terceiro influente valida o veículo para o tráfego frio](referencias/05-ads-criativos/padroes.md)
+- [Padrão 22 — O que valida é o body: o criativo campeão nasce de body validado × formato, gancho e avatar](referencias/05-ads-criativos/padroes.md)
 
 ## Cap. VI · Tráfego
 
@@ -147,6 +161,8 @@ Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o a
 - [Padrão 20 — Remarketing é camada de lucro com teto (e regras próprias)](referencias/06-trafego/padroes.md)
 - [Padrão 21 — Esteira industrial de criativos e "nunca pare de testar"](referencias/06-trafego/padroes.md)
 - [Padrão 22 — Diagnóstico de trás pra frente e papel do tráfego que termina no clique](referencias/06-trafego/padroes.md)
+- [Padrão 23 — Contexto é rei: a mesma decisão de tráfego inverte conforme o contexto; primeiros princípios acima de regra de guru](referencias/06-trafego/padroes.md)
+- [Padrão 24 — Pense em idioma, não em país: rode global filtrando por idioma](referencias/06-trafego/padroes.md)
 
 ## Cap. VII · Hacks e Ofertas
 
@@ -170,6 +186,8 @@ Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o a
 - [Padrão 18 — Ordem 80/20 de montagem e diagnóstico de trás pra frente](referencias/07-hacks-ofertas/padroes.md)
 - [Padrão 19 — Gringa: entre como afiliado, vire produtor depois; Europa é o blue ocean da vez](referencias/07-hacks-ofertas/padroes.md)
 - [Padrão 20 — Networking fechado e eventos de bastidor são canal de inteligência (e de ofertas)](referencias/07-hacks-ofertas/padroes.md)
+- [Padrão 21 — Autoridade emprestada fura a bolha: influenciador pago + livro + imprensa criam a confiança que o tráfego pago sozinho não compra](referencias/07-hacks-ofertas/padroes.md)
+- [Padrão 22 — Quando o nicho saturar, dê um passo atrás no nível de consciência: venda o fim, não o meio](referencias/07-hacks-ofertas/padroes.md)
 
 ## Cap. VIII · Operação e Gestão
 
@@ -196,3 +214,4 @@ Roteador fino: cada título carrega a tese inteira. Ache o padrão, abra só o a
 - [Padrão 21 — Efeito Lindy, fonte primária e inglês: onde os melhores estudam](referencias/08-operacao/padroes-2.md)
 - [Padrão 22 — Skill composta: o full stack é o moat pessoal](referencias/08-operacao/padroes-2.md)
 - [Padrão 23 — Cashflow x equity: DR faz caixa, marca faz patrimônio (e há divergência sobre migrar)](referencias/08-operacao/padroes-2.md)
+- [Padrão 24 — Sócio tem que complementar, ser previsível e somar 1+1=3; sem isso, não faz sentido dividir](referencias/08-operacao/padroes-2.md)

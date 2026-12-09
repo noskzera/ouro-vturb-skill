@@ -18,6 +18,10 @@ a tabela completa com todas as fontes está em `referencias/*/benchmarks.md`.
 - **Toda oferta de múltiplos 7 dígitos do Felipe Ferreira convertia >2%.** No info BR: 2% = "abriu muito bem", 1,5% = promissora.
 - **Nunca compare retenção entre durações diferentes.** VSL de 15 min tende a ~30% no pitch; de 1h, ~10% (João/VTurb).
 - **Retenção não valida nada.** Rubens Araújo escalou a US$10M/mês com 7,5% no pitch; lead de 13% já venceu lead de 21%. A métrica que decide é venda/ROI.
+- **Conversão sem o custo do tráfego não julga a VSL.** 1% com CPC de R$0,70 escala a R$200 mil/dia; 4% com CPM de R$220 não escala (Gustavo Lopes, #174) — ver Padrão 21 do Cap. I.
+- **Conversão sobre quem chegou ao pitch: 10% a 14% no ticket R$297; 5% é ruim** (Lucas Ramos, #178).
+- **Com quiz antes da VSL, play rate de 95%+ é o esperado** (95–97% — Nathan Fuchs, #185; 98% — Rodrigo Krueger, #182).
+- **Hook rate: explicite o denominador.** 3s ÷ alcance (40–50% bom, 30% OK — Rodrigo Krueger, #182) não é a mesma régua que retenção nos 3s ÷ impressões.
 - **Retenção com pouco volume mente:** 70% com 100 views achata em 1.000+ (Iuri Meira). Estabiliza com 50–100 mil plays.
 
 ## 2. Vale escalar? (ROAS e custo)
@@ -33,11 +37,12 @@ a tabela completa com todas as fontes está em `referencias/*/benchmarks.md`.
 | Custo do tráfego = % do front | 50–60% (perpétuo 40–50%) | João Campos |
 
 **Escala derruba ROAS e isso é o esperado.** Quem roda 2,0 a 7 dígitos/mês rodava 3,5 a R$100k/mês. Jogo do lucro absoluto > jogo do ROI.
+- **Em Advantage/Andromeda, o teto do CPA é 10% do ticket** (Ruy Guimarães, #172).
 
 ## 3. Quando matar, quando cortar, quando dobrar
 
 - **Reduzir antes de matar:** CPA 30% acima do ideal → corta só ~10% da verba. Corte de −30% por vez; recuperou → volta +30%; 2 cortes sem melhora → mata (Pedro Andrade).
-- **Escala vertical:** dobra e lê a janela de 2–3h olhando vendas *do horário* (Denis Pereira). Choque de orçamento mata a campanha.
+- **Escala vertical:** dobra e lê a janela de 2–3h olhando vendas *do horário* (Denis Pereira). Choque de orçamento mata a campanha. Não corte antes de fechar a janela de conversão da VSL (1–2h — Luan Chendes, #168); André Xavier (#183) escala em degraus semanais de R$500 às sextas.
 - **Régua de corte por dia** (Eduarda Bach): dia 1 só coleta; dia 2 sem venda morre; dia 3 exige ROI ≥1,5; dia 4 pré-escala.
 - **Descarte por caixa:** ~20 tickets em tráfego sem resultado (10 no teste + 10 na pré-escala) — Pedro Andrade / João Campos.
 - **Oferta morta:** 2 remessas (50 ads) sem ROI (Rubens Araújo). 50 criativos sem sinal = larga a oferta (Arthur PC).
@@ -66,6 +71,7 @@ a tabela completa com todas as fontes está em `referencias/*/benchmarks.md`.
 | Variações de um vencedor | 1 em 5 (os 20% pagam 10× os outros) |
 | Microlead (por copywriter) | ~33% (1 validada a cada 3) |
 | Contratação de copy | 15 contratados → 1 muito boa + 1 mediana |
+| Assertividade de copywriter (ads com ao menos 1 venda) | piso 50% (Luan Chendes, #168); Amanda Khayat 80% |
 
 Ninguém resolve isso acertando mais — resolve validando mais barato, matando mais rápido e tendo a próxima na fila.
 
@@ -82,6 +88,8 @@ Ninguém resolve isso acertando mais — resolve validando mais barato, matando 
 | Meteórico / base | ROAS ~10, teto R$20–30 mil de investimento |
 
 **Vendas perdidas no funil: ~50%** (abandono, Pix emitido, cartão recusado). Recuperação de carrinho converte 60–75%, pagamento recusado 80–90% (Morgana Kayser).
+- **Upsell não é o próximo passo: é facilitador ou aproximador da mesma promessa** (Gustavo Lopes, #174; João Tafuri, #175).
+- **Escale pelo que o cliente gasta nos primeiros 7 dias, não pelo ticket médio do front** (Nathan Fuchs, #185 — R$650 de R$800 de LTV em 7 dias).
 
 ## 7. O que quebra a operação
 

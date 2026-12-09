@@ -10,8 +10,8 @@ pergunta e o agente responde com o número e o nome de quem disse.
 > 7 dígitos dele convertia acima de 2%. Abaixo de 1% só escala se o tráfego for muito barato:
 > tem nutra gringa escalando a 0,4–0,5% porque os criativos traziam gente barata (Arthur PC).
 
-O material original é a engenharia reversa de **165 entrevistas** do canal VTurb — 440 horas,
-201 operadores e copywriters de 7 a 9 dígitos por mês. Nada foi arredondado, e onde os
+O material original é a engenharia reversa de **183 entrevistas** do canal VTurb — 501,7 horas,
+214 operadores e copywriters de 7 a 9 dígitos por mês. Nada foi arredondado, e onde os
 operadores discordam a divergência está registrada como divergência.
 
 ---
@@ -33,7 +33,7 @@ E o custo não é o único ponto:
 - **Cabe em qualquer janela.** 247k tokens não entra no contexto de vários modelos. A skill entra em todos.
 - **Você paga a cada pergunta.** Contexto não é carregado uma vez — ele reentra a cada turno da conversa.
 - **Atenção também é recurso.** Um PDF de 327 páginas no contexto dilui o foco do modelo. Entregar a tabela certa dá resposta melhor, não só mais barata.
-- **Navegação por tópico.** Os 168 padrões são indexados pelo nome; achar "order bump" é uma linha de índice, não uma varredura.
+- **Navegação por tópico.** Os 187 padrões são indexados pelo nome; achar "order bump" é uma linha de índice, não uma varredura.
 
 ---
 
@@ -52,8 +52,8 @@ Três camadas, com custos deliberadamente diferentes.
 
 | Arquivo | O que tem |
 |---|---|
-| `indice-padroes.md` | os 168 padrões nomeados, cada um apontando para o arquivo onde está |
-| `fontes.md` | quem é cada um dos ~200 convidados: credencial, faturamento e episódio |
+| `indice-padroes.md` | os 187 padrões nomeados, cada um apontando para o arquivo onde está |
+| `fontes.md` | quem é cada um dos 214 convidados: credencial, faturamento e episódio |
 
 **3 · Profundidade** — sob demanda, 8 capítulos em 35 arquivos
 
@@ -150,8 +150,9 @@ mapa `CAPS` no topo de `preparar_vturb.py`.
 
 O conteúdo vem do documento **"Ouro VTurb"**, compilado em agosto de 2026 a partir das 165
 entrevistas do canal **VTurb** — *Segredos da Escala* / *Scaling Secrets*, apresentado por
-João Campos. O crédito pelo material é integralmente do canal, dos 201 convidados que
-dividiram seus números e de quem compilou o documento.
+João Campos — e atualizado em dezembro de 2026 com mais 18 episódios (#167–#185),
+totalizando 183 entrevistas. O crédito pelo material é integralmente do canal, dos 214
+convidados que dividiram seus números e de quem compilou o documento.
 
 Este repositório **não produziu o conteúdo**: ele reestrutura o documento em camadas para
 que um agente consiga consultá-lo sem carregar as 327 páginas. Se você compilou o Ouro

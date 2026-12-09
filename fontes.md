@@ -1,7 +1,7 @@
-# Apêndice — As fontes (quem é quem nas 165 entrevistas)
+# Apêndice — As fontes (quem é quem nas 183 entrevistas)
 
 Apêndice — As fontes
-Quem falou o quê: os 198 convidados dos 165 episódios que alimentaram este
+Quem falou o quê: os 214 convidados dos 183 episódios que alimentaram este
 documento, com faixa de faturamento e episódio de origem.
 
    Alan Nicolas — especialista em IA generativa, fundador da Academia Lendária (edtech), +R$150 milhões faturados com
@@ -11,6 +11,10 @@ documento, com faixa de faturamento e episódio de origem.
    Alan Nicolas — especialista em IA/clones IA e segundo cérebro, ex-sócio do João Campos na Neolife (nutra Renova 31),
    fez R$150M+ no digital segundo o host — "Ele É Especialista Em IA E Já Fez 150 Milhões No Digital" (Segredos da Escala
    #026)
+
+   Alef Marqs — sócio de Hanna Franklin (Hana), referência em formatos virais e produção de conteúdo; primeira
+   VSL que escreveu faturou R$2,8 milhões em 30 dias e segue lucrando múltiplos 7 dígitos por mês — "Lucrando
+   7D/Mês Com VSL Para Infoprodutos" (Segredos da Escala #167)
 
    Alex Gunoe (El Gringo Alex) — americano, ex-diretor de business development da DigiStore24 (plataforma com 9 dígitos/ano em vendas), hoje na Eagle Labs (fábrica de suplementos/nutra) + Full Stack Fulfillment, porta de entrada dos
    brasileiros no mercado americano — "O Passo A Passo Para Faturar Milhões No Mercado Americano" SDE #049
@@ -42,6 +46,10 @@ documento, com faixa de faturamento e episódio de origem.
 André Victor — 21 anos, R$30 milhões faturados desde 2020 (tráfego direto + infoproduto), 350 mentorados com 50+
 acima de R$1M — "Ele fez múltiplos 8D vendendo infoprodutos" (#068)
 
+André Xavier — gestor de tráfego/consultor há 6 anos, já gerenciou mais de R$ 100 milhões em tráfego pago
+(metade só no Meta Ads), chegou a investir mais de R$ 1 milhão em um único dia em infoprodutos no Brasil;
+criador do Grupo X — "As 3 contas de Meta Ads que investiram R$ 1 milhão em um dia" (Segredos da Escala #183)
+
 Angélica Furtado — ex-professora de Biologia, em 6 meses foi de copy júnior a head de copy do grupo FAG (operação do
 Felipe Ferreira), +R$100MM em vendas nesse período; viveu o pico de quase R$100MM/mês com tráfego 100% interno
 — "De Professora a +100MM em Vendas Como Copywriter" (SDE #143)
@@ -49,6 +57,9 @@ Felipe Ferreira), +R$100MM em vendas nesse período; viveu o pico de quase R$100
 Anthony Carreiro — especialista/head de criativos do grupo do Artur PC (CIP, operação de 9 dígitos/mês), ex-Instituto
 (Diogo Gomes); processo de anúncios com +1 bilhão em vendas — The Formula Behind 7-Figure-Per-Day Ad Creatives
 (Scaling Secrets #105)
+
+Anthony Carreiro — afiliado; ex-head de criativos do grupo do Artur PC; chegou a R$ 400 mil por dia no Taboola
+sozinho, sem equipe — "O Afiliado Que Escalou 400K/Dia Sem Equipe" (Segredos da Escala #170)
 
 Antonio Carneiro — 12 anos de mercado, ex-senior media buyer da Client Accelerators (Mike Bontempo), dono de agência americana + produtor de Nutra global; +US$350MM geridos em anúncios (≈R$2 bilhões pra ele e clientes),
 R$100MM próprios, R$10MM+/mês com Nutra — SDE #162 "Ele já fez +100 milhões com Nutra global"
@@ -72,11 +83,21 @@ Boaz Oliveira e Cauê Atávila — coprodutores/operadores de funil de VSL com e
 dos irmãos Peter por 3 anos e fez 100+ lançamentos — "Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100%
 Frio)" SDE #152
 
+Braz Cardoso — copywriter, escreveu VSLs de 9 dígitos (a do Dr. Frederico Porto/Neuroprodutividade bateu 9
+dígitos, com ROAS 3 na escala e R$ 100 mil/dia); hoje dono de operação própria de infoprodutos com a sócia
+Diandra, múltiplos 7 dígitos/mês de faturamento e 7 dígitos de lucro, com esteira do front (ticket médio de
+quase R$ 500) ao done for you de mais de R$ 100 mil — "Como lucrar R$ 1 milhão por mês com VSL e conteúdo
+orgânico" (Segredos da Escala #173)
+
 Brian Kurtz — lenda do marketing direto (40+ anos), levou a Boardroom Inc. de US$5MM para US$157MM, criador do
 evento Titans of Direct Response, editor do Breakthrough Advertising — "The Million-Dollar Direct Response Campaign
 Formula" (Scaling Secrets #121)
 
 Bruna Campolina — dona de operação própria de VSL (nutra/emagrecimento/rejuvenescimento) que fatura constantemente R$1M+/dia, escreve os próprios criativos — Os Segredos dos Criativos que Vendem 1M/Dia (#116)
+
+Bruna Campolina — dona de operação própria de VSL (nutra nos EUA) com Reinaldo Medeiros, mais de R$ 200
+milhões escalados nos Estados Unidos, com pico de mais de R$ 1 milhão de faturamento por dia — "A VSL que fez
+R$ 1 milhão por dia vendendo Nutra nos EUA" (Segredos da Escala #177)
 
 Bruna Pereira — produtora de PLR/infoprodutos low ticket (BR, Latam e gringa), +8 dígitos faturados em 3 anos, +100
 mil alunos, criadora do Dominação Digital — Da Extrema Pobreza A +8D Faturados Em 3 Anos (SDE #030)
@@ -143,6 +164,11 @@ R$40-50 mil por VSL — "Ele ganha de 40 a 50 mil reais para escrever um único 
 Derick Carneiro — copywriter há 6 anos, +R$700 milhões vendidos, Copy Chief do Grupo Six — "Eles fizeram $200M em
 vendas com VSLs" (Scaling Secrets #100)
 
+Derick Carneiro — copywriter desde 2019, mais de R$ 1,5 bilhão em vendas (Brasil e EUA), criador de marca DTC
+nos Estados Unidos e de agentes de IA (Derick AI); popularizou VSLs e conceitos como tese de marketing, nome
+chiclete e FAQ samurai no Brasil — "A oferta que levou VSLs de 1% para 3% de conversão" (Segredos da Escala
+#184)
+
 Diogo Arnold — copywriter full-stack (copy + tráfego + projetos próprios), nichos sedução/emagrecimento/renda extra,
 low-profile; case citado: gastava R$2 mil e vendia R$7 mil — "Criando Uma Oferta Milionária Para Tráfego Frio Na
 Prática" (Segredos da Escala #032)
@@ -197,6 +223,11 @@ EUA" (Segredos da Escala #089)
 Felipe Gobbi — sócio-fundador da Vita Science (nutracêuticos) e da Digital Business School, já faturou 9 dígitos no
 digital; empresa saiu de R$7 mi (2019) → R$14,5 mi (2020) → R$37 mi (2021) — SDE #085 "Segredos para escalar um
 negócio digital com lucro (no automático)"
+
+Fellipe Ferini — especialista em Direct Response Global, já faturou mais de R$ 10 milhões com produtos
+digitais para fora do Brasil; mais de 200 alunos fizeram o primeiro milhão de reais com ele, e seus alunos já
+ultrapassaram US$ 1 bilhão em faturamento — "Como vender infoprodutos fora do Brasil em 4 idiomas" (Segredos
+da Escala #176)
 
 Fernando Brasão — dono da MakeFunnels (SaaS de páginas/funis), comunidade Marketing Brasil e mastermind Família
 Big Brasa (200+ empresários que venderam R$1M+ online); ex-professor de matemática, vendeu 10 mil cursos em 1
@@ -256,6 +287,10 @@ afiliados), fatura R$1,5-2MM/dia (R$30-50MM/mês) — "He Makes 7 Figures a Day 
 Guilherme Campos — ex-cirurgião-dentista de BH, especialista em Native Ads (Taboola), já investiu mais de R$60 mil/dia
 na fonte, canal DR Native Ads — "Investindo 60K/Dia Em Native Ads" (Segredos da Escala #064)
 
+Guilherme Chagas — 21 anos, Nutra no Brasil, nos Estados Unidos e na Europa, +R$ 100 milhões faturados,
+começou em 2020 aos 15 anos; time de 25 pessoas com automação de copy por IA — "R$ 100 milhões com Nutra e um
+copy que faz 50 anúncios por dia com IA" (Segredos da Escala #181)
+
 Guilherme Karkling — CEO de operação de direct response em Balneário Camboriú (sócio do Márcio), múltiplos 7 dígitos/mês, ~20 e poucas pessoas, roda 5 fontes de tráfego (nutra + info) — "Escalando múltiplos 7D/mês em 5 fontes de
 tráfego" (#134)
 
@@ -266,6 +301,12 @@ Guilherme Serraglio — especialista em criativos white pra infoprodutos, ex-cop
 Gustavo Cezar — cofundador do Grupo Experience / JEX Corp, produtor de nutra nos EUA com afiliados, média de R$35
 milhões/mês e +R$450 milhões já faturados, 24 anos, 65 pessoas no time — "Ele já fez +450M no digital e tem apenas
 24 anos" (Segredos da Escala #132)
+
+Gustavo Lopes — estrategista/coprodutor, veio do mercado de lançamentos e migrou para o direct response no
+final de 2024; sócio de João Tafuri e do expert Guilherme Cirilo, com a oferta do Sistema Singapura faturando
+R$ 40 milhões em 8 meses em 2026 (média de R$ 5 milhões a R$ 5,5 milhões/mês) e lucro de R$ 1 milhão a R$ 3
+milhões/mês, com funil de VSL + webinário diário + ascensão + lançamento + time comercial — "Os múltiplos
+funis que fizeram R$ 40 milhões em 8 meses com 1 expert" (Segredos da Escala #174)
 
 Gustavo Menezes — dono de operação de nutra/VSL com 5 sócios, 8 dígitos/mês, 52 milhões de plays no VTurb, roda
 Brasil + EUA (como afiliado) — "O Copywriter Que Fatura 8 Dígitos Por Mês" (#029)
@@ -321,6 +362,10 @@ renda extra e emagrecimento/saúde; saiu de R$12MM em dívidas (cebola/agro) par
 Jim Edwards — vende na internet há ~30 anos, autor de "Copywriting Secrets", criador de software de copy há quase 20
 anos (copyandcontent.ai, +100 mil usuários na plataforma anterior) — "Copy Hacking: How to Write Million-Dollar
 Copy" (#115)
+
+João Tafuri — copywriter, sócio de Gustavo Lopes, autor de todas as copies da operação (VSLs, criativos,
+upsells); criador da VSL do Sistema Singapura, que fez R$ 40 milhões em 8 meses em 2026 — "A VSL do Sistema
+Singapura que fez R$ 40 milhões em 8 meses" (Segredos da Escala #175)
 
 Jon Benson — criador do formato VSL, autor best-seller, fundador da BNSN (IA de copy sem prompts); +US$1 bilhão em
 vendas geradas com VSLs — He Made $1 Billion in Sales with VSLs (Scaling Secrets #107)
@@ -427,6 +472,10 @@ Milhões Com Marketing Digital" (Segredos da Escala #076)
 Linecker Nunes — especialista em trackeamento (Red Track), trackeou +US$100MM em 1 ano; atende Grupo Six, Guilherme Biff, Felipe Ferreira, Instituto, InLove e operação gringa de pay-per-call — Ele trackeou +100MM de dólares em
 apenas 1 ano #082
 
+Luan Chendes — ex-head de tráfego do Pablo Marçal (PLX) e da BH (marketing direto); squad dele fez R$ 4,7
+milhões em um único dia; hoje afiliado no mercado americano — "Ele Escalou R$4,7 Milhões Em Um Dia No Meta
+Ads" (Segredos da Escala #168)
+
 Luana Carolina — criadora de conteúdo/infoprodutora (1,6-1,7M seguidores), fundadora da Studies e dos treinamentos
 SPE/Execução Digital — "Os Segredos Para Criar Conteúdos Que Vendem" (SDE #131)
 
@@ -441,6 +490,10 @@ Lucas Nóbrega — copywriter, dono de operação de nutra no Brasil, múltiplos
 
 Lucas Ramos — coprodutor de experts white (investimentos + crochê), 21 anos, lucro de R$2M/mês (múltiplos 7 dígitos), top 3-5 de profit em perpétuo na Hotmart — "Lucrando Múltiplos 7D/Mês Com Perpétuo White" (Segredos da Escala
 #140)
+
+Lucas Ramos — coprodutor de experts white, lucro de R$ 4 milhões por mês com 1 expert, 5 pessoas e 3 produtos
+(faturamento de R$ 6 milhões no mês anterior) — "R$ 4 milhões de lucro por mês com 1 expert e 3 produtos"
+(Segredos da Escala #178)
 
 Lucas Rego (@lucaszcego) — gestor de tráfego / head de mídia da Neolife (Nowly), especialista em YouTube Ads e
 Facebook Ads, já investiu múltiplos 8 dígitos em cada plataforma; pico de R$150.000/dia no YouTube — "Subindo
@@ -472,6 +525,11 @@ No Digital" (Segredos da Escala #106)
 Marco Burgin — agência Go Ranking (desde 2017), 11 anos de YouTube, +20 cases de crescimento 100% orgânico (Resultados Digitais, Rock Content, Intelbras, Sebrae, Bruno Jordão, Victor Miranda, Adamo Peçanha, Fabrício Lorenz) — "O
 passo a passo para crescer no YouTube (100% orgânico)" (SDE #061)
 
+Marconi Romulo — referência em criativos, quase 10 anos de mercado digital (desde 2017), ex-gestor de tráfego
+e copywriter na VDN (Porto Alegre), ensinou criativos na mentoria do Guilherme Bifi; fez R$ 1,2 milhão em 1
+ano com o projeto de marketing de localização (Vinícius Ramos) e low tickets de artesanato — "A fórmula do
+criativo campeão e os 5 formatos que mais vendem em 2026" (Segredos da Escala #179)
+
 Mateus Dias — dono do maior canal de YouTube sobre funis de venda do Brasil, múltiplos 7 dígitos, monta funis a
 comissão de 25-30% — Ele Já Faturou Múltiplos 7 Dígitos com Funis de Vendas (#022)
 
@@ -483,6 +541,11 @@ Matheus Beirão — fundador da Queima Diária, +R$531 milhões faturados online
 
 Matheus Lourenço — 20 anos, copywriter/operador de funis de VSL white para experts (sócio do Thiago Roos), 13 especialistas ativos, gera R$100k+/dia e já gerou R$30M+ com suas ofertas — "Escalando Experts Para 7D/Mês Com VSLs
 White" (Segredos da Escala #157)
+
+Matheus Lourenço — copywriter/operador de funis de VSL white para experts, setor de criativos com meta de 60
+anúncios por semana (levas de validação, escala e manutenção) e comissionamento de copywriter a partir de R$15
+mil de lucro por anúncio no mês — "O setor de criativos que entrega 60 anúncios por semana" (Segredos da
+Escala #171)
 
 Matheus Matuta — CEO/CMO da Full Sales, especialista em empilhamento de funis e qualificação de leads, escala 7
 dígitos/mês com ROAS acima de 10; ofertas de R$27 até R$240 mil + porcentagem — "Ele Escala 7D/Mês Com Funil De
@@ -514,6 +577,9 @@ em ~3 anos; ex-startup de cripto (levantou US$2 milhões), passou por Stanford/C
 operação de dropshipping em uma marca milionária" (Segredos da Escala #007)
 
 Márcio Araújo — dono de operação de infoprodutos (PLR) vendendo pro exterior, +R$10M faturados em ~2 anos, exdropshipping — Da roça a +8D vendendo infoprodutos no exterior (SDE #047)
+
+Nathan Fuchs — marido e sócio da Hélda (Élida); infoprodutos no Brasil; perto de R$ 12 milhões em abril/2026,
+com pico de R$ 1 milhão em um dia — "Escalando 1MM/Dia Com Infoprodutos No Brasil" (Segredos da Escala #185)
 
 Nicholas (Nicolas) Fonseca — 21 anos, coprodutor/operator brasileiro que opera coaches e creators americanos (high
 ticket US$3k–20k), tráfego 100% orgânico — "The VSL Call Funnel That's Scaling Coaches in the U.S." (Scaling Secrets
@@ -573,6 +639,10 @@ Rafael Pires de Lima — Copy Chief e sócio do Grupo Astron (nutra US/gringa pa
 operação faturou 9 dígitos num único mês e ele já gerou +600 milhões com suas copies — Afiliado na gringa: os segredos
 para lucrar muito em 2026 (SDE #138)
 
+Reinaldo Medeiros — sócio da operação VH Supps com Bruna Campolina; vende nutracêuticos nos Estados Unidos,
+onde já escalaram mais de R$ 200 milhões, com pico de mais de R$ 1 milhão de faturamento por dia — "A VSL que
+fez R$ 1 milhão por dia vendendo Nutra nos EUA" (Segredos da Escala #177)
+
 Roberta Santos — copywriter/empresária, formou 7.000+ copywriters, múltiplos 8 dígitos, sócia do SendFlow e Unichat,
 autora do livro "Arsenal de Copywriting" — "O Guia Para Faturar 100K/Mês Com Infoprodutos" (#126)
 
@@ -580,12 +650,20 @@ Rodrigo Dias — operador de bastidores: ex-Decolar.com, ex-Empiricus, ex-head d
 Carvalho (levou empresa de ~10 pra 175 pessoas), hoje na agência Together (Pedro Sobral) — "Escalando Empiricus,
 Wendell Carvalho e Pedro Sobral" (SDE #038)
 
+Rodrigo Krueger — 24 anos, ex-CMO do Thiago Finch por 2 anos, trabalhou com Iman Gadzhi; sócio de operação com
+2 experts nos EUA faturando US$ 2 milhões+/mês (mais de R$ 10 milhões/mês), com o marketing tocado sozinho com
+IA — "Os funis que faturam US$ 2 milhões por mês com experts nos EUA" (Segredos da Escala #182)
+
 Roger Rocha — fundador/porta-voz da Deep Tube (plataforma de espionagem de anúncios) — Módulo de espionagem
 (mesmo curso)
 
 Rubens Araújo — ex-CLT 12 anos na Telefônica/Vivo, entrou no digital aos 35; fundador da Tiger Offers (com o Zé),
 nutra nos EUA, R$350MM+ em 12 meses, pico de US$10 milhões/mês, 1º brasileiro no BuyGoods Legends — "Ele Fez
 350MM Em 12 Meses Com Nutra Nos EUA" (Segredos da Escala #153)
+
+Ruy Guimarães — sócio de Leandro Ladeira, construiu Cátia Damasceno (R$170 milhões, 12 anos) e o Venda Todo
+Santo Dia (operação acima de R$300 milhões); há 6 anos entre as 25 maiores contas da Hotmart (Galaxy) — "Como
+criar super experts de 9 dígitos, de Cátia Damasceno a Leandro Ladeira" (Segredos da Escala #172)
 
 Samuel Melo — copywriter há 3 anos, +R$150 milhões vendidos, copywriter no Grupo Six — Scaling Secrets #100
 
@@ -654,6 +732,11 @@ Wesley Klin (Clin), Braz Cardoso e Kips — três operadores de perpétuo/VSL "w
 (Wesley e Braz já escalaram múltiplos 8 dígitos) — "Escalando Experts Para 7D/Mês Com VSLs Sem Promessas
 Milagrosas" (SDE #133, com host João Campos/VTurb)
 
+Yago Martins — cofundador do Viver de IA, maior empresa B2B de inteligência artificial do Brasil; R$ 21
+milhões em 7 meses em 2025, meta de R$ 100 milhões em 2026 (R$ 70 milhões já batidos na gravação), margem
+líquida de ~35%, 80 pessoas — "As calls coletivas que fazem a Viver de IA vender R$ 400 mil por dia" (Segredos
+da Escala #180)
+
 Yuuji Brito — ex-vendedor de rua (jujuba no sinal) que virou afiliado internacional de encapsulados (nutra) via Google
 Ads, +7 dígitos (R$) faturados, 1º brasileiro no grupo Legends da BuyGoods — "Ele Vendia Bala No Sinal E Fez +7D
 Como Afiliado" (Segredos da Escala #027)
@@ -671,3 +754,4 @@ R$1-1,5M/mês com uma única VSL — "Funil de Lucro Infinito" (SDE #146)
 
 Ícaro de Carvalho — fundador do Novo Mercado (maior escola de marketing digital do Brasil, 250 mil alunos), R$272
 milhões faturados na internet, forecast de R$100M/ano indo pra R$170M — Scaling Secrets #087
+

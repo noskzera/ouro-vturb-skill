@@ -1,15 +1,15 @@
 ---
 name: vturb
-description: "Base de conhecimento de marketing direto extraída de \"Ouro VTurb\" — engenharia reversa de 165 entrevistas (440h) com 201 operadores e copywriters de 7 a 9 dígitos/mês. Use para consultar benchmark de VSL, métrica de funil, régua de ROAS/CPA, estrutura de VSL, copy de resposta direta, criativos, tráfego pago, oferta e backend, ou para diagnosticar um funil que não converte. Ative com \"vturb\", \"ouro vturb\", \"benchmark de VSL\", \"métrica de funil\", \"marketing direto\", \"conversão de VSL\" ou \"escalar tráfego\"."
+description: "Base de conhecimento de marketing direto extraída de \"Ouro VTurb\" — engenharia reversa de 183 entrevistas (501,7h) com 214 operadores e copywriters de 7 a 9 dígitos/mês. Use para consultar benchmark de VSL, métrica de funil, régua de ROAS/CPA, estrutura de VSL, copy de resposta direta, criativos, tráfego pago, oferta e backend, ou para diagnosticar um funil que não converte. Ative com \"vturb\", \"ouro vturb\", \"benchmark de VSL\", \"métrica de funil\", \"marketing direto\", \"conversão de VSL\" ou \"escalar tráfego\"."
 ---
 
 <!-- argument-hint: [métrica, tópico, sintoma do funil ou número do capítulo] -->
 
 # Ouro VTurb
 
-**Fonte**: 165 entrevistas do canal VTurb · 440h · 201 operadores e copywriters
+**Fonte**: 183 entrevistas do canal VTurb · 501,7h · 214 operadores e copywriters
 **Critério de "padrão"**: 3+ convidados de operações independentes dizendo o mesmo
-**Compilado**: agosto de 2026 · 327 páginas · 8 capítulos · 168 padrões
+**Compilado**: agosto de 2026 · 327 páginas no documento original · atualizado em dezembro de 2026 com os episódios #167–#185 · 8 capítulos · 187 padrões
 
 Todo número aqui carrega o nome de quem disse. Nada foi arredondado. Onde os
 operadores discordam, a divergência está registrada como divergência — não foi
@@ -69,14 +69,14 @@ Cada capítulo tem 4 arquivos: `padroes.md` (o consenso), `benchmarks.md`
 
 | # | Capítulo | Padrões | Cobre |
 |---|---|---|---|
-| I | [Métricas de VSL](referencias/01-metricas-vsl/) | 20 | conversão, retenção, play rate, duração, testes de player, taxa de acerto |
-| II | [Métricas de Funil](referencias/02-metricas-funil/) | 20 | ROAS, CPA, CPC, IC, ticket, upsell, recuperação, reembolso, margem |
-| III | [Estrutura de VSL](referencias/03-estrutura-vsl/) | 23 | lead → história → mecanismo → oferta, quiz, prova, pós-pitch, product buildup |
-| IV | [Copy](referencias/04-copy/) | 20 | pesquisa, one belief, pontos lógicos, mecanismo, sofisticação, revisão, IA |
-| V | [Ads e Criativos](referencias/05-ads-criativos/) | 20 | hook × body, formato, avatar, lateralização, espionagem, hook/hold rate |
-| VI | [Tráfego](referencias/06-trafego/) | 22 | estrutura de teste, escala vertical/horizontal, contingência, tracking, Google |
-| VII | [Hacks e Ofertas](referencias/07-hacks-ofertas/) | 20 | validação barata, esteira de ascensão, preço, escassez, gringa, spy |
-| VIII | [Operação e Gestão](referencias/08-operacao/) | 23 | contratação, cultura, metas, cadência, delegação, mentalidade, carreira |
+| I | [Métricas de VSL](referencias/01-metricas-vsl/) | 22 | conversão, retenção, play rate, duração, testes de player, taxa de acerto |
+| II | [Métricas de Funil](referencias/02-metricas-funil/) | 25 | ROAS, CPA, CPC, IC, ticket, upsell, recuperação, reembolso, margem |
+| III | [Estrutura de VSL](referencias/03-estrutura-vsl/) | 24 | lead → história → mecanismo → oferta, quiz, prova, pós-pitch, product buildup |
+| IV | [Copy](referencias/04-copy/) | 24 | pesquisa, one belief, pontos lógicos, mecanismo, sofisticação, revisão, IA |
+| V | [Ads e Criativos](referencias/05-ads-criativos/) | 22 | hook × body, formato, avatar, lateralização, espionagem, hook/hold rate |
+| VI | [Tráfego](referencias/06-trafego/) | 24 | estrutura de teste, escala vertical/horizontal, contingência, tracking, Google |
+| VII | [Hacks e Ofertas](referencias/07-hacks-ofertas/) | 22 | validação barata, esteira de ascensão, preço, escassez, gringa, spy |
+| VIII | [Operação e Gestão](referencias/08-operacao/) | 24 | contratação, cultura, metas, cadência, delegação, mentalidade, carreira |
 
 ## Índice de tópicos
 
@@ -120,8 +120,8 @@ Cada capítulo tem 4 arquivos: `padroes.md` (o consenso), `benchmarks.md`
 ## Arquivos de apoio
 
 - [cheatsheet.md](cheatsheet.md) — as réguas que decidem: validar, matar, escalar, diagnosticar
-- [indice-padroes.md](indice-padroes.md) — os 168 padrões nomeados → arquivo de cada um
-- [fontes.md](fontes.md) — credencial, faturamento e episódio de cada um dos ~200 convidados
+- [indice-padroes.md](indice-padroes.md) — os 187 padrões nomeados → arquivo de cada um
+- [fontes.md](fontes.md) — credencial, faturamento e episódio de cada um dos 214 convidados
 
 ---
 
