@@ -449,3 +449,28 @@ Chance de acertar uma oferta       2%                                    Nathan 
 
 YouTube orgânico — linha de        ~R$100 mil/mês                         Nathan Fuchs         Diversificação de canais de aquisição
 receita
+
+## Atualização dez/2026 — episódios #186–#187
+
+| Métrica | Valor | Quem disse | Episódio | Contexto |
+|---|---|---|---|---|
+| Custo do pote negociado (exemplo) | US$ 1 no pote ("fizeram 1 dólar, velho, no pote") | Paulo Ursini | #186 | De tanto "chorar" com o fornecedor escalando; margem maior → lateraliza mais |
+| Kit do front / upsell 1 | 6 potes → mais 6 potes | Paulo Ursini | #186 | Upsell 1 sempre mais do mesmo para validar; upsell 2 adjacente (memória → melatonina) |
+| Tempo como afiliado antes de pivotar | Uns 15 dias de tráfego (R$ 200 mil) / cerca de 1 mês até escalar como produtor | Paulo Ursini | #186 | Afiliou-se ago/set/2025; R$ 200 mil em tráfego → R$ 200 mil em vendas (empate) |
+| Marco na CartPanda | "Bati 2 milha" (moeda/período não explicitados) | Paulo Ursini | #186 | Convite ao podcast da CartPanda ao bater o marco |
+| Ofertas que ele diz escalar | 80% das lançadas (alegação, sem denominador) | Paulo Ursini | #186 | Modelando validado + troca de idioma/avatar; ver divergência com a régua de 10–30% |
+| Lucro mensal que ele usa como pitch ao empresário físico | R$ 20 mil, R$ 30 mil, R$ 40 mil de lucro no bolso rodando uma oferta | Paulo Ursini | #186 | "O cara fecha a loja dele na hora" — exemplo de pitch, não média dele |
+| Afiliados com resultado | 1%, "até menos" (alegação) | Paulo Ursini | #186 | Sobre afiliados de nutra, segundo ele |
+| Vendas/dia do mentorado afiliado → produtor | 100 vendas/dia → 170 vendas/dia, mesmo tráfego | Paulo Ursini | #186 | Mentorado recente, 2 calls, entrou há uns 20 dias |
+| Comissão do call center de recuperação | 40% a 50% da venda recuperada | Paulo Ursini | #186 | Só ganha o que recupera; CS pode vir de graça por volume |
+| Tempo até ligação de recuperação | Uns 5 minutinhos após o carrinho abandonado | Paulo Ursini | #186 | Call center nos EUA (BuyGoods/CartPanda/Digistore citadas) |
+| SMS do produtor no teste do mentorado | Em 1 minuto após passar o cartão | Paulo Ursini | #186 | Conhecido nos EUA compra pelo link de afiliado e vira carrinho abandonado; ressalva: nem todo produtor faz isso |
+| Reembolso revertido pelo gateway (exemplo) | Oferta de 25% do valor de volta, cliente fica com os potes | Paulo Ursini | #186 | Suporte da CartPanda tentando evitar chargeback |
+| Faturamento da 1ª oferta em vários idiomas | R$ 1,15 milhão (João/resumo: mais de R$ 1 milhão) | Paulo Ursini / João Campos | #186 | Espanhol, italiano, inglês; português com ROI fraco |
+| Intervalo entre lançamentos do expert | A cada 3, 4 meses | Vitor Nascimento | #187 | Perpétuo (VSL/webinário/low ticket) cobre o intervalo |
+| Venda para a base antes de travar | 30, 60 dias no máximo; trava no 3º mês | Vitor Nascimento | #187 | Expert de lançamento com VSL nova de R$ 297 |
+| Ticket típico de lançamento | Acima de R$ 1.000 | Vitor Nascimento | #187 | Expert nunca vendeu barato antes da VSL |
+| Ticket médio necessário p/ CPA de front de R$ 300 | Pelo menos R$ 450, R$ 500 | Vitor Nascimento | #187 | Front de R$ 297; regra dele (código 5, ticket médio) |
+| CPA ideal | Ticket médio ÷ 2 (ROAS 2), variação de 10–15% | Vitor Nascimento | #187 | Campanha "saudável"; recálculo mensal do ticket médio |
+| Ticket médio antes / depois da troca do upsell 3 | 450 (noutra fala, 480–500) → R$ 600 | Vitor Nascimento | #187 | Upsell 3 de R$ 297 → R$ 1.997; upsell 1 e 2 mantidos; base inconsistente, registrados os dois |
+| CPA aceitável com ticket médio de R$ 600 | R$ 300 | Vitor Nascimento | #187 | Atualização mensal do cálculo |

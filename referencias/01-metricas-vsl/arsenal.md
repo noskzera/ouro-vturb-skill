@@ -340,3 +340,17 @@ Números de nicho e contexto de mercado
  • Pós-pitch como máquina de conversão: ver Arsenal do Cap. III (Derick Carneiro, #184) — garantia escalonada, bônus, FAQ samurai com retirada de bônus, downsell; todo o trabalho acontece depois do preço e "é conversão grátis".
 
  • Quiz antes da VSL como "botão direito": olhou o play rate (55%), calculou que perder 40% no quiz e ter 95% de play rate valia a pena se a conversão subisse ~20%; a conversão dobrou (1% → 2,5%). Depois testou variações: quiz maior, menor, intermediário, com roleta, quebrando a VSL durante o quiz (Nathan Fuchs, #185).
+
+## Atualização dez/2026 — episódios #186–#187
+
+ • Poucas VSLs, volume no criativo: "VSL você pode ter 1, 2 ali, testar lead às vezes também é legal. Agora, criativo você tem que ter vários" — o volume de teste vai para o criativo, não para a VSL (Paulo Ursini, #186).
+
+ • Melhorar a VSL validada fraca em vez de escrever do zero: afiliou-se a uma oferta de VSL em espanhol que já vendia todo dia, julgou a peça fraca ("só vídeo, sem expert"), manteve a copy quase igual, adicionou prova social de IA e um avatar de IA narrando, e replicou em inglês e italiano — português "não deu muito ROI" porque já havia muito ator. Foi a oferta dos R$ 1,15 milhão (Paulo Ursini, #186).
+
+ • Diagnóstico comparativo de funil: quando o funil para de funcionar (7, 15 dias no prejuízo), planilhar as métricas de cada etapa agora vs. no melhor período; o número discrepante aponta onde quebrar. O gestor não precisa mexer na copy — precisa apontar o lugar ("é a página", "não dá nem play rate"); a alteração é do copy (Vitor Nascimento, #187).
+
+ • Corrigir play rate com criativo + thumbnail/fundo: gerar 10 hipóteses de thumbnail com IA e testar no VTurb ("o que ganhar, ganhou"); se a imagenzinha do autoplay ("seu vídeo já começou") não resolve — trocada 10 vezes num caso — o problema pode ser o vídeo de fundo, que era o que destravava o play rate daquele expert (Vitor Nascimento, #187).
+
+ • Testar o player por RPV, não por play rate isolado: subir play rate pode só trazer curioso ("antes vinham 100 pessoas, 50 clicavam, compravam 10. Agora vão clicar 80, mas esses 30 a mais que clicaram nem iam comprar"); os testes do VTurb medem RPV (receita por visualização — "se você ganha 10 centavos em cada clique e o teu CPC é 5 centavos, você está com o ROI de 2"), não conversão nem ticket médio isolados (João Campos, #187; Vitor Nascimento concorda, sem número próprio).
+
+ • Headline + vídeo de fundo mexendo na conversão, não no play rate: headline "Se seu colágeno estiver nessa lista, pare agora de tomá-lo" + lista impressa verde/amarelo/vermelho indo para a frente e para trás como vídeo de fundo — o play rate "não aumentou dramaticamente", mas "a conversão aumentou bastante" (João Campos, #187).

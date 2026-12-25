@@ -554,3 +554,37 @@ Atualização #167–#185 — novos benchmarks
 | Sazonalidade de vendas | Q1 e Q4 vendem bem (3 primeiros e 3 últimos meses) | Nathan Fuchs | #185 | Mercado de infoproduto BR |
 | RAP — concentração de faturamento | 70% no Dia das Crianças e no Natal | Nathan Fuchs | #185 | Analogia citada por ele |
 | Equipe de suporte | 4-5 pessoas | Nathan Fuchs | #185 | Suporte vira "psicólogos" do público de renda extra |
+
+## Atualização dez/2026 — episódios #186–#187
+
+| Métrica | Valor | Quem disse | Episódio | Contexto |
+|---|---|---|---|---|
+| Faturamento atual das ofertas | R$ 2 a R$ 3 milhões/mês sozinho, sem funcionário; com 1 funcionário, "faturo 10" milhões (alegação) | Paulo Ursini | #186 | Info global + nutra; mentoria é linha separada, valor não citado |
+| Folha que quebra produtora (exemplo) | R$ 200 mil de folha salarial em maré baixa | Paulo Ursini | #186 | Exemplo hipotético dele, não folha dele |
+| Custo do Claude vs. gestor | R$ 500 (Claude) vs. R$ 5 mil, R$ 10 mil/mês (gestor) | Paulo Ursini | #186 | Comparação dele para o mesmo trabalho de fiscalização/subida |
+| Contas/BMs na operação | 80 BMs / 80 contas de anúncio (uso intercambiável na fala) | Paulo Ursini | #186 | Claude integrado via token do Facebook, sobe em todas |
+| Ciclo de revisão do robô | De 15 em 15 minutos | Paulo Ursini | #186 | Detecta venda, rejeição, gasto sem venda |
+| Perfis de contingência | 3 perfis: 1 backup com todas as BMs + 2 anunciantes (ex.: 50 BMs = 25 + 25) | Paulo Ursini | #186 | Análise pedida pelo perfil "bonzinho", sem anunciar |
+| BM verificada sem gasto | R$ 400 (compra 10 de R$ 400 em vez de 1 grande) | Paulo Ursini | #186 | Só BM em dólar, "para fugir do imposto"; limite sobe rápido usando o talo todo dia |
+| BM cara que ele já pagou | R$ 10 mil, R$ 15 mil numa BM — "caiu do mesmo jeito" | Paulo Ursini | #186 | Também cita R$ 3 mil, R$ 4 mil, R$ 5 mil como faixa que evita |
+| Prazo para BM nova ficar com limite alto | Em questão de 1 semana, limite altíssimo | Paulo Ursini | #186 | BM verificada sem gasto em dólar |
+| Idade | 38 anos (João Campos: 32) | João Campos / Paulo Ursini | #186 | Começou a trabalhar aos 13, primeira loja aos 18 |
+| Lojas/comércios no auge físico | 13 lojas de eletrônicos; 15 comércios no total (João: mais de 15 lojas) | Paulo Ursini / João Campos | #186 | Maior rede de eletrônicos de Santos, segundo ele/João |
+| Funcionários no auge físico | Uns 60 funcionários (João: mais de 60) | Paulo Ursini / João Campos | #186 | Gerente em cada loja; hoje, zero funcionários |
+| Crescimento inicial físico | 5 lojas em 2 anos após a primeira | Paulo Ursini | #186 | Primeira loja: box em galeria, R$ 1.000 de aluguel, sem estoque |
+| Faturamento de um box | R$ 400 mil/mês "brincando" | Paulo Ursini | #186 | Box em galeria em frente à loja de roupa cujo ponto ele comprou |
+| Ponto comercial comprado / vendido | Pagou R$ 600 mil (pediam R$ 1 milhão), vendeu por R$ 350 mil | Paulo Ursini | #186 | Última loja, vendida em agosto/2024 antes de viver do digital |
+| Aluguel de loja citado | R$ 40 mil de aluguel | Paulo Ursini | #186 | Exemplo de despesa que impedia igualar preço da internet |
+| Gasto em cursos/mentorias | Uns R$ 200 mil, "foi até mais" | Paulo Ursini | #186 | R$ 50 mil um, R$ 40 mil outro; mais atrapalhou que ajudou |
+| Produtos educacionais dele | 1 curso de info Brasil, 1 curso de info internacional, 2 mentorias (info e nutra produtor) | Paulo Ursini | #186 | Mentoria individual high ticket com formulário de aplicação semanal |
+| Cobertura em Santos | 450 m², andares 31–33 de prédio de 33 | Paulo Ursini | #186 | Contexto biográfico; sonhos financeiros realizados já com as lojas, segundo ele |
+| Tempo de mercado | Mais de 9 anos; afiliado desde 2017 | João Campos / Vitor Nascimento | #187 | Produto físico até a pandemia; infoproduto depois |
+| Prestação de serviço/coprodução | Desde 2022, 2023 | Vitor Nascimento | #187 | Experts de lançamento migrando p/ perpétuo |
+| Expert/mentoria | Desde o final de 2024, quase 2 anos | João Campos / Vitor Nascimento | #187 | Mentoria em grupo, toda quinta-feira |
+| Preço que ele não cobra na mentoria | R$ 30, 40, 50 mil | Vitor Nascimento | #187 | Cobrar isso filtraria o mercado; prefere grupo |
+| Gestores demitidos na transição p/ webinário | 90% dos experts demitiam o gestor | Vitor Nascimento | #187 | 2023, experts de lançamento indo p/ webinário gratuito |
+| Frequência de mudança do algoritmo | Uns 3 meses | Vitor Nascimento | #187 | Formato pode morrer ou voltar nesse ciclo |
+| Cadência de hipótese/teste novo | Toda semana, a cada 15 dias | Vitor Nascimento | #187 | Inclusive testar interesse de novo |
+| Aprendizado de Claude | 1 semana, 15 dias brincando; ~30 dias p/ o básico funcionar | Vitor Nascimento | #187 | Até o agente propor a campanha que ele faria |
+| Reunião dos agentes | 1 vez por semana | Vitor Nascimento | #187 | Agentes de todas as operações trocam o que funciona |
+| Minicurso na Academy do VTurb | 7 aulas + agentes "Friday Ads" | João Campos | #187 | Material dele p/ clientes VTurb (promo do host) |

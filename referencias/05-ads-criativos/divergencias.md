@@ -113,6 +113,21 @@ Divergências e nuances
 • Clusters existem ou não. Dairo (citado por Marconi Romulo, #179) contesta a teoria dos clusters no Facebook ("não existe esse negócio de cluster"). Marconi concorda que talvez o algoritmo não tenha clusters, mas defende que as pessoas se dividem em tribos/bolhas — e que é por motivo (não por objetivo) que se lateraliza o criativo. Registrado como divergência em aberto, com os dois lados.
 
 • White vs. black: dois sentidos. João Tafuri (#175) define: "black é você vender algo e não entregar. Todo o resto é white". Ele reconhece o outro sentido — o das plataformas (Facebook não aceita certos assuntos: dinheiro, sexualidade, cigarro) — mas sustenta que, para quem vende, a linha é entrega, não agressividade da oferta: "a agressividade de oferta faz parte do marketing, porque quem está de renda está competindo com o tigrinho". Os dois sentidos registrados.
+
+## Atualização dez/2026 — episódios #186–#187
+
+• Hook como alavanca central vs. "hook não salva criativo ruim". Paulo Ursini (#186) só empilha hook em criativo que já vendeu — na prática compatível com Luan Chendes (#168: hook melhora o bom), mas a ênfase dele é oposta: hook viral emprestado (4 primeiros segundos de hook do TikTok com mais de 1 milhão de views, custo zero) é a renovação principal e infinita da operação, não um acessório.
+
+• Empilhamento infinito vs. máximo 3 ganchos por corpo. Paulo Ursini (#186): vendeu a variação, empilha outro hook, regra infinita, variação da variação. Matheus Lourenço (#171), já registrado acima: ideal 2, máximo 3 ganchos por corpo, porque o Andromeda quer cada vez menos criativos parecidos. Contextos diferentes: nutra/info global com avatar e hook emprestado vs. white com expert.
+
+• Gancho curto vs. gancho de 15s+. O material registra os primeiros 3-15 segundos como a alavanca mais barata de renovação (Padrão 5), e Paulo Ursini (#186) troca só os 4 primeiros segundos. Vitor Nascimento (#187) afirma que gancho de 3-5 segundos "em 2025 já não funcionava direito" e que em 2027 não vai funcionar — o gancho dele é uma peça desenvolvida de 15 segundos ou mais, quase um mini-body, gravada em cenário real. A divergência é de duração/função do gancho, não da anatomia hook × body, que ele confirma.
+
+• Variação cosmética morreu vs. lateralização barata. Vitor Nascimento (#187): trocar cor de headline ou pôr tarja vermelha, variação típica da época do João Campos, "não dá mais" para a Andromeda enxergar criativo novo — variação tem que ser gancho/corpo novos. Tensiona as microvariações baratas registradas no Padrão 9 e converge com Ruy Guimarães (#172: só mudar o começo é "similaridade criativa"); Paulo Ursini (#186) segue variando por hook emprestado e imagem via Higgsfield sobre o vencedor.
+
+• Imagem escala muito vs. teto da imagem e 100% vídeo. Paulo Ursini (#186) "escala muito imagem" para o cluster mais velho que não vê vídeo, e Vitor Nascimento (#187) teve imagem de emagrecimento escalando "um ano e pouco" quando vídeo não vendia. Contra o teto de escala do Padrão 18 e contra Matheus Lourenço (#171: "os nossos criativos são 100% em vídeo"), já registrado acima.
+
+• CTA como variável vs. CTA dentro do corpo. Vitor Nascimento (#187) parou de separar o CTA: "não é 80/20, não vai mudar resultado", CTA sozinho faz a Meta enxergar o mesmo criativo, então o CTA vai dentro do corpo e só gancho e corpo são variáveis. Diverge dos estilos de CTA testados registrados no arsenal (até 3 CTAs, Matheus Lourenço, #171; CTA duplo, Kobata; sem CTA, Luisa Veloso/Bruna Rodrigues).
+
 C A P Í T U LO VI
 
 Tráfego

@@ -129,6 +129,11 @@ Divergências e nuances
    reembolso e chargeback de afiliado que roda errado. Lucas Ramos (#178) estima que, se pivotasse para
    afiliado, reduziria o time em uns 70% — mas não pivota.
 
+26. CPA "bom" de afiliado vs. funil inteiro do produtor. Paulo Ursini (#186) reconhece a vantagem do CPA (sem reembolso/chargeback), mas sustenta que R$ 1.000–1.500 de CPA "perto do funil é pouco": como afiliado empatou (R$ 200 mil de tráfego em uns 15 dias → R$ 200 mil em vendas) e como produtor fica com upsell, cross-sell de recorrência, recuperação por ligação, SMS e broadcast — "tem venda que eu coloco R$ 5 mil no bolso numa venda". Tensiona o lado "afiliação é o melhor negócio de 2026" já registrado nas divergências do Cap. VII e o item 25 acima (produtor interno vs. afiliado).
+27. Order bump em excesso e desproporcional mata o checkout. Contra a leitura simplista do Padrão 11 (bump de 30-40% é bom; nunca mais de 3): Vitor Nascimento (#187) relata um quinto order bump de R$ 197 num low ticket de R$ 19,90 que "despencou a conversão do checkout"; removido na call, "no outro dia voltou a converter" (sem percentuais antes/depois na fala). Bump desproporcional ao ticket e em excesso cobra no checkout — e só aparece quebrando o funil por etapa. Soma-se ao item 17 (order bump: usar ou não).
+28. Lançamento em decadência vs. "tem que fazer tudo". O Padrão 19 registra o lançamento puro em decadência; Vitor Nascimento (#187) discorda da exclusão: "vocês têm que fazer tudo. Os funis se complementam" — lançamento, low ticket, webinário e VSL juntos, inclusive defendendo o lançamento do "tio Érico" dos ataques dos outros funis. A divergência é de portfólio, não de caixa: ele usa o perpétuo justamente para sustentar o intervalo de 3, 4 meses entre lançamentos e alimentar a base do próximo, desde que traga público novo. Ecoa o item 10 (lançamento está morto?).
+
+
 C A P Í T U L O I II
 
 Estrutura de VSL

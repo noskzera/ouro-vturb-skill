@@ -340,3 +340,14 @@ play rate                                                                       
 
 Quiz antes da VSL —         retenção no pitch de ~20% para     Nathan Fuchs              #185; mesmo funil
 retenção no pitch           50-60%
+
+## Atualização dez/2026 — episódios #186–#187
+
+| Métrica | Valor | Quem disse | Episódio | Contexto |
+|---|---|---|---|---|
+| Criativos rodando na oferta modelada (exemplo) | 10 mil criativos | Paulo Ursini | #186 | Oferta americana no swipe que ele pega e passa para outro idioma |
+| Swipes assinados | 3 ou 4 | Paulo Ursini | #186 | "O player não vai pôr a oferta dele ali, mas o do vizinho vai ter" |
+| VSLs na operação (lote de teste no criativo) | 1–2 VSLs e muitos criativos | Paulo Ursini | #186 | Desloca o lote de teste da VSL para o criativo |
+| Operação que despencou sem métrica quebrada | 7 dígitos | Vitor Nascimento | #187 | Despencou em abril sem nenhum número do funil discrepante; conserto no bloco da oferta, com IA |
+| Concorrente escalando com o tema novo (IA) | 100K/dia | Vitor Nascimento | #187 | Modelado no bloco da oferta e em edições no meio da VSL; "o funil voltou a tracionar" |
+| Criativos vendendo / nova leva pedida | 9 de 10 criativos vendendo; pede mais 10 | Vitor Nascimento | #187 | Teste novo toda semana; "minha fábrica de anúncios campeões não pode parar" |

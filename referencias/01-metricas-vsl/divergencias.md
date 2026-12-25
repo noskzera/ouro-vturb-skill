@@ -100,6 +100,13 @@ Métricas intermediárias vs. venda. João Campos (#179) questiona até onde val
 
 "VSL morreu" vs. Nathan Fuchs (#185). A narrativa de mercado é que "VSL morreu, não tá dando certo"; Nathan escalou com VSL em abril de 2026 (perto de R$12 milhões no mês, pico de R$1 milhão/dia) e afirma: "pega um cara escalando sozinho. A VSL tem teto de escala e pega o nosso resultado de abril". Ele atribui essas narrativas a quem vende educacional: "geralmente são feitas porque tem alguém querendo ter uma base educacional para vender".
 
+Taxa de acerto de 80% vs. régua de 10–30%. O Padrão 16 deste capítulo e o Padrão 14 do Cap. II põem o acerto em ~10–30%. Paulo Ursini (#186) alega escalar 80% das ofertas que lança, atribuindo isso a só modelar o que já está validado no swipe e trocar idioma/avatar. Sem denominador, período ou critério de "escalar" na fala — tratar como alegação de operador que pré-seleciona ofertas já escaladas por terceiros, não como taxa de acerto de VSL nova.
+
+Volume de teste: lote de leads vs. 1–2 VSLs e volume no criativo. O Padrão 5 pede 3 a 8+ variações de lead por VSL; Paulo Ursini (#186) confirma testar lead, mas roda 1, 2 VSLs por oferta ("testar lead às vezes também é legal") e joga o volume para o criativo ("criativo você tem que ter vários"). Confirmação parcial, em escala menor: a variável de volume dele é o anúncio, não a lead.
+
+Play rate como meta isolada vs. RPV. O Padrão 17 trata 60-70% como piso, e Vitor Nascimento (#187) usa "60 para cima" como referência operacional (40-45 "empata o tráfego"). João Campos (#187) tensiona: aumentar play rate pode não aumentar conversão (só traz curioso) e pode até espantar quem compraria — a régua de teste do player é RPV (receita por visualização), não play rate, conversão ou ticket médio isolados. Vitor não contradiz o RPV; ecoa "Métricas intermediárias vs. venda" acima.
+
+
 C A P Í T U LO II
 
 Métricas de Funil

@@ -506,3 +506,17 @@ Simaria na lead                                                                 
 | Retenção no pitch depois do quiz | 50-60% | Nathan Fuchs | #185 | Mesmo funil |
 | Conversão de VSL (meta) | 2% sobre views únicas, não plays | Anthony Carreiro | #170 | Meta de funil no Taboola |
 | Checkout (meta) | 25-30% (30% é bom) | Anthony Carreiro | #170 | KPI de funil no Taboola |
+
+## Atualização dez/2026 — episódios #186–#187
+
+| Métrica | Valor | Quem disse | Episódio | Contexto |
+|---|---|---|---|---|
+| VSLs por oferta | 1, 2 (testar lead às vezes) | Paulo Ursini | #186 | Info global e nutra; volume vai para criativo |
+| Ofertas lançadas que ele diz escalar | 80% | Paulo Ursini | #186 | Modelando oferta validada via swipe; sem denominador/período na fala |
+| Faturamento do 1º e-book | R$ 1,15 milhão (João/resumo: mais de R$ 1 milhão) | Paulo Ursini / João Campos | #186 | Uma oferta em vários idiomas (espanhol, italiano, inglês; português com ROI fraco) |
+| Prazo até o 1º milhão | 4 meses (João) / 4, 5 meses (Paulo: ago–dez/2024) | João Campos / Paulo Ursini | #186 | Após vender a última loja física |
+| Play rate saudável | 60 para cima | Vitor Nascimento | #187 | Média que ele persegue nas VSLs dos experts |
+| Play rate que empata o tráfego | 40-45 | Vitor Nascimento | #187 | Mentorado; ajustando, "começa a dar ROI" |
+| Thumbnails geradas por IA por teste | 10 hipóteses | Vitor Nascimento | #187 | Teste de thumbnail no VTurb |
+| Plays únicos para julgar VSL | De 500 a 1.000, "mais para o lado do mil" | João Campos | #187 | Resposta dele à pergunta do Vitor |
+| RPV (exemplo) | 10 centavos/view com CPC de 5 centavos = ROI 2 | João Campos | #187 | Exemplo ilustrativo dele |

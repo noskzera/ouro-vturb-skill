@@ -115,6 +115,32 @@ resposta direta acaba em no máximo 10 a 15 anos do jeito que está".
 
 • Surfar ondas: procurar onda × ler a maré: Nathan Fuchs (#185) diz que "não acho legal você ser o procurador de ondas" — quem ganhou com nutra na gringa "já estava no mercado", "já estava navegando nesse mar e inevitavelmente achou uma onda". Ele se define como quem "lê a maré e começa a remar antes da onda se formar". João Campos contrapõe o benefício: aproveitar uma onda pode ser "a maior criação de riqueza em 12 anos de mercado digital" (nutra na gringa, múltiplos 8 dígitos no bolso em 1,5-2 anos). Nathan concorda que surfar a onda é bom quando você já está no mar — a divergência é sobre procurar ondas vs. estar posicionado.
 
+• Produtor >> afiliado × afiliação como melhor negócio de 2026: Paulo Ursini (#186) entra no
+ lado produtor com a versão mais dura da divergência já registrada acima — afiliado bom é
+ exceção de 1% ("até menos", alegação dele), a copy "melhor ser afiliado do que produtor não
+ tem o menor nexo. É a mesma coisa que tu chegar para um CLT e falar: seja CLT porque é melhor
+ ser CLT do que ser dono", e mesmo com reembolso/chargeback o produtor ganha mais (mentorado de
+ 100 para 170 vendas/dia com o mesmo tráfego; CPA de R$ 1.000–1.500 "perto do funil é pouco").
+ Ele também diverge de Derick Carneiro (#184: nutra gringa burocratizou, pior mercado para
+ iniciar, largou há 1 ano) ao vender nutra como produtor como caminho principal para empresário
+ iniciante no digital — com a ressalva de que o público dele é empresário com caixa e mentoria
+ individual, não iniciante sem recurso. O consenso implícito segue: afiliado como
+ entrada/laboratório curto, produtor como destino do backend.
+
+• Taxa de acerto de oferta: 80% alegados × régua de 10–30% da skill: Paulo Ursini (#186) diz
+ escalar 80% das ofertas que lança, modelando oferta já validada e trocando idioma/avatar —
+ sem denominador, sem período e com seleção prévia (só entra o que já vende em outro idioma/
+ formato). Não é comparável direto com a régua de acerto de oferta nova (10–30%; Nathan Fuchs,
+ neste capítulo, fala em 2% de chance de acertar uma oferta). Registrar como alegação de quem
+ modela validado, não como taxa de acerto de criação do zero.
+
+• "Tem que fazer tudo" × especialização num funil só: Vitor Nascimento (#187) defende portfólio
+ completo de funis complementares — "os funis se complementam. Os funis não são excludentes"
+ (lançamento + perpétuo VSL/webinário/low ticket, o perpétuo renovando a base entre
+ lançamentos a cada 3, 4 meses) — contra a tese de abandonar o lançamento (ou qualquer funil).
+ A divergência é com a exclusão, não com a decadência do lançamento puro: ele usa o perpétuo
+ justamente para sustentar o intervalo do lançamento, desde que exclua o público quente.
+
 C A P Í T U L O V III
 
 Operação, Gestão e

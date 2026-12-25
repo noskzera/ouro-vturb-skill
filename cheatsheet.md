@@ -42,6 +42,8 @@ a tabela completa com todas as fontes está em `referencias/*/benchmarks.md`.
 ## 3. Quando matar, quando cortar, quando dobrar
 
 - **Reduzir antes de matar:** CPA 30% acima do ideal → corta só ~10% da verba. Corte de −30% por vez; recuperou → volta +30%; 2 cortes sem melhora → mata (Pedro Andrade).
+- **Escala por fases (Vitor Nascimento, #187):** orçamento = CPA real × 50 eventos ÷ janela (14d → 7d → 3d → 1d); primeiro aumento só após 7 dias de CPA saudável, +30% a cada 48h até R$4 mil/dia e no máximo +R$1 mil/48h acima disso; CPA ideal = ticket médio ÷ 2, recalculado todo mês. Cost cap só no nível 4, em campanha nova.
+- **Bid cap testa e escala em nutra/info em dólar (Paulo Ursini, #186)** — campanha nasce com US$10 mil e escala com US$100 mil subindo o bid — contra a régua de que bidcap trava (Luan Chendes, #168) e só preserva ROAS (André Xavier, #183). Divergência aberta no Cap. VI.
 - **Escala vertical:** dobra e lê a janela de 2–3h olhando vendas *do horário* (Denis Pereira). Choque de orçamento mata a campanha. Não corte antes de fechar a janela de conversão da VSL (1–2h — Luan Chendes, #168); André Xavier (#183) escala em degraus semanais de R$500 às sextas.
 - **Régua de corte por dia** (Eduarda Bach): dia 1 só coleta; dia 2 sem venda morre; dia 3 exige ROI ≥1,5; dia 4 pré-escala.
 - **Descarte por caixa:** ~20 tickets em tráfego sem resultado (10 no teste + 10 na pré-escala) — Pedro Andrade / João Campos.
@@ -59,7 +61,7 @@ a tabela completa com todas as fontes está em `referencias/*/benchmarks.md`.
 | VSL descartada (custo aceito) | ~R$10 mil | Felipe Ferreira |
 | Caixa mínimo produtor EUA | R$70–200 mil | Diogo Gomes, Felipe Ferreira |
 
-**Orçamento de teste se mede em tickets, não em reais:** meio a 1 ticket por criativo/dia, 2–3 dias.
+**Orçamento de teste se mede em tickets, não em reais:** meio a 1 ticket por criativo/dia, 2–3 dias. Vitor Nascimento (#187) dilui o mesmo 1 ticket: 1/3 do ticket/dia por criativo por 48–72h, subindo na véspera do melhor dia, promoção só com 5 vendas (3 já leva, 1 é acaso).
 
 ## 5. Taxas de acerto (o jogo é portfólio, não pontaria)
 

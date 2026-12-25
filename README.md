@@ -10,8 +10,8 @@ pergunta e o agente responde com o número e o nome de quem disse.
 > 7 dígitos dele convertia acima de 2%. Abaixo de 1% só escala se o tráfego for muito barato:
 > tem nutra gringa escalando a 0,4–0,5% porque os criativos traziam gente barata (Arthur PC).
 
-O material original é a engenharia reversa de **183 entrevistas** do canal VTurb — 501,7 horas,
-214 operadores e copywriters de 7 a 9 dígitos por mês. Nada foi arredondado, e onde os
+O material original é a engenharia reversa de **185 entrevistas** do canal VTurb — 507,4 horas,
+216 operadores e copywriters de 7 a 9 dígitos por mês. Nada foi arredondado, e onde os
 operadores discordam a divergência está registrada como divergência.
 
 ---
@@ -53,7 +53,7 @@ Três camadas, com custos deliberadamente diferentes.
 | Arquivo | O que tem |
 |---|---|
 | `indice-padroes.md` | os 187 padrões nomeados, cada um apontando para o arquivo onde está |
-| `fontes.md` | quem é cada um dos 214 convidados: credencial, faturamento e episódio |
+| `fontes.md` | quem é cada um dos 216 convidados: credencial, faturamento e episódio |
 
 **3 · Profundidade** — sob demanda, 8 capítulos em 35 arquivos
 
@@ -150,8 +150,8 @@ mapa `CAPS` no topo de `preparar_vturb.py`.
 
 O conteúdo vem do documento **"Ouro VTurb"**, compilado em agosto de 2026 a partir das 165
 entrevistas do canal **VTurb** — *Segredos da Escala* / *Scaling Secrets*, apresentado por
-João Campos — e atualizado em dezembro de 2026 com mais 18 episódios (#167–#185),
-totalizando 183 entrevistas. O crédito pelo material é integralmente do canal, dos 214
+João Campos — e atualizado em dezembro de 2026 com mais 18 episódios (#167–#185) e depois com os #186–#187,
+totalizando 185 entrevistas. O crédito pelo material é integralmente do canal, dos 216
 convidados que dividiram seus números e de quem compilou o documento.
 
 Este repositório **não produziu o conteúdo**: ele reestrutura o documento em camadas para

@@ -1,15 +1,15 @@
 ---
 name: vturb
-description: "Base de conhecimento de marketing direto extraída de \"Ouro VTurb\" — engenharia reversa de 183 entrevistas (501,7h) com 214 operadores e copywriters de 7 a 9 dígitos/mês. Use para consultar benchmark de VSL, métrica de funil, régua de ROAS/CPA, estrutura de VSL, copy de resposta direta, criativos, tráfego pago, oferta e backend, ou para diagnosticar um funil que não converte. Ative com \"vturb\", \"ouro vturb\", \"benchmark de VSL\", \"métrica de funil\", \"marketing direto\", \"conversão de VSL\" ou \"escalar tráfego\"."
+description: "Base de conhecimento de marketing direto extraída de \"Ouro VTurb\" — engenharia reversa de 185 entrevistas (507,4h) com 216 operadores e copywriters de 7 a 9 dígitos/mês. Use para consultar benchmark de VSL, métrica de funil, régua de ROAS/CPA, estrutura de VSL, copy de resposta direta, criativos, tráfego pago, oferta e backend, ou para diagnosticar um funil que não converte. Ative com \"vturb\", \"ouro vturb\", \"benchmark de VSL\", \"métrica de funil\", \"marketing direto\", \"conversão de VSL\" ou \"escalar tráfego\"."
 ---
 
 <!-- argument-hint: [métrica, tópico, sintoma do funil ou número do capítulo] -->
 
 # Ouro VTurb
 
-**Fonte**: 183 entrevistas do canal VTurb · 501,7h · 214 operadores e copywriters
+**Fonte**: 185 entrevistas do canal VTurb · 507,4h · 216 operadores e copywriters
 **Critério de "padrão"**: 3+ convidados de operações independentes dizendo o mesmo
-**Compilado**: agosto de 2026 · 327 páginas no documento original · atualizado em dezembro de 2026 com os episódios #167–#185 · 8 capítulos · 187 padrões
+**Compilado**: agosto de 2026 · 327 páginas no documento original · atualizado em dezembro de 2026 com os episódios #167–#185 e #186–#187 · 8 capítulos · 187 padrões
 
 Todo número aqui carrega o nome de quem disse. Nada foi arredondado. Onde os
 operadores discordam, a divergência está registrada como divergência — não foi
@@ -121,7 +121,7 @@ Cada capítulo tem 4 arquivos: `padroes.md` (o consenso), `benchmarks.md`
 
 - [cheatsheet.md](cheatsheet.md) — as réguas que decidem: validar, matar, escalar, diagnosticar
 - [indice-padroes.md](indice-padroes.md) — os 187 padrões nomeados → arquivo de cada um
-- [fontes.md](fontes.md) — credencial, faturamento e episódio de cada um dos 214 convidados
+- [fontes.md](fontes.md) — credencial, faturamento e episódio de cada um dos 216 convidados
 
 ---
 

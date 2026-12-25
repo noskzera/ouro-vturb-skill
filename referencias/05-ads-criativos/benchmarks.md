@@ -406,4 +406,27 @@ Duração do criativo brasileiro que escala1 minuto a 1 minuto e meio; raros pas
 Tempo no ar para considerar criativo validado na espionagem15 dias ou mais                                         Marconi Romulo (#179)   "15 dias não é mais teste"
 Headline no Taboola — tamanho idealMáximo ~70 caracteres (teve top com 85)                 Anthony Carreiro (#170) Para não cortar com "..."
 Presell — tamanho             ~600-700 palavras                                       Anthony Carreiro (#170) Framework validado em 10+ nichos
+
 Vídeo orgânico (duração)      1min30 a 2min30                                         Braz Cardoso (#173)     Estrutura de copy em 8 etapas
+
+## Atualização dez/2026 — episódios #186–#187
+
+| Métrica | Valor | Quem disse | Episódio | Contexto |
+|---|---|---|---|---|
+| Views mínimas do hook minerado no TikTok | Mais de 1 milhão de views | Paulo Ursini | #186 | Regra do robô: só hooks do mesmo nicho acima disso |
+| Trecho cortado do hook | 4 primeiros segundos | Paulo Ursini | #186 | Colado no criativo de vídeo que vendeu; custo zero de crédito |
+| Criativos por conjunto na campanha de teste | 3 a 5 criativos | Paulo Ursini | #186 | Uma campanha bid cap com vários conjuntos |
+| Criativos numa campanha (exemplo) | 50 criativos, venda no 10 e no 15 (exemplo dele) | Paulo Ursini | #186 | Ilustração do robô detectando venda e variando |
+| Swipes assinados | 3 ou 4 | Paulo Ursini | #186 | Cobertura cruzada: cada swipe expõe a oferta do vizinho |
+| Custo da variação de hook | Zero crédito de IA | Paulo Ursini | #186 | Variação de vídeo via Higgsfield, ao contrário, "gasta muito crédito" |
+| Criativos com 2 corpos (um expert) | 600 (João Campos, na intro: mais de 700) | Vitor Nascimento / João Campos | #187 | Ressalva: registrados os dois; o número dele é 600 |
+| Mesmo corpo, só gancho/cenário trocado | Pelo menos 300 dos 600 | Vitor Nascimento | #187 | Gancho visual de ostentação |
+| Duração mínima do gancho | 15 segundos ou mais | Vitor Nascimento | #187 | Gancho de oportunidade desenvolvido |
+| Gancho que parou de funcionar | 3-5 segundos, desde 2025 | Vitor Nascimento | #187 | Era Andromeda, segundo ele |
+| Criativos para começar uma oferta | 10 (mínimo 6); 30 = 3 baterias de 10 | Vitor Nascimento | #187 | Sempre 10 ativos |
+| Assertividade alta de teste | 6-7 de 10 criativos/semana vendendo | Vitor Nascimento | #187 | Aí a bateria sobe em CBO de escala |
+| Vendas para promover criativo | 5 (3 já leva; 1 = acaso) | Vitor Nascimento | #187 | Saída do código 1 para o laboratório |
+| Criativos campeões p/ R$ 100 mil/mês | 6 campeões | Vitor Nascimento | #187 | Alegação, sem ticket, CPA ou orçamento que sustentem a conta na fala |
+| Imagem estática escalando | "Um ano e pouco" | Vitor Nascimento | #187 | Mão com luva azul, emagrecimento, pandemia |
+| Análise concatenada (exemplo) | 3 ganchos × 3 corpos = 9 criativos, ABO por 3 dias | Vitor Nascimento | #187 | Exemplo didático dele |
+| Promessa black (exemplo) | "Emagreça 21 kg em 7 dias" toma bloqueio | Vitor Nascimento | #187 | Exemplo dele de promessa que cai |

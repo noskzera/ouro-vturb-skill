@@ -271,4 +271,27 @@ Divergências e nuances
  • Exponencial: o VTurb vs. a Kiwify do Artur Ribas — ano 1-3, João faturava R$ 30-40 milhões e Artur zero; no ano 4, Artur passou de R$ 100 milhões — curva exponencial vs. curva linear (João Campos, #185).
  • Suficiente: "você falou um negócio. O João no primeiro ano fez 30 milhões, no segundo 40. No terceiro 30. Aí o Artur no quarto ano fez 100. Pô, então o negócio dele é exponencial. Depende, porque o Artur de 30 milhões comparado ao cara que tem uma pequena empreiteira, o João é exponencial" — sempre há um modelo mais exponencial acima; a pergunta certa é o que é suficiente para onde você quer chegar na vida (Nathan Fuchs, #185).
 
+19. One person business × construir equipe para escalar
+ • Não contratar, por escolha: Paulo Ursini (#186) opera sozinho (R$ 2–3 milhões/mês nas ofertas, sem funcionário), terceirizando para empresas pagas por performance e para o Claude, e recusa funcionário mesmo alegando que faturaria R$ 10 milhões com um — "ponho um funcionário, eu faturo 10. Não quero, irmão". A divergência é de objetivo (lucro/liberdade vs. tamanho), não de capacidade; ele já teve uns 60 funcionários e 15 comércios no físico.
+ • Construir equipe: a trajetória padrão registrada no capítulo é montar time ao escalar — Thiago Lucena foi de R$ 500 mil/mês sozinho a R$ 5 milhões/mês com equipe; Édipo Tolentino: "você vai sozinho até R$ 300 mil; R$ 1 milhão sozinho é raríssimo" e "empresa não se cresce colocando mais dinheiro no Facebook; cresce com pessoas" (Padrão 3). Estrutura enxuta (Padrão 20) e projetar o negócio para lucro/menos trabalho (Nathan Fuchs, #185) ficam no meio; o one person business nomeado é a versão extrema, fonte única como tese — candidato a padrão, não promovido.
+
+20. All-in queimando a ponte × fazer em paralelo
+ • All-in que funcionou, sem recomendar: Paulo Ursini (#186) vendeu todas as lojas, inclusive a última (R$ 350 mil, agosto/2024), antes de viver do digital, entrou em "modo sobrevivência" e virou em 4–5 meses — mas diz explicitamente "eu não aconselho ninguém a fazer isso", e para mentorado empresário manda fazer em paralelo. Caso de all-in com caixa prévio, não recomendação do convidado.
+ • Paralelo/cadenciado: João Campos registra o contraponto dele mesmo no episódio (nunca deu all-in, carreira cadenciada de 12 anos), na linha de manter emprego/negócio e investir uma % do salário já registrada neste capítulo.
+
+21. Diversificar × focar (no modelo, não na oferta)
+ • Diversificar ofertas, idiomas, contas e linhas (info, nutra, mentoria), mas foco num único modelo de negócio (VSL + tráfego direto): Paulo Ursini (#186). Diversificação fora do modelo (lojas de outros ramos, drop/e-commerce/Amazon junto) ele classifica como erro — nas lojas, diversificar para perfumaria/galeria/restaurante em vez de focar eletrônicos foi o arrependimento dele.
+
+22. Aparecer como expert × ficar no bastidor (e mentoria high ticket × em grupo)
+ • Bastidor fatura mais: Vitor Nascimento (#187) — no nicho fundo de funil dele, a coprodução fatura e a mentoria é deliberadamente em grupo e abaixo de R$ 30–50 mil, contra o high ticket que filtra; expert sem gostar de dar aula não sustenta a entrega semanal.
+ • Expert/mentoria como produto: Paulo Ursini (#186) faz o oposto no formato — mentoria individual high ticket por aplicação, sem closer, call de até 4 horas — para empresário com caixa. Os dois concordam que mentoria não é a maior linha de faturamento dele (no caso do Paulo, as ofertas são R$ 2–3 milhões/mês e a mentoria é linha separada, valor não citado).
+
+23. IA substitui o gestor × feeling humano
+ • Os dois lados no mesmo convidado: Vitor Nascimento (#187) afirma que apertar botão a IA já faz, mais rápido (agente de Claude por funil/conta, reunião semanal entre agentes), e que analisar número e contexto ainda pede o humano — a IA executa o método dele, não substitui o julgamento de hipótese. Gestor que só aperta botão "é substituído por inteligência artificial".
+ • Na mesma linha operacional: Paulo Ursini (#186) deixa o Claude fiscalizar de 15 em 15 minutos e executar jobs, mas a regra só vira automação depois de funcionar na mão em mais de uma conta — julgamento e regra continuam dele.
+
+24. Contingência barata e volumosa × ativo caro de qualidade
+ • Barata e volumosa: Paulo Ursini (#186) só compra BM verificada sem gasto de R$ 400 em dólar (10 baratas > 1 grande), limite destravado em ~1 semana usando o talo diário; BM de R$ 10–15 mil "caiu do mesmo jeito". Conta nova roda vários produtos; só a conta já otimizada ele protege de outro produto.
+ • Ativo caro/qualidade: contra a recomendação comum que ele mesmo cita ("tem que comprar BM com gasto") e a leitura de que a qualidade do ativo define o tráfego, a aposta dele é volume descartável — "caiu uma conta [...] sobe mais 50 contas". Relato atribuído, não recomendação.
+
 C A P Í T U LO IX

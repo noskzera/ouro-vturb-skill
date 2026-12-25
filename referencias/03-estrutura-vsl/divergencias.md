@@ -111,6 +111,12 @@ Divergências e nuances
    o Padrão 8 na prática: formato é alavanca, mas o formato exótico é testado em lead, não na VSL inteira
    de primeira.
 
+22. Volume na VSL vs. volume no criativo. Paulo Ursini (#186) trabalha com 1–2 VSLs e muitos
+   criativos, contra a ênfase do material em múltiplas leads/VSLs (Padrões 3 e 5 do Cap. I/III) —
+   ele desloca o lote de teste da VSL para o criativo: a copy/mecanismo da oferta validada fica, e
+   o que varia é avatar, idioma e ângulos de criativo. Registrado como tensão de volume, não como
+   divergência estrutural nova.
+
 C A P Í T U LO IV
 
 Copy

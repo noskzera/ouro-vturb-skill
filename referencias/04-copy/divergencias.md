@@ -142,6 +142,17 @@ resultado, depois o estudo. Ele ainda afirma que ficar "muito engessado lendo es
 antiga" deixa o copywriter ruim para escrever ("sua cópia fica chata"), embora melhor como analista. Isso
 tensiona o Padrão 18 (formação por imersão: ler, transcrever e escrever copy em volume todos os dias).
 
+• Swipe pago vs. biblioteca de anúncios. Paulo Ursini (#186) discorda de quem prefere minerar na
+  Ads Library: swipe pago (3 ou 4 assinaturas) entrega oferta + criativo + transcrição prontos; a
+  biblioteca, não — "o swipe te entrega de mão beijada tudo o que tá funcionando. E por uma miséria
+  na mensalidade". Registrado como preferência operacional dele, não consenso.
+
+• Gancho curto de 3-5 segundos vs. gancho com desenvolvimento. Vitor Nascimento (#187): desde 2025
+  gancho curto de 3-5 segundos "já não funcionava direito" na era Andromeda; mínimo de 15 segundos,
+  com desenvolvimento de situação. Tensiona a leitura do Padrão 5 do Cap. V (primeiros 3-15 segundos
+  como alavanca) — ele desloca o gancho para um mini-body de oportunidade, com o mecanismo só na
+  aula/VSL.
+
 CAPÍTULO V
 
 Ads e Criativos

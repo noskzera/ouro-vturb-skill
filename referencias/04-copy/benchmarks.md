@@ -231,3 +231,13 @@ Descrição de pin          3 linhas, breve, sinalizando próximo passo         
 E-mail                    subject listicle ou pergunta; corpo só faz clicar, não vende; PS sempre   Kyle Dana; Laschuk
 
 Lead (tamanho total)      600 a 1.000 palavras; as que mais escalaram, ~700                         João Campos
+
+## Atualização dez/2026 — episódios #186–#187
+
+| Métrica | Valor | Quem disse | Episódio | Contexto |
+|---|---|---|---|---|
+| Gasto em cursos/mentorias | Uns R$ 200 mil, "foi até mais" (R$ 50 mil um, R$ 40 mil outro) | Paulo Ursini | #186 | Comprou "do mercado inteiro"; diz que mais atrapalhou que ajudou (obesidade mental) |
+| Call de mentoria individual dele | Tem call de 4 horas, clique a clique, sem limite de calls | Paulo Ursini | #186 | Mentoria high ticket para empresários |
+| Preço hipotético que pagaria por mentoria individual | R$ 100 mil ("pega aqui R$ 100 mil") | Paulo Ursini | #186 | Se o Caíque tivesse oferecido pegar na mão dele na época das lojas; cursinho dele era R$ 1 mil |
+| Gancho curto vs. mínimo atual | 3-5 segundos "já não funcionava direito" desde 2025; mínimo de 15 segundos | Vitor Nascimento | #187 | Era Andromeda; gancho com desenvolvimento de situação (mini-body de oportunidade) |
+| Reunião entre agentes das operações | Uma vez por semana | Vitor Nascimento | #187 | Agentes de Claude por funil/conta "marcam uma reunião e conversam"; o que funciona numa conta vira teste na outra |
